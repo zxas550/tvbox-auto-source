@@ -1,13 +1,8 @@
 name: 自动更新订阅源
 
-# ============================================================================
-# 每天北京时间 02:00 与 12:00 各跑一次，也可在 Actions 页面手动触发。
-#
-# 时区换算：GitHub 的 cron 一律按 UTC 计算，北京时间 = UTC+8
-#   北京时间 02:00  →  UTC 18:00（前一天）  →  '0 18 * * *'
-#   北京时间 12:00  →  UTC 04:00            →  '0 4 * * *'
-# 别写成 0 2 * * *，那是 UTC 02:00，等于北京时间上午 10 点。
-# ============================================================================
+# 每天北京时间 02:00 与 12:00 各跑一次，也可在 Actions 页面手动 Run workflow。
+# 北京时间 02:00 → UTC 18:00（前一天）→ '0 18 * * *'
+# 北京时间 12:00 → UTC 04:00           → '0 4 * * *'
 
 on:
   schedule:
@@ -25,7 +20,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 60
 
     steps:
       - name: 检出仓库
@@ -36,22 +31,36 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 采集与四级校验
-        id: collect
+      - name: 环境自检
         run: |
-          python auto_collect.py
-        continue-on-error: true
+          set -x
+          python -V
+          pwd
+          ls -la
+          echo "--- auto_collect.py 前 3 字节（应为 23 33 21 或注释起始，不应是 EF BB BF）"
+          head -c 3 auto_collect.py | xxd || true
+          wc -c auto_collect.py sources.list live_sources.list
+          echo "--- 语法检查"
+          python -m py_compile auto_collect.py && echo "语法 OK"
 
-      - name: 查看结果
+      - name: 采集与四级校验
         run: |
-          echo "退出码：${{ steps.collect.outcome }}"
+          set -o pipefail
+          python -u auto_collect.py 2>&1 | tee collect.log
+
+      - name: 结果摘要
+        if: always()
+        run: |
+          echo "=== 日志尾部 ==="
+          tail -n 40 collect.log || true
+          echo "=== 产出文件 ==="
           ls -lh tvbox_full.json tvbox_senior.json live.txt report.json 2>/dev/null || true
           python - <<'PY'
           import json, os
           for f in ("tvbox_full.json", "tvbox_senior.json"):
               if os.path.exists(f):
                   d = json.load(open(f, encoding="utf-8"))
-                  print("%s: %d 个站点 / %d 条直播，更新于 %s"
+                  print("%s: %d 个站点 / %d 条直播 / 更新于 %s"
                         % (f, len(d.get("sites", [])), len(d.get("lives", [])), d.get("update_time")))
           if os.path.exists("report.json"):
               r = json.load(open("report.json", encoding="utf-8"))
@@ -60,7 +69,7 @@ jobs:
           PY
 
       - name: 提交并推送
-        if: steps.collect.outcome == 'success'
+        if: success()
         run: |
           git config user.name  "tvbox-auto-bot"
           git config user.email "tvbox-auto-bot@users.noreply.github.com"
@@ -73,8 +82,13 @@ jobs:
             echo "已推送"
           fi
 
-      - name: 失败时说明
-        if: steps.collect.outcome != 'success'
-        run: |
-          echo "::warning::本次通过校验的站点不足下限，已保留线上旧配置未覆盖。"
-          echo "请查看上一次 report.json，确认 sources.list 里的地址是否整批失效。"
+      - name: 上传运行日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: collect-log
+          path: |
+            collect.log
+            report.json
+          if-no-files-found: ignore
+          retention-days: 7
