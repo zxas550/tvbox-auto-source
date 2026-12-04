@@ -1,5 +1,4 @@
 主用直播1,https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt
-主用直播3,https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 主用直播2,https://peterhchina.github.io/iptv/IPTV-V4.m3u
 Guovin,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 suxuang,https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u

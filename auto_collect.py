@@ -57,30 +57,47 @@ def http(url, timeout, limit=4 * 1024 * 1024, rng=None):
 # ---------------------------------------------------------------- 配置源处理
 
 def read_list(name):
+    """读 sources.list / live_sources.list，兼容 BOM / GBK / 换行差异"""
     p = os.path.join(HERE, name)
     if not os.path.exists(p):
+        log("!! 缺少 %s（仓库根目录应有此文件）" % name)
         return []
+    raw = open(p, "rb").read()
+    txt = None
+    for enc in ("utf-8-sig", "utf-8", "gb18030"):
+        try:
+            txt = raw.decode(enc)
+            break
+        except Exception:
+            continue
+    if txt is None:
+        txt = raw.decode("utf-8", "ignore")
     out = []
-    with open(p, encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
-            if line and not line.startswith("#"):
-                out.append(line)
+    for line in txt.splitlines():
+        line = line.strip().lstrip("\ufeff")
+        if line and not line.startswith("#"):
+            out.append(line)
     return out
 
 
 def load_config(url):
+    """拉并解析配置；只接受 JSON 对象，返回 None 表示不可用"""
     try:
         st, raw, _ = http(url, LIST_TIMEOUT)
         if st != 200:
             return None
-        txt = raw.decode("utf-8", "ignore").strip()
+        txt = raw.decode("utf-8", "ignore").strip().lstrip("\ufeff")
         if not txt.startswith("{"):
             i, j = txt.find("{"), txt.rfind("}")
             if i < 0 or j <= i:
                 return None
             txt = txt[i:j + 1]
-        return json.loads(txt)
+        o = json.loads(txt)
+        if not isinstance(o, dict):
+            return None
+        if not isinstance(o.get("sites"), list):
+            return None
+        return o
     except Exception:
         return None
 
@@ -147,6 +164,17 @@ def first_play_url(play_field):
 
 
 def probe_site(site):
+    """单站探测。任何意外异常都折算成 dead，绝不让整批任务崩掉。"""
+    try:
+        return _probe_site(site)
+    except Exception as e:
+        rec = dict(site) if isinstance(site, dict) else {"api": str(site), "name": "?"}
+        rec.update(tier="dead", score=0, l1=False, l2=False, l3=False, l4=False,
+                   classes=0, items=0, ms=0, note="异常:" + type(e).__name__)
+        return rec
+
+
+def _probe_site(site):
     api = str(site.get("api", ""))
     t0 = time.time()
     rec = dict(site)
@@ -347,6 +375,8 @@ def main():
     seen, sites = set(), []
     for base, o in configs:
         for s in (o.get("sites") or []):
+            if not isinstance(s, dict):
+                continue
             typ = str(s.get("type"))
             api = str(s.get("api", "")).strip()
             # type 0/1：直连 CMS；type 3 且 api 是 .js：drpy，客户端 JsLoader 可跑
@@ -384,8 +414,8 @@ def main():
         % (stat["verified"], stat["usable"], stat["js"], stat["weak"], stat["dead"]))
 
     if stat["verified"] + stat["usable"] + stat["js"] < MIN_KEEP:
-        log("!! 通过数低于下限 %d，中止，不写任何文件" % MIN_KEEP)
-        return 2
+        log("!! 通过数 %d 低于预期下限 %d，仍按现有结果写出（失败站保留并降序），请人工看一眼"
+            % (stat["verified"] + stat["usable"] + stat["js"], MIN_KEEP))
 
     out_sites = []
     for i, r in enumerate(results):
@@ -464,4 +494,12 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except SystemExit:
+        raise
+    except Exception:
+        import traceback
+        traceback.print_exc()
+        log("!! 采集异常中止，线上旧文件未改动")
+        sys.exit(1)
