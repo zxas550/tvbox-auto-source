@@ -1,20 +1,20 @@
 {
- "生成时间": "2026-12-04 11:45:05",
+ "生成时间": "2026-12-04 19:01:18",
  "配置源": 11,
  "直连站去重": 553,
  "能播(L4)": 1,
- "可列(L2)": 7,
+ "可列(L2)": 8,
  "js可用": 499,
  "弱(L1)": 17,
- "死": 29,
+ "死": 28,
  "直播源": 9,
  "明细": [
   {
    "name": "CCTV",
    "api": "https://zhangqun19.serv00.net/cctv.php",
    "tier": "verified",
-   "score": 91,
-   "ms": 2930,
+   "score": 86,
+   "ms": 4280,
    "classes": 69,
    "items": 30,
    "note": ""
@@ -24,7 +24,7 @@
    "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
    "tier": "usable",
    "score": 58,
-   "ms": 795,
+   "ms": 725,
    "classes": 48,
    "items": 1,
    "note": ""
@@ -33,8 +33,8 @@
    "name": "速播 | 采集",
    "api": "https://subocaiji.com/api.php/provide/vod/",
    "tier": "usable",
-   "score": 56,
-   "ms": 1352,
+   "score": 58,
+   "ms": 791,
    "classes": 44,
    "items": 1,
    "note": ""
@@ -43,19 +43,19 @@
    "name": "暴風 | 采集",
    "api": "https://bfzyapi.com/api.php/provide/vod/",
    "tier": "usable",
-   "score": 54,
-   "ms": 1818,
+   "score": 56,
+   "ms": 1345,
    "classes": 48,
    "items": 14,
    "note": ""
   },
   {
-   "name": "影视 • 建安",
-   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "name": "艾旦 | 采集",
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
    "tier": "usable",
-   "score": 41,
-   "ms": 2394,
-   "classes": 21,
+   "score": 45,
+   "ms": 7342,
+   "classes": 70,
    "items": 20,
    "note": ""
   },
@@ -63,8 +63,8 @@
    "name": "量子┃采集",
    "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
    "tier": "usable",
-   "score": 40,
-   "ms": 2631,
+   "score": 41,
+   "ms": 2115,
    "classes": 40,
    "items": 1,
    "note": ""
@@ -73,24 +73,134 @@
    "name": "量子 | 采集",
    "api": "https://cj.lziapi.com/api.php/provide/vod/",
    "tier": "usable",
-   "score": 37,
-   "ms": 3459,
+   "score": 41,
+   "ms": 2356,
    "classes": 40,
    "items": 1,
+   "note": ""
+  },
+  {
+   "name": "影视 • 建安",
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "tier": "usable",
+   "score": 38,
+   "ms": 3268,
+   "classes": 21,
+   "items": 20,
    "note": ""
   },
   {
    "name": "创享 | 采集",
    "api": "https://ys.cxkjg.cn/api/provide/vod/",
    "tier": "usable",
-   "score": 26,
-   "ms": 4313,
+   "score": 32,
+   "ms": 2409,
    "classes": 9,
    "items": 20,
    "note": ""
   },
   {
+   "name": "影视 | 4k剧院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 29,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
    "name": "影视 | 悠久影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 29,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 刺桐[V2][js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 29,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "低端[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 30,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "97tvs[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 30,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | B站影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 30,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 大米星球[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 30,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 厂长资源[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 30,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 徕米TV[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 30,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 免费看[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 30,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 曲奇动漫[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -100,7 +210,7 @@
    "note": "js已下载"
   },
   {
-   "name": "官源 | 优酷[js]",
+   "name": "影视 | NY影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -110,7 +220,137 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 飞兔影视[js]",
+   "name": "美剧迷[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "rrdyw[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "meow搜[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | cokemv[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 两个BT[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 蛋蛋剧[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | UrleBird[飞][js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 中国人线上看[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 影探[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 路人甲[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "体育 | 88看球[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 139影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 楚门影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "少儿 | 童趣[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -120,7 +360,347 @@
    "note": "js已下载"
   },
   {
+   "name": "相声 | 相声随身听[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "格斗 | 武享吧[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | Anime1动畫[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 动漫岛[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "广播 | 蜻蜓FM[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 楚门影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 免费看[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 皮皮鸭[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 秋霞影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 骚火电影[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 新视觉影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 胖虎[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 独播库[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 小宝影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 31,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书┃有声小说[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "广播┃蜻蜓FM[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "电影港[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "校长[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "爱盘搜[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "趣盘搜[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 南瓜影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 农民影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
    "name": "影视 | 秋霞影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 落攻阁影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 兄弟影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 539影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 奈飞狗[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 鑫鑫[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "弹幕 | 哔哩影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 爱弹幕[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "音频 | A8音乐[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "聚合 | 播客[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 奈飞中文[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 皮皮鸭[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源 | 腾讯[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -130,7 +710,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | TVB云播[js]",
+   "name": "直播 | 虎牙[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -140,11 +720,171 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 路漫漫[js]",
+   "name": "电视 | 好趣网[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 58动漫[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 爱弹幕[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 | i275听书[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 | 爱上你听书[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 花屋影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 乐鱼影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 美视网[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 兰花影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 欧乐影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 32,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源 • 爱奇艺",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 • 爱上你听书",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 • 博看听书",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书┃i275听书[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "聚合┃短视频[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "配置接口完全免费",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "音频 • A8音乐",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -160,7 +900,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 落攻阁影视[js]",
+   "name": "影视 | 快看[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -170,7 +910,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | Fun4K[js]",
+   "name": "影视 | 量子影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -180,7 +920,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 剧迷su[js]",
+   "name": "影视 | 凌云影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -190,8 +930,48 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | KOK影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "name": "影视 | 188影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 18哈[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 尘落影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 蓝光影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 69美剧[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 33,
@@ -201,6 +981,116 @@
   },
   {
    "name": "影视 | cokemv[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | UM电影[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 58动漫[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 喵次元[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 | 海洋听书[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 爱看机器人3[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 被窝电影[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 花屋影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 朴樱影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 起飞影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 555影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 酷云77[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -210,7 +1100,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 奇米动漫[js]",
+   "name": "影视 | 兄弟影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -220,7 +1110,197 @@
    "note": "js已下载"
   },
   {
-   "name": "相声┃相声随身听[js]",
+   "name": "影视 | 大米星球[V2]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源 | 爱奇艺[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "夸克 | 爱盘搜[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | NT动漫[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 路漫漫[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 去看吧[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "广播 | 广播迷FM[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 | 博看听书[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "聚合 | 短视频[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "聚合 | 网易公版[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 348电影网[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 徕米TV[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 时光影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 私人影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 西瓜影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 蜥蜴影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源 • 优酷",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 • Anime1动畫",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 • NT动漫",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "直播┃斗鱼[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -230,28 +1310,8 @@
    "note": "js已下载"
   },
   {
-   "name": "聚合┃网易公版[js]",
+   "name": "动漫┃NyaFun[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 34,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "88看球",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 34,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 搜狗",
-   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 34,
@@ -261,6 +1321,66 @@
   },
   {
    "name": "影视 | LIBVIO[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 在线之家[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 孜然影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 我爱跟剧[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 爱迪影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 333影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 爱看影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -280,6 +1400,106 @@
    "note": "js已下载"
   },
   {
+   "name": "影视 | 咕噜[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 思古影视[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 曲奇动漫[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 异世界动漫[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "音频 | 啦啦DJ[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "音频 | 清风DJ[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 8号影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 大米星球[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 米爱影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 热播之家[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
    "name": "影视 | 人人影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
@@ -290,7 +1510,27 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 188影视[js]",
+   "name": "起飞 | 天天视频[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 小宝影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 低端[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -300,7 +1540,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 哔嘀影视[js]",
+   "name": "影视 | 量子影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -310,7 +1550,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | UrleBird[飞][js]",
+   "name": "影视 | 爱看影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -320,7 +1560,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 蛋蛋赞[js]",
+   "name": "影视 | 中国人线上看[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -330,7 +1570,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 蓝光影院[js]",
+   "name": "影视 | 刺桐[V2][js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -340,7 +1580,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 宝片[V2]",
+   "name": "官源 | 优酷[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -350,7 +1590,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 北极狐[V2]",
+   "name": "磁力 | 电影港[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -360,7 +1600,7 @@
    "note": "js已下载"
   },
   {
-   "name": "磁力 | 美剧迷[js]",
+   "name": "磁力 | 新版6v[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -370,7 +1610,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | dydhhy[js]",
+   "name": "影视 | 97tvs[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -380,7 +1620,7 @@
    "note": "js已下载"
   },
   {
-   "name": "夸克 | 奇妙搜[js]",
+   "name": "夸克 | 人人影视搜[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -390,7 +1630,7 @@
    "note": "js已下载"
   },
   {
-   "name": "体育 | 88看球[js]",
+   "name": "弹幕 | 哔哩影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -400,7 +1640,27 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | NyaFun[js]",
+   "name": "直播 | 斗鱼[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 喵次元[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | 奇米动漫[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -420,7 +1680,67 @@
    "note": "js已下载"
   },
   {
-   "name": "听书 | 海洋听书[js]",
+   "name": "听书 | 六月听书[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 | 有声小说[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "MV | 爱车MV[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 爱看机器人3[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 139影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 厂长资源[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 海兔影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -440,37 +1760,157 @@
    "note": "js已下载"
   },
   {
-   "name": "MP4电影[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "name": "影视 | 米爱影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 35,
+   "ms": 34,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "美剧迷[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "name": "影视 | 朴樱影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 35,
+   "ms": 34,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "dydhhy[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "name": "影视 | 网飞.TV[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 35,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 映迷影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 追剧迷[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 起飞影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 34,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
    "name": "动漫 • 去看吧",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "弹幕┃我的哔哩[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "直播┃虎牙[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "评书┃评书随身听[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "广播┃广播迷FM[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "MV┃酷奇[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "熊搜",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "新版6v[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "团长[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 • 路漫漫",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -480,8 +1920,8 @@
    "note": "js已下载"
   },
   {
-   "name": "少儿 | 有声绘本[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "name": "广播 • 蜻蜓FM",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 35,
@@ -490,47 +1930,7 @@
    "note": "js已下载"
   },
   {
-   "name": "网盘 | Alist[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/alist.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 35,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 4K电影网[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 35,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 花猫TV[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 35,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 网飞.TV[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 35,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 兰花影院[js]",
+   "name": "影视 | 爱看[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -541,6 +1941,196 @@
   },
   {
    "name": "影视 | 低端[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 干饭影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 哔嘀影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | KOK影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | TVB云播[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 看了么[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 影视之家[V2][js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 宝片[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 映迷[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 落攻阁影视[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "磁力 | 磁力熊[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "格斗 | 武享吧[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | JangoIndex[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | NY影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 秋霞影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 私人影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 玄天[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 欧乐影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 爱看[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | Auete[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -560,7 +2150,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 影视工场[js]",
+   "name": "影视 | 干饭影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -570,7 +2160,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 中国人线上看[js]",
+   "name": "影视 | 7喜影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -580,7 +2170,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 刺桐[V2][js]",
+   "name": "影视 | 18哈[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -590,7 +2180,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 鑫鑫[V2]",
+   "name": "影视 | 北川影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -600,7 +2190,7 @@
    "note": "js已下载"
   },
   {
-   "name": "磁力 | MP4电影[js]",
+   "name": "影视 | 映迷[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -610,7 +2200,7 @@
    "note": "js已下载"
   },
   {
-   "name": "磁力 | 新版6v[js]",
+   "name": "磁力 | 酷吧[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -620,7 +2210,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | libvio[js]",
+   "name": "夸克 | 校长影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -630,7 +2220,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 团长影视[js]",
+   "name": "评书 | 评书随身听[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -640,7 +2230,17 @@
    "note": "js已下载"
   },
   {
-   "name": "音频 | A8音乐[js]",
+   "name": "动漫 | AGE动漫[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | NyaFun[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -660,7 +2260,7 @@
    "note": "js已下载"
   },
   {
-   "name": "听书 | 爱上你听书[js]",
+   "name": "聚合 | 播客[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -670,7 +2270,37 @@
    "note": "js已下载"
   },
   {
-   "name": "聚合 | 短视频[js]",
+   "name": "影视 | 爱看机器人[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 大米星球[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 飞兔影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 奈飞中文[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -690,6 +2320,56 @@
    "note": "js已下载"
   },
   {
+   "name": "影视 | 素白白[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 玄天[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 中国人[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 大师兄影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 华乐影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 35,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
    "name": "起飞 | KUBO影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
@@ -700,7 +2380,7 @@
    "note": "js已下载"
   },
   {
-   "name": "起飞 | 独播库[js]",
+   "name": "起飞 | 爱壹帆[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -710,7 +2390,37 @@
    "note": "js已下载"
   },
   {
-   "name": "评书┃评书随身听[js]",
+   "name": "广播 • 蜻蜓FM",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 • 海洋听书",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "聚合 • 播客",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫┃AnFuns[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -720,7 +2430,7 @@
    "note": "js已下载"
   },
   {
-   "name": "电影港[js]",
+   "name": "听书┃爱上你听书[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -730,7 +2440,57 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 • NT动漫",
+   "name": "相声┃相声随身听[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "音频┃DJ音乐[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "聚合┃酷6网[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "MP4电影[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "libvio[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源 • 芒果",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -740,7 +2500,7 @@
    "note": "js已下载"
   },
   {
-   "name": "听书 • 爱上你听书",
+   "name": "官源 • 搜狗",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -750,7 +2510,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱看[js]",
+   "name": "影视 | 荐片[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -760,7 +2520,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 干饭影视[js]",
+   "name": "影视 | 电影先生[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -770,7 +2530,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 18哈[js]",
+   "name": "影视 | 69美剧[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -780,7 +2540,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 尘落影视[js]",
+   "name": "影视 | 996影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -790,7 +2550,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 影探[V2]",
+   "name": "影视 | 达达龟[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -800,7 +2560,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 路人甲[V2]",
+   "name": "影视 | 剧迷su[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -810,17 +2570,7 @@
    "note": "js已下载"
   },
   {
-   "name": "体育 | 抓饭体育[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | 动漫岛[js]",
+   "name": "影视 | 首播影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -830,7 +2580,7 @@
    "note": "js已下载"
   },
   {
-   "name": "音频 | 啦啦DJ[js]",
+   "name": "影视 | 小白菜电影[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -840,7 +2590,7 @@
    "note": "js已下载"
   },
   {
-   "name": "听书 | 六月听书[js]",
+   "name": "影视 | 吼吼[V2]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -850,7 +2600,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 139影视[js]",
+   "name": "影视 | 西门[V2]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -860,7 +2610,37 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 348电影网[js]",
+   "name": "动漫 | Anime1动畫[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 花猫TV[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 思古影视",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 36,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 西瓜影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -880,26 +2660,6 @@
    "note": "js已下载"
   },
   {
-   "name": "起飞 | 独播库[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 欧乐影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
    "name": "影视 | cokemv[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
@@ -910,7 +2670,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 热播库[js]",
+   "name": "影视 | Fun4K[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -920,7 +2680,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 落攻阁影视[js]",
+   "name": "影视 | 达达龟[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -930,7 +2690,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 69美剧[js]",
+   "name": "影视 | 蓝光影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -940,7 +2700,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 567电影院[js]",
+   "name": "影视 | 小白菜电影[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -950,7 +2710,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 剧迷su[js]",
+   "name": "影视 | 555电影[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -960,7 +2720,7 @@
    "note": "js已下载"
   },
   {
-   "name": "磁力 | 4KHDR[js]",
+   "name": "影视 | UM电影[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -970,7 +2730,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 低端影视[js]",
+   "name": "影视 | 思古影视[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -980,7 +2740,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 97tvs[js]",
+   "name": "少儿 | 兔小贝[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -990,7 +2750,7 @@
    "note": "js已下载"
   },
   {
-   "name": "夸克 | 爱盘搜[js]",
+   "name": "体育 | 88看球[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1000,7 +2760,7 @@
    "note": "js已下载"
   },
   {
-   "name": "磁力 | 6V新版[js]",
+   "name": "音频 | A8音乐[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1010,7 +2770,7 @@
    "note": "js已下载"
   },
   {
-   "name": "评书 | 评书随身听[js]",
+   "name": "MV | 酷奇[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1020,7 +2780,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 爱弹幕[js]",
+   "name": "影视 | 百度测试[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1030,7 +2790,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 曲奇动漫[js]",
+   "name": "影视 | 8号影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1040,67 +2800,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 异世界动漫[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 | 酷6网[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 348电影网[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 4K电影网[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | NY影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 厂长资源[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 36,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 大米星球[js]",
+   "name": "影视 | 被窝电影[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1120,7 +2820,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 私人影院[js]",
+   "name": "影视 | 思古影视",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1130,37 +2830,47 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 子子影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "name": "动漫 • 路漫漫",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 36,
+   "ms": 37,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "起飞 | if101[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "name": "音频 • A8音乐",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 36,
+   "ms": 37,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "起飞 | 爱壹帆[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "name": "音频 • DJ音乐",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 36,
+   "ms": 37,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "听书┃有声小说[js]",
+   "name": "聚合 • 网易公版",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "少儿┃童趣[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1180,27 +2890,7 @@
    "note": "js已下载"
   },
   {
-   "name": "新版6v[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 37,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "meow搜[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 37,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "音频 • A8音乐",
+   "name": "茶杯狐 • cupfox.in",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1210,7 +2900,7 @@
    "note": "js已下载"
   },
   {
-   "name": "广播 • 蜻蜓FM",
+   "name": "动漫 • NT动漫",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1220,7 +2910,7 @@
    "note": "js已下载"
   },
   {
-   "name": "听书 • 博看听书",
+   "name": "音频 • DJ音乐",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1230,7 +2920,7 @@
    "note": "js已下载"
   },
   {
-   "name": "听书 • 海洋听书",
+   "name": "聚合 • 酷6网",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1240,7 +2930,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 我爱跟剧[js]",
+   "name": "影视 | voflix[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1250,37 +2940,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 阿布影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 37,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 电影先生[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 37,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 4k剧院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 37,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 333影视[js]",
+   "name": "影视 | 369影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1300,7 +2960,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 悠久影院[js]",
+   "name": "影视 | 影视工场[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1310,7 +2970,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 吼吼[V2]",
+   "name": "影视 | 555电影[V2]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1320,7 +2980,7 @@
    "note": "js已下载"
   },
   {
-   "name": "弹幕 | 哔哩影视[js]",
+   "name": "影视 | 美益达[V2]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1330,7 +2990,7 @@
    "note": "js已下载"
   },
   {
-   "name": "格斗 | 武享吧[js]",
+   "name": "磁力 | 极影网[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1340,7 +3000,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱看机器人2[js]",
+   "name": "少儿 | 有声绘本[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1350,7 +3010,17 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 美视网[js]",
+   "name": "体育 | JRKAN直播[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 | AGE动漫[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1360,7 +3030,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 米爱影视[js]",
+   "name": "动漫 | 去看吧[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1370,7 +3040,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 西瓜影院[js]",
+   "name": "MV | 爱车MV[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1380,7 +3050,57 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 4k剧院[js]",
+   "name": "影视 | 348电影网[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 4K电影网[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 海兔影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 网飞.TV[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 子子影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | LIBVIO[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1390,7 +3110,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 996影视[js]",
+   "name": "影视 | 农民影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1400,7 +3120,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | Fun4K[js]",
+   "name": "影视 | 蛋蛋剧[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1410,7 +3130,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱看影院[js]",
+   "name": "影视 | B站影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1420,7 +3140,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 影视之家[V2][js]",
+   "name": "影视 | 孜然影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1430,7 +3150,7 @@
    "note": "js已下载"
   },
   {
-   "name": "磁力 | 电影港[js]",
+   "name": "影视 | 电影先生[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1440,7 +3160,187 @@
    "note": "js已下载"
   },
   {
-   "name": "少儿 | 兔小贝[js]",
+   "name": "影视 | 188影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 哔嘀影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 567电影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 尘落影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 蛋蛋赞[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 看韩剧[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 看了么[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 爱迪[V2][js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 北极狐[V2]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 奈飞狗[V2]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 鑫鑫[V2]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "磁力 | 极影网[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "磁力 | MP4电影[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | libvio[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | rrdyw[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "夸克 | 奇妙搜[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "夸克 | 趣盘搜[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "磁力 | 磁力熊[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 37,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "弹幕 | JustLive[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1460,7 +3360,7 @@
    "note": "js已下载"
   },
   {
-   "name": "电视 | 好趣网[js]",
+   "name": "动漫 | AnFuns[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1470,7 +3370,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | AGE动漫[js]",
+   "name": "动漫 | 异世界动漫[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1480,7 +3380,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱看机器人3[js]",
+   "name": "影视 | 美剧网[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1490,7 +3390,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 楚门影院[js]",
+   "name": "影视 | 热播之家[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1500,7 +3400,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 海兔影院[js]",
+   "name": "影视 | 子子影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1510,7 +3410,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 骚火电影[js]",
+   "name": "起飞 | if101[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1520,27 +3420,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 蜥蜴影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 37,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 华乐影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 37,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 360",
+   "name": "官源 • 芒果",
    "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1550,8 +3430,28 @@
    "note": "js已下载"
   },
   {
-   "name": "官源 • 优酷",
+   "name": "听书 • 有声小说",
    "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "聚合 • 酷6网",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源┃搜狗[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 38,
@@ -1570,7 +3470,7 @@
    "note": "js已下载"
   },
   {
-   "name": "弹幕┃哔哩直播[js]",
+   "name": "直播┃JustLive[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1590,7 +3490,7 @@
    "note": "js已下载"
   },
   {
-   "name": "音频┃DJ音乐[js]",
+   "name": "310直播",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1600,7 +3500,7 @@
    "note": "js已下载"
   },
   {
-   "name": "熊搜",
+   "name": "dydhhy[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1610,37 +3510,7 @@
    "note": "js已下载"
   },
   {
-   "name": "酷吧[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "libvio[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "人人搜[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 • 路漫漫",
+   "name": "聚合 • 播客",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1660,7 +3530,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 低端[js]",
+   "name": "影视 | 量子资源[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1670,57 +3540,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | Auete[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 农民影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 369影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 哔嘀影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | UrleBird[飞][js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 爱看影院[js]",
+   "name": "影视 | Fun4K[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1740,7 +3560,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 首播影院[js]",
+   "name": "影视 | 看韩剧[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1750,7 +3570,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱迪[V2][js]",
+   "name": "动漫 | 动漫岛[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1760,7 +3580,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 落攻阁影视[V2]",
+   "name": "动漫 | 路漫漫[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1770,7 +3590,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 西门[V2]",
+   "name": "动漫 | 奇米动漫[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1780,7 +3600,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 爱弹幕[js]",
+   "name": "影视 | 乐鱼影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1790,7 +3610,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 喵次元[js]",
+   "name": "影视 | 骚火电影[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1800,8 +3620,128 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 异世界动漫[js]",
+   "name": "影视 | 蜥蜴影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 中国人[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 大师兄影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | KUBO影视[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 369影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 凌云影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 阿布影院[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 爱迪影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 333影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 宝片[V2]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "磁力 | 4KHDR[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 团长影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 38,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | dydhhy[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 38,
@@ -1811,86 +3751,6 @@
   },
   {
    "name": "听书 | 海洋听书[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | NY影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 海兔影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 开眼视频[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 时光影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 私人影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 素白白[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 小宝影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 酷云77[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1900,7 +3760,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 快看[js]",
+   "name": "聚合 | 酷6网[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -1910,157 +3770,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 农民影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 孜然影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 北川影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 看韩剧[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 看了么[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | UM电影[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 曲奇影视[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 影探[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 | 360[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 | 腾讯[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "直播 | 斗鱼[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 喵次元[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "音频 | 啦啦DJ[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 8号影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 素白白[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 38,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 小狗影院[js]",
+   "name": "影视 | JangoIndex[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2080,7 +3790,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 玄天[js]",
+   "name": "起飞 | 天天视频[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2090,7 +3800,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 • NT动漫",
+   "name": "茶杯狐 • cupfox.in",
    "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2100,7 +3810,27 @@
    "note": "js已下载"
   },
   {
-   "name": "少儿┃童趣[js]",
+   "name": "官源 • 腾讯",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 39,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源 • 搜狗",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 39,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "弹幕┃哔哩直播[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2110,7 +3840,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫┃NyaFun[js]",
+   "name": "动漫┃NT动漫[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2130,7 +3860,7 @@
    "note": "js已下载"
   },
   {
-   "name": "广播┃广播迷FM[js]",
+   "name": "奇妙搜[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2140,47 +3870,7 @@
    "note": "js已下载"
   },
   {
-   "name": "聚合┃短视频[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合┃酷6网[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "rrdyw[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "校长[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 • Anime1动畫",
+   "name": "官源 • 腾讯",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2190,7 +3880,7 @@
    "note": "js已下载"
   },
   {
-   "name": "音频 • DJ音乐",
+   "name": "官源 • 爱奇艺",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2200,18 +3890,8 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 南瓜影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 量子资源[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "name": "听书 • 爱上你听书",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 39,
@@ -2230,7 +3910,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 凌云影视[js]",
+   "name": "影视 | 爱迪[V2][js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2240,7 +3920,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 69美剧[js]",
+   "name": "影视 | 北极狐[V2]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2250,7 +3930,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 7喜影院[js]",
+   "name": "磁力 | 6V新版[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2260,7 +3940,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 看韩剧[js]",
+   "name": "听书 | 六月听书[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2270,7 +3950,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 555电影[V2]",
+   "name": "影视 | 百度测试[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2280,7 +3960,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | Anime1动畫[js]",
+   "name": "影视 | 飞兔影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2290,7 +3970,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 曲奇动漫[js]",
+   "name": "影视 | 美视网[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2300,7 +3980,7 @@
    "note": "js已下载"
   },
   {
-   "name": "音频 | 清风DJ[js]",
+   "name": "影视 | 新视觉影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2310,7 +3990,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱看机器人[js]",
+   "name": "影视 | 映迷影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2320,37 +4000,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱看机器人3[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 星辰影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 大师兄影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 555影视[js]",
+   "name": "起飞 | 兰花影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2370,7 +4020,17 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 电影先生[js]",
+   "name": "起飞 | 独播库[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 39,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 南瓜影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2380,7 +4040,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 539影视[js]",
+   "name": "影视 | voflix[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2390,7 +4050,37 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 333影视[js]",
+   "name": "影视 | 两个BT[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 39,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 我爱跟剧[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 39,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 996影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 39,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | UrleBird[飞][js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2410,7 +4100,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 555电影[V2]",
+   "name": "影视 | 首播影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2420,7 +4110,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 映迷[V2]",
+   "name": "影视 | 影视之家[V2][js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2430,7 +4120,7 @@
    "note": "js已下载"
   },
   {
-   "name": "弹幕 | 哔哩直播[js]",
+   "name": "影视 | cokemv[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2440,7 +4130,7 @@
    "note": "js已下载"
   },
   {
-   "name": "弹幕 | JustLive[js]",
+   "name": "影视 | 吼吼[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2450,7 +4140,7 @@
    "note": "js已下载"
   },
   {
-   "name": "相声 | 相声随身听[js]",
+   "name": "影视 | 影探[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2460,7 +4150,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫 | Anime1动畫[js]",
+   "name": "影视 | 落攻阁影视[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2470,7 +4160,7 @@
    "note": "js已下载"
   },
   {
-   "name": "广播 | 蜻蜓FM[js]",
+   "name": "磁力 | 美剧迷[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2480,7 +4170,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱看机器人[js]",
+   "name": "少儿 | 有声绘本[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2490,27 +4180,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 百度测试[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 139影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 花屋影院[js]",
+   "name": "影视 | 4K电影网[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2530,7 +4200,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 网飞.TV[js]",
+   "name": "影视 | 小狗影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2540,7 +4210,7 @@
    "note": "js已下载"
   },
   {
-   "name": "起飞 | 天天视频[js]",
+   "name": "起飞 | 555影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2550,7 +4220,7 @@
    "note": "js已下载"
   },
   {
-   "name": "直播┃斗鱼[js]",
+   "name": "聚合┃网易公版[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2560,7 +4230,7 @@
    "note": "js已下载"
   },
   {
-   "name": "动漫┃AnFuns[js]",
+   "name": "酷吧[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2570,17 +4240,7 @@
    "note": "js已下载"
   },
   {
-   "name": "配置接口完全免费",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 腾讯",
+   "name": "官源 • 优酷",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2590,7 +4250,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 量子影视[js]",
+   "name": "影视 | 7喜影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2600,7 +4260,17 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 在线之家[js]",
+   "name": "体育 | 抓饭体育[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 40,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 小狗影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2610,7 +4280,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 孜然影视[js]",
+   "name": "影视 | 追剧迷[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2620,17 +4290,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 539影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | KOK影院[js]",
+   "name": "起飞 | 胖虎[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2641,116 +4301,6 @@
   },
   {
    "name": "影视 | 影视工场[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | cokemv[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 北极狐[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 映迷[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | 58动漫[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | 路漫漫[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | 奇米动漫[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 楚门影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 花屋影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 新视觉影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 追剧迷[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 爱看[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2760,7 +4310,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | Auete[js]",
+   "name": "影视 | 69美剧[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2770,7 +4320,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | LIBVIO[js]",
+   "name": "音频 | 啦啦DJ[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2780,207 +4330,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 蛋蛋剧[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 18哈[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 尘落影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 小白菜电影[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 奈飞狗[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 | 芒果[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 | 爱奇艺[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | NT动漫[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | 怡萱动漫[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 | 博看听书[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 被窝电影[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 徕米TV[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 美剧网[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 美视网[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 奈飞中文[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 时光影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 映迷影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 中国人[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 40,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "茶杯狐 • cupfox.in",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 • 播客",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源┃腾讯[js]",
+   "name": "听书┃博看听书[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -2990,7 +4340,7 @@
    "note": "js已下载"
   },
   {
-   "name": "97tvs[js]",
+   "name": "影视 | 567电影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3000,147 +4350,7 @@
    "note": "js已下载"
   },
   {
-   "name": "茶杯狐 • cupfox.in",
-   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | cokemv[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 996影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 达达龟[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 美益达[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "音频 | A8音乐[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 8号影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | JangoIndex[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 美剧网[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 皮皮鸭[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 秋霞影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 热播之家[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 骚火电影[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 起飞影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | KUBO影视[js]",
+   "name": "影视 | 爱看机器人[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3160,7 +4370,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 我爱跟剧[js]",
+   "name": "影视 | 落攻阁影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3170,207 +4380,37 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 落攻阁影视[V2]",
+   "name": "影视 | KOK影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "磁力 | 极影网[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "夸克 | 校长影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "夸克 | 人人影视搜[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "磁力 | 磁力熊[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | AnFuns[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | 去看吧[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 | i275听书[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 | 有声小说[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | JangoIndex[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 乐鱼影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 免费看[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 41,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源┃360[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源┃芒果[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "弹幕┃我的哔哩[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫┃NT动漫[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "低端[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "团长[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 快看[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 567电影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
    "name": "影视 | 咕噜[V2]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 41,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源 | 360[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 41,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "人人搜[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3380,8 +4420,8 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 曲奇影视[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "name": "官源 • 360",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 42,
@@ -3400,7 +4440,7 @@
    "note": "js已下载"
   },
   {
-   "name": "MV | 爱车MV[js]",
+   "name": "影视 | 开眼视频[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3410,7 +4450,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 大米星球[js]",
+   "name": "影视 | 时光影视[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3420,7 +4460,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 欧帝影院[js]",
+   "name": "影视 | 星辰影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3430,57 +4470,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 朴樱影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 蜥蜴影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 玄天[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 子子影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 华乐影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 南瓜影视[js]",
+   "name": "影视 | 秋霞影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3490,7 +4480,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 369影视[js]",
+   "name": "影视 | 西门[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3500,7 +4490,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 凌云影视[js]",
+   "name": "弹幕 | 哔哩合集[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3510,157 +4500,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 干饭影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 爱迪影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 7喜影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 大米星球[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 思古影视[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "夸克 | 趣盘搜[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "直播 | 虎牙[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 | 播客[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 爱看机器人2[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 热播之家[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 兰花影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "搜索 • 豆瓣",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "新闪雷 • MP4",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "音频 • DJ音乐",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源┃搜狗[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 • 酷6网",
+   "name": "动漫 • 去看吧",
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3670,7 +4510,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 蛋蛋剧[js]",
+   "name": "影视 | Auete[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3680,7 +4520,7 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 爱迪影视[js]",
+   "name": "影视 | 欧帝影院[js]",
    "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3691,76 +4531,6 @@
   },
   {
    "name": "影视 | TVB云播[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 影视之家[V2][js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 宝片[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | 去看吧[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 被窝电影[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 厂长资源[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 思古影视",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 量子影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
@@ -3770,641 +4540,11 @@
    "note": "js已下载"
   },
   {
-   "name": "影视 | 达达龟[js]",
+   "name": "影视 | 悠久影院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
    "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 爱迪[V2][js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 西门[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 | 六月听书[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 米爱影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 皮皮鸭[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 朴樱影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 新视觉影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 大师兄影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 欧乐影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 43,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 芒果",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 搜狗",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "广播 • 蜻蜓FM",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 • 爱上你听书",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 • 酷6网",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 • 网易公版",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "MV┃酷奇[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "310直播",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 秋霞影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "磁力 | 磁力熊[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 乐鱼影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 天天视频[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 胖虎[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | B站影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 吼吼[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "磁力 | 酷吧[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "弹幕 | 哔哩合集[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 44,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 • 有声小说",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "直播┃JustLive[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书┃i275听书[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书┃爱上你听书[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 两个BT[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | B站影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 中国人线上看[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 大米星球[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 | AGE动漫[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 阿布影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | rrdyw[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | meow搜[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 秋霞影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 追剧迷[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 45,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 腾讯",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 • 海洋听书",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源┃爱奇艺[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 • 播客",
-   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "体育 | 88看球[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "体育 | JRKAN直播[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 徕米TV[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 奈飞中文[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 兄弟影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 首播影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "MV | 酷奇[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 思古影视",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 胖虎[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 555影视[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 46,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "音频 • A8音乐",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "奇妙搜[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 188影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 蓝光影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 小白菜电影[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 鑫鑫[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "磁力 | 6V新版[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 免费看[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 小狗影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 47,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -4414,317 +4554,77 @@
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 47,
+   "ms": 43,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "少儿 | 童趣[js]",
+   "name": "影视 | 低端影视[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 47,
+   "ms": 43,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "起飞 | 起飞影院[js]",
+   "name": "影视 | meow搜[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 47,
+   "ms": 43,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "动漫 • Anime1动畫",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "动漫 • 去看吧",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "广播┃蜻蜓FM[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | voflix[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 兄弟影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 69美剧[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 思古影视[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "磁力 | 极影网[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 中国人[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 48,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "广播 | 广播迷FM[js]",
+   "name": "动漫 | 怡萱动漫[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 48,
+   "ms": 43,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "动漫 • 路漫漫",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 49,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 • 博看听书",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 49,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 360",
-   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 49,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 看了么[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 49,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 飞兔影视[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 49,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 两个BT[js]",
+   "name": "影视 | 爱看机器人2[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 49,
+   "ms": 43,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "格斗 | 武享吧[js]",
+   "name": "影视 | 素白白[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 44,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 热播库[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 49,
+   "ms": 44,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 58动漫[js]",
+   "name": "影视 | 69美剧[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 49,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "起飞 | 小宝影院[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 49,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "直播┃虎牙[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 50,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书┃博看听书[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 50,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "趣盘搜[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 50,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 芒果",
-   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 50,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 | 播客[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 50,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | voflix[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 50,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 爱奇艺",
-   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 51,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "爱盘搜[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 51,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 奈飞狗[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 51,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 映迷影院[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 51,
+   "ms": 44,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -4734,137 +4634,67 @@
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 51,
+   "ms": 44,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "MV | 爱车MV[js]",
+   "name": "磁力 | 6V新版[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 51,
+   "ms": 44,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "影视 | 西瓜影院[js]",
+   "name": "弹幕 | 哔哩直播[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 51,
+   "ms": 44,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "电视┃直播",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_live_min.js",
+   "name": "官源 • 360",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 52,
+   "ms": 45,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "影视 | 荐片[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 52,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | UM电影[V2]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 52,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 百度测试[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 52,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "少儿 | 有声绘本[js]",
+   "name": "影视 | 快看[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 52,
+   "ms": 46,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "动漫 | 动漫岛[js]",
+   "name": "影视 | 4k剧院[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 52,
+   "ms": 46,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "官源 • 爱奇艺",
-   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 54,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 刺桐[V2][js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 55,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 69美剧[V2]",
+   "name": "影视 | 曲奇影视[V2]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 56,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "聚合 | 网易公版[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 56,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "听书 • 有声小说",
-   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 57,
+   "ms": 46,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -4874,47 +4704,127 @@
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
+   "ms": 46,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 • 海洋听书",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 47,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 • 有声小说",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 48,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 美剧网[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 48,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源 | 芒果[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 48,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "动漫 • Anime1动畫",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 51,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "听书 • 博看听书",
+   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 51,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 阿布影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 51,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 曲奇影视[V2]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 51,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "起飞 | 华乐影院[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 51,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 539影视[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 55,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 剧迷su[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
    "ms": 58,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "路飞 | 磁力[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_p2p2_min.js",
+   "name": "影视 | 爱看机器人2[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 59,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 荐片[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 60,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "官源 • 优酷",
-   "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 62,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "搜索 | 路飞[js]",
-   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_search3_min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 73,
+   "ms": 71,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -4924,37 +4834,7 @@
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 85,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "电视 | 直播[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_live_min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 86,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "搜索 | 豆瓣[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 87,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "路飞 | 磁力[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_p2p2_min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 101,
+   "ms": 110,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -4964,37 +4844,7 @@
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_search3_min.js",
    "tier": "js",
    "score": 45,
-   "ms": 103,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "体育 | 抓饭体育[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 103,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "体育 | JRKAN直播[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 105,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "网盘 | Alist[js]",
-   "api": "https://clun.top/lib/alist.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 106,
+   "ms": 110,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -5004,17 +4854,17 @@
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 106,
+   "ms": 112,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "网盘 | Alist[js]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/alist.min.js",
+   "name": "搜索 | 豆瓣[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 106,
+   "ms": 112,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -5024,37 +4874,17 @@
    "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 122,
+   "ms": 114,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "apple[js]",
-   "api": "https://clun.top/js/apple.js",
+   "name": "路飞 | 磁力[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_p2p2_min.js",
    "tier": "js",
    "score": 45,
-   "ms": 124,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "电视┃直播",
-   "api": "https://clun.top/lib/live2vod.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 125,
-   "classes": 0,
-   "items": 0,
-   "note": "js已下载"
-  },
-  {
-   "name": "影视 | 咕噜[V2]",
-   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "tier": "js",
-   "score": 45,
-   "ms": 127,
+   "ms": 131,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
@@ -5064,58 +4894,228 @@
    "api": "https://clun.top/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 138,
+   "ms": 137,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "弹幕 | 哔哩影视[js]",
+   "name": "电视┃直播",
+   "api": "https://clun.top/lib/live2vod.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 142,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "电视 | 直播[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_live_min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 169,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "网盘 | Alist[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/alist.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 170,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "网盘 | Alist[js]",
+   "api": "https://clun.top/lib/alist.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 176,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "新闪雷 • MP4",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 182,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "apple[js]",
+   "api": "https://clun.top/js/apple.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 184,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "搜索 • 豆瓣",
+   "api": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 184,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "网盘 | Alist[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/alist.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 193,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "体育 | 抓饭体育[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 196,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "体育 | JRKAN直播[js]",
+   "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 199,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "88看球",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy.min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 214,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "电视┃直播",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_live_min.js",
+   "tier": "js",
+   "score": 45,
+   "ms": 241,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "影视 | 荐片[js]",
    "api": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "tier": "js",
    "score": 45,
-   "ms": 151,
+   "ms": 271,
    "classes": 0,
    "items": 0,
    "note": "js已下载"
   },
   {
-   "name": "影视 • 索尼[直连]",
-   "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
-   "tier": "weak",
-   "score": 25,
-   "ms": 236,
-   "classes": 61,
+   "name": "路飞 | 磁力[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_p2p2_min.js",
+   "tier": "js",
+   "score": 44,
+   "ms": 355,
+   "classes": 0,
    "items": 0,
-   "note": ""
+   "note": "js已下载"
+  },
+  {
+   "name": "官源┃腾讯[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 44,
+   "ms": 500,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源┃芒果[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 44,
+   "ms": 502,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源┃爱奇艺[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 44,
+   "ms": 522,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "搜索 | 路飞[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/lf_search3_min.js",
+   "tier": "js",
+   "score": 44,
+   "ms": 526,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
+  },
+  {
+   "name": "官源┃360[js]",
+   "api": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/lib/drpy2.min.js",
+   "tier": "js",
+   "score": 44,
+   "ms": 530,
+   "classes": 0,
+   "items": 0,
+   "note": "js已下载"
   },
   {
    "name": "金鹰 | 采集",
    "api": "https://jyzyapi.com/api.php/provide/vod/",
    "tier": "weak",
    "score": 25,
-   "ms": 257,
+   "ms": 179,
    "classes": 44,
    "items": 0,
    "note": ""
   },
   {
-   "name": "影视 • 极速[直连]",
-   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+   "name": "ikun | 采集",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "tier": "weak",
-   "score": 24,
-   "ms": 327,
-   "classes": 48,
+   "score": 25,
+   "ms": 281,
+   "classes": 53,
    "items": 0,
    "note": ""
   },
   {
-   "name": "索尼 | 采集 ",
-   "api": "https://suoniapi.com/api.php/provide/vod/",
+   "name": "影视 • 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
    "tier": "weak",
-   "score": 24,
-   "ms": 356,
-   "classes": 61,
+   "score": 25,
+   "ms": 283,
+   "classes": 39,
    "items": 0,
    "note": ""
   },
@@ -5124,38 +5124,58 @@
    "api": "http://ffzy.tv/api.php/provide/vod/",
    "tier": "weak",
    "score": 24,
-   "ms": 377,
+   "ms": 314,
    "classes": 31,
    "items": 0,
    "note": ""
   },
   {
-   "name": "影视 • 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
+   "name": "百度",
+   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
    "tier": "weak",
    "score": 24,
-   "ms": 404,
-   "classes": 39,
+   "ms": 330,
+   "classes": 54,
    "items": 0,
    "note": ""
   },
   {
-   "name": "ikun | 采集",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "name": "影视 • 尤酷[直连]",
+   "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
    "tier": "weak",
    "score": 24,
-   "ms": 459,
-   "classes": 53,
+   "ms": 339,
+   "classes": 29,
    "items": 0,
    "note": ""
   },
   {
-   "name": "索尼┃资源",
-   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "name": "影视 • 索尼[直连]",
+   "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
    "tier": "weak",
    "score": 24,
-   "ms": 474,
+   "ms": 373,
    "classes": 61,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "索尼 | 采集 ",
+   "api": "https://suoniapi.com/api.php/provide/vod/",
+   "tier": "weak",
+   "score": 24,
+   "ms": 427,
+   "classes": 61,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "影视 • 极速[直连]",
+   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+   "tier": "weak",
+   "score": 24,
+   "ms": 536,
+   "classes": 48,
    "items": 0,
    "note": ""
   },
@@ -5163,9 +5183,29 @@
    "name": "无尽 | 采集",
    "api": "https://api.wujinapi.net/api.php/provide/vod/",
    "tier": "weak",
-   "score": 23,
-   "ms": 609,
+   "score": 24,
+   "ms": 541,
    "classes": 63,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "索尼┃资源",
+   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "tier": "weak",
+   "score": 23,
+   "ms": 677,
+   "classes": 61,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "优质 | 采集",
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "tier": "weak",
+   "score": 23,
+   "ms": 752,
+   "classes": 62,
    "items": 0,
    "note": ""
   },
@@ -5174,48 +5214,8 @@
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "tier": "weak",
    "score": 23,
-   "ms": 756,
-   "classes": 33,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "天堂 | 采集",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
-   "tier": "weak",
-   "score": 23,
-   "ms": 853,
-   "classes": 32,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "影视 • 尤酷[直连]",
-   "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
-   "tier": "weak",
-   "score": 23,
    "ms": 863,
-   "classes": 29,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "优质 | 采集",
-   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-   "tier": "weak",
-   "score": 22,
-   "ms": 1100,
-   "classes": 62,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "非凡┃采集",
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
-   "tier": "weak",
-   "score": 20,
-   "ms": 1523,
-   "classes": 31,
+   "classes": 33,
    "items": 0,
    "note": ""
   },
@@ -5223,9 +5223,29 @@
    "name": "非凡 | 采集",
    "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
    "tier": "weak",
-   "score": 19,
-   "ms": 1802,
+   "score": 22,
+   "ms": 1174,
    "classes": 31,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "非凡┃采集",
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
+   "tier": "weak",
+   "score": 22,
+   "ms": 1176,
+   "classes": 31,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "天堂 | 采集",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+   "tier": "weak",
+   "score": 20,
+   "ms": 1727,
+   "classes": 32,
    "items": 0,
    "note": ""
   },
@@ -5233,19 +5253,9 @@
    "name": "360 | 采集",
    "api": "https://360zy.com/api.php/provide/vod/",
    "tier": "weak",
-   "score": 17,
-   "ms": 2689,
+   "score": 19,
+   "ms": 1811,
    "classes": 51,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "艾旦 | 采集",
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
-   "tier": "weak",
-   "score": 10,
-   "ms": 13401,
-   "classes": 70,
    "items": 0,
    "note": ""
   },
@@ -5254,7 +5264,7 @@
    "api": "https://api.wwzy.tv/api.php/provide/vod/",
    "tier": "dead",
    "score": 12,
-   "ms": 1131,
+   "ms": 1133,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -5263,8 +5273,8 @@
    "name": "影视 • 卧龙资源[直连]",
    "api": "https://wolongzyw.com/api.php/provide/vod/?ac=list",
    "tier": "dead",
-   "score": 11,
-   "ms": 1235,
+   "score": 9,
+   "ms": 1844,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -5324,7 +5334,7 @@
    "api": "https://clun.top/js/金牌影视.js",
    "tier": "dead",
    "score": 0,
-   "ms": 9,
+   "ms": 13,
    "classes": 0,
    "items": 0,
    "note": "js:UnicodeEncodeError"
@@ -5334,7 +5344,7 @@
    "api": "https://clun.top/js/荐片.js",
    "tier": "dead",
    "score": 0,
-   "ms": 10,
+   "ms": 14,
    "classes": 0,
    "items": 0,
    "note": "js:UnicodeEncodeError"
@@ -5344,7 +5354,7 @@
    "api": "https://clun.top/js/聚合短剧.js",
    "tier": "dead",
    "score": 0,
-   "ms": 18,
+   "ms": 16,
    "classes": 0,
    "items": 0,
    "note": "js:UnicodeEncodeError"
@@ -5354,17 +5364,7 @@
    "api": "https://api.kuaifan.tv/api.php/provide/vod",
    "tier": "dead",
    "score": 0,
-   "ms": 33,
-   "classes": 0,
-   "items": 0,
-   "note": "URLError"
-  },
-  {
-   "name": "乐视",
-   "api": "https://leshiapi.com/api.php/provide/vod",
-   "tier": "dead",
-   "score": 0,
-   "ms": 40,
+   "ms": 18,
    "classes": 0,
    "items": 0,
    "note": "URLError"
@@ -5374,7 +5374,7 @@
    "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
    "tier": "dead",
    "score": 0,
-   "ms": 48,
+   "ms": 45,
    "classes": 0,
    "items": 0,
    "note": "URLError"
@@ -5384,27 +5384,17 @@
    "api": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodOpen/main/open/bili_open.js",
    "tier": "dead",
    "score": 0,
-   "ms": 120,
+   "ms": 50,
    "classes": 0,
    "items": 0,
    "note": "js:URLError"
   },
   {
-   "name": "四圈 | 采集",
-   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
+   "name": "乐视",
+   "api": "https://leshiapi.com/api.php/provide/vod",
    "tier": "dead",
    "score": 0,
-   "ms": 127,
-   "classes": 0,
-   "items": 0,
-   "note": "URLError"
-  },
-  {
-   "name": "海外看┃采集",
-   "api": "https://haiwaikan.com/api.php/provide/vod",
-   "tier": "dead",
-   "score": 0,
-   "ms": 162,
+   "ms": 80,
    "classes": 0,
    "items": 0,
    "note": "URLError"
@@ -5414,7 +5404,17 @@
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
    "tier": "dead",
    "score": 0,
-   "ms": 167,
+   "ms": 89,
+   "classes": 0,
+   "items": 0,
+   "note": "URLError"
+  },
+  {
+   "name": "四圈 | 采集",
+   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
+   "tier": "dead",
+   "score": 0,
+   "ms": 118,
    "classes": 0,
    "items": 0,
    "note": "URLError"
@@ -5424,7 +5424,7 @@
    "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
    "tier": "dead",
    "score": 0,
-   "ms": 196,
+   "ms": 153,
    "classes": 0,
    "items": 0,
    "note": "HTTPError"
@@ -5434,27 +5434,37 @@
    "api": "https://vs.okcdn100.top/api.php/provide/vod",
    "tier": "dead",
    "score": 0,
-   "ms": 221,
+   "ms": 161,
    "classes": 0,
    "items": 0,
    "note": "HTTPError"
   },
   {
-   "name": "贱贱┃P2P",
+   "name": "海外看┃采集",
+   "api": "https://haiwaikan.com/api.php/provide/vod",
+   "tier": "dead",
+   "score": 0,
+   "ms": 260,
+   "classes": 0,
+   "items": 0,
+   "note": "URLError"
+  },
+  {
+   "name": "茅台 | 采集",
+   "api": "https://mtzy.me/api.php/provide/vod/",
+   "tier": "dead",
+   "score": 0,
+   "ms": 549,
+   "classes": 0,
+   "items": 0,
+   "note": "URLError"
+  },
+  {
+   "name": "有声┃小说",
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
    "tier": "dead",
    "score": 0,
-   "ms": 378,
-   "classes": 0,
-   "items": 0,
-   "note": "js:HTTPError"
-  },
-  {
-   "name": "虎牙┃直播",
-   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.js",
-   "tier": "dead",
-   "score": 0,
-   "ms": 384,
+   "ms": 635,
    "classes": 0,
    "items": 0,
    "note": "js:HTTPError"
@@ -5464,17 +5474,27 @@
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
    "tier": "dead",
    "score": 0,
-   "ms": 396,
+   "ms": 637,
    "classes": 0,
    "items": 0,
    "note": "js:HTTPError"
   },
   {
-   "name": "有声┃小说",
+   "name": "贱贱┃P2P",
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
    "tier": "dead",
    "score": 0,
-   "ms": 403,
+   "ms": 637,
+   "classes": 0,
+   "items": 0,
+   "note": "js:HTTPError"
+  },
+  {
+   "name": "虎牙┃直播",
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.js",
+   "tier": "dead",
+   "score": 0,
+   "ms": 666,
    "classes": 0,
    "items": 0,
    "note": "js:HTTPError"
@@ -5484,17 +5504,7 @@
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
    "tier": "dead",
    "score": 0,
-   "ms": 431,
-   "classes": 0,
-   "items": 0,
-   "note": "js:HTTPError"
-  },
-  {
-   "name": " Jrs┃球迷",
-   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "tier": "dead",
-   "score": 0,
-   "ms": 573,
+   "ms": 737,
    "classes": 0,
    "items": 0,
    "note": "js:HTTPError"
@@ -5504,7 +5514,17 @@
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
    "tier": "dead",
    "score": 0,
-   "ms": 628,
+   "ms": 755,
+   "classes": 0,
+   "items": 0,
+   "note": "js:HTTPError"
+  },
+  {
+   "name": " Jrs┃球迷",
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "tier": "dead",
+   "score": 0,
+   "ms": 787,
    "classes": 0,
    "items": 0,
    "note": "js:HTTPError"
@@ -5514,30 +5534,10 @@
    "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
    "tier": "dead",
    "score": 0,
-   "ms": 636,
+   "ms": 822,
    "classes": 0,
    "items": 0,
    "note": "js:HTTPError"
-  },
-  {
-   "name": "茅台 | 采集",
-   "api": "https://mtzy.me/api.php/provide/vod/",
-   "tier": "dead",
-   "score": 0,
-   "ms": 869,
-   "classes": 0,
-   "items": 0,
-   "note": "URLError"
-  },
-  {
-   "name": "百度",
-   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-   "tier": "dead",
-   "score": 0,
-   "ms": 7138,
-   "classes": 0,
-   "items": 0,
-   "note": "TimeoutError"
   }
  ]
 }
