@@ -5,68 +5,37 @@ import time
 import os
 import shutil
 
-# 基础配置
-SOURCE_FILE = "sources.list"
+# ========== 基础配置 ==========
 OUTPUT_NORMAL = "tvbox_config.json"
 OUTPUT_SENIOR = "tvbox_senior.json"
 HISTORY_DIR = "history"
-TIMEOUT = 5
-MAX_SITES_NORMAL = 100
-MAX_SITES_SENIOR = 60
-SITE_MIN_THRESHOLD = 3
+TIMEOUT = 8
+SITE_MIN_THRESHOLD = 5
 
 # 长辈模式屏蔽词
-BAD_WORDS = ["广告", "推广", "赌博", "色情", "游戏", "充值", "福利", "付费", "引流"]
+BAD_WORDS = ["广告", "推广", "赌博", "色情", "游戏", "充值", "福利", "付费", "引流", "午夜", "惊悚"]
+# 长辈模式优先保留的分类
+PRIORITY_CATE = ["央视", "卫视", "少儿", "动漫", "经典", "戏曲", "电影", "电视剧"]
 
 headers = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; TVBox AutoUpdate)"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; TVBox Mirror)"
 }
 
-def load_base_sources():
-    sources = []
-    if not os.path.exists(SOURCE_FILE):
-        return sources
+def fetch_config(url):
+    """拉取完整配置，保留原生所有字段"""
     try:
-        with open(SOURCE_FILE, "r", encoding="utf-8") as f:
-            for line in f:
-                line = line.strip()
-                if line and not line.startswith("#"):
-                    sources.append(line)
+        r = requests.get(url, timeout=TIMEOUT, headers=headers)
+        r.encoding = "utf-8"
+        data = json.loads(r.text)
+        if isinstance(data, dict) and "sites" in data and isinstance(data["sites"], list):
+            return data
+        return None
     except Exception as e:
-        print(f"读取源列表失败: {e}")
-    return sources
-
-def check_connect(url):
-    try:
-        r = requests.get(url, timeout=TIMEOUT, headers=headers, allow_redirects=True, stream=True)
-        return r.status_code == 200
-    except:
-        return False
-
-def check_json_valid(text):
-    try:
-        data = json.loads(text)
-        if not isinstance(data, dict):
-            return False, None
-        if "sites" not in data or not isinstance(data["sites"], list):
-            return False, None
-        if len(data["sites"]) < 2:
-            return False, None
-        return True, data
-    except:
-        return False, None
-
-def check_site_usable(site):
-    api = site.get("api", "")
-    if not api:
-        return False
-    if api.startswith(("csp_", "dp_", "xpath", "csp_")):
-        return True
-    if api.startswith("http"):
-        return True
-    return True
+        print(f"拉取失败 {url[:40]}: {str(e)[:30]}")
+        return None
 
 def is_senior_fit(site):
+    """判断站点是否适合长辈模式"""
     name = str(site.get("name", ""))
     for w in BAD_WORDS:
         if w in name:
@@ -75,95 +44,90 @@ def is_senior_fit(site):
 
 def main():
     print("=" * 50)
-    print("TVBox 自动源聚合系统 启动")
+    print("TVBox 镜像聚合系统 启动")
     print("=" * 50)
 
-    # 1. 加载源
-    base_sources = load_base_sources()
-    print(f"\n[1/6] 加载到 {len(base_sources)} 个上游源")
-    if len(base_sources) == 0:
-        print("错误：未找到任何源地址")
+    # ========== 核心主源（必须选成熟稳定、自带配套爬虫的源） ==========
+    # 饭太硬源：社区最稳定，站点全，爬虫配套，兼容性最好
+    main_url = "https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fan.json"
+    # 补充源：直播增强、少儿专项
+    live_url = "https://tvbox.cainisi.cf"
+    kids_url = "https://agit.ai/hu/hcr/raw/branch/master/MMM.txt"
+
+    # 1. 拉取主源（作为基底，完整保留所有字段和爬虫）
+    print("\n[1/5] 拉取核心主源...")
+    main_data = fetch_config(main_url)
+    if main_data is None:
+        print("❌ 核心主源拉取失败，终止运行")
+        return
+    print(f"✅ 主源加载成功，站点数：{len(main_data.get('sites', []))}")
+
+    # 2. 拉取补充直播源
+    print("\n[2/5] 拉取直播补充源...")
+    live_data = fetch_config(live_url)
+    extra_lives = live_data.get("lives", []) if live_data else []
+    print(f"✅ 补充直播分组：{len(extra_lives)} 组")
+
+    # 3. 合并去重
+    print("\n[3/5] 合并内容并去重...")
+    # 站点以主源为准，不瞎混其他源的站点（避免爬虫不兼容导致空白）
+    all_sites = main_data.get("sites", [])
+    site_keys = {s.get("key") for s in all_sites}
+
+    # 合并直播，按名称去重
+    all_lives = main_data.get("lives", [])
+    live_names = {l.get("name") for l in all_lives}
+    for live in extra_lives:
+        name = live.get("name", "")
+        if name and name not in live_names:
+            all_lives.append(live)
+            live_names.add(name)
+
+    # 合并解析接口
+    all_parses = main_data.get("parses", [])
+    parse_names = {p.get("name") for p in all_parses}
+
+    print(f"最终站点数：{len(all_sites)}")
+    print(f"最终直播分组：{len(all_lives)}")
+    print(f"最终解析接口：{len(all_parses)}")
+
+    # 4. 熔断校验
+    if len(all_sites) < SITE_MIN_THRESHOLD:
+        print(f"\n⚠️  站点数低于阈值 {SITE_MIN_THRESHOLD}，触发熔断")
         return
 
-    # 2. 拉取并校验
-    print("\n[2/6] 开始拉取并校验源...")
-    all_sites = {}
-    all_lives = []
-    all_parses = {}
-    valid_count = 0
-
-    for idx, url in enumerate(base_sources):
-        print(f"  处理 [{idx+1}/{len(base_sources)}]: {url[:40]}...")
-        try:
-            r = requests.get(url, timeout=TIMEOUT, headers=headers)
-            r.encoding = "utf-8"
-            is_valid, data = check_json_valid(r.text)
-            if not is_valid:
-                print("    × 格式无效，跳过")
-                continue
-            
-            valid_count += 1
-            # 聚合站点
-            for site in data.get("sites", []):
-                key = site.get("key", site.get("name", ""))
-                if not key or key in all_sites:
-                    continue
-                if check_site_usable(site):
-                    all_sites[key] = site
-            
-            # 聚合直播
-            all_lives.extend(data.get("lives", []))
-            
-            # 聚合解析
-            for p in data.get("parses", []):
-                p_name = p.get("name", "")
-                if p_name and p_name not in all_parses:
-                    all_parses[p_name] = p
-            
-            time.sleep(0.2)
-        except Exception as e:
-            print(f"    × 请求失败: {str(e)[:30]}")
-            continue
-
-    site_list = list(all_sites.values())
-    parse_list = list(all_parses.values())
-    print(f"\n[3/6] 校验完成")
-    print(f"  有效上游源: {valid_count}/{len(base_sources)}")
-    print(f"  有效影视站点: {len(site_list)} 个")
-    print(f"  直播分组: {len(all_lives)} 组")
-    print(f"  解析接口: {len(parse_list)} 个")
-
-    # 3. 熔断校验
-    if len(site_list) < SITE_MIN_THRESHOLD:
-        print(f"\n⚠️  有效站点数低于阈值 {SITE_MIN_THRESHOLD}，触发熔断，放弃更新")
-        return
-
-    # 4. 生成配置
-    print("\n[4/6] 生成配置文件...")
+    # 5. 生成标准版配置
+    print("\n[4/5] 生成配置文件...")
     normal_config = {
-        "spider": "https://cdn.jsdelivr.net/gh/q215613905/TVBoxOS@main/spider.jar",
+        # 沿用主源配套的spider，这是站点能正常显示的核心！
+        "spider": main_data.get("spider", "https://cdn.jsdelivr.net/gh/q215613905/TVBoxOS@main/spider.jar"),
         "wallpaper": "https://picsum.photos/1920/1080?blur=2",
-        "sites": site_list[:MAX_SITES_NORMAL],
-        "lives": all_lives[:80],
-        "parses": parse_list[:10],
+        "sites": all_sites,
+        "lives": all_lives,
+        "parses": all_parses,
         "update_time": time.strftime("%Y-%m-%d %H:%M:%S"),
-        "total_sites": min(len(site_list), MAX_SITES_NORMAL)
+        "total_sites": len(all_sites)
     }
 
-    senior_sites = [s for s in site_list if is_senior_fit(s)][:MAX_SITES_SENIOR]
+    # 生成长辈纯净版
+    senior_sites = [s for s in all_sites if is_senior_fit(s)]
+    # 直播只保留前30个主流分组
+    senior_lives = all_lives[:30]
+    senior_parses = all_parses[:5]
+
     senior_config = {
         "spider": normal_config["spider"],
         "wallpaper": "https://picsum.photos/1920/1080?blur=3",
         "sites": senior_sites,
-        "lives": all_lives[:30],
-        "parses": parse_list[:5],
+        "lives": senior_lives,
+        "parses": senior_parses,
         "update_time": normal_config["update_time"],
         "total_sites": len(senior_sites),
         "senior_mode": True
     }
 
-    # 5. 原子更新
-    print("\n[5/6] 原子式更新校验...")
+    # 6. 原子式更新
+    print("\n[5/5] 原子式更新校验...")
     tmp_normal = OUTPUT_NORMAL + ".tmp"
     tmp_senior = OUTPUT_SENIOR + ".tmp"
 
@@ -173,12 +137,11 @@ def main():
         with open(tmp_senior, "w", encoding="utf-8") as f:
             json.dump(senior_config, f, ensure_ascii=False, indent=2)
 
-        # 校验文件
+        # 校验文件有效性
         with open(tmp_normal, "r", encoding="utf-8") as f:
             check_data = json.load(f)
             assert len(check_data["sites"]) >= SITE_MIN_THRESHOLD
 
-        # 覆盖正式文件
         shutil.move(tmp_normal, OUTPUT_NORMAL)
         shutil.move(tmp_senior, OUTPUT_SENIOR)
         print("✅ 配置文件生成成功")
@@ -188,7 +151,6 @@ def main():
             os.makedirs(HISTORY_DIR)
         history_name = f"config_{time.strftime('%Y%m%d_%H%M')}.json"
         shutil.copy(OUTPUT_SENIOR, os.path.join(HISTORY_DIR, history_name))
-        # 保留14个版本
         history_files = sorted(os.listdir(HISTORY_DIR))
         if len(history_files) > 14:
             for old in history_files[:-14]:
@@ -202,7 +164,8 @@ def main():
                 os.remove(f)
         return
 
-    print("\n[6/6] 全部执行完成 🎉")
+    print("\n🎉 全部执行完成！")
+    print(f"长辈版地址：https://cdn.jsdelivr.net/gh/zxas550/tvbox-auto-source@main/tvbox_senior.json")
 
 if __name__ == "__main__":
     main()
