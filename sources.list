@@ -1,49 +1,50 @@
 # ============================================================================
-# TVBox 上游配置采集池
+# TVBox 上游配置采集池 · 2026-12-04 版
 # ----------------------------------------------------------------------------
-# 一行一个地址，# 开头是注释。脚本每次运行都会把这里所有地址拉一遍、
-# 拆出里面的站点、逐条三级校验、合并去重。你随时可以增减。
-#
-# 下面"已验证区"的 8 个地址，是我在 2026-12-04 15:xx 从成都家宽网络实测通过的，
-# 每个都注明了当日响应的站点数。为什么不多写几个？因为没验证过的地址写进去
-# 只会让每次运行多花几十秒去超时，没有实际价值。
-#
-# 若某个地址日后失效，脚本会自动跳过它，不影响其他源。
+# 一行一个地址，# 开头是注释。脚本会把这里所有地址拉一遍、抽站、四级校验。
+# 分区说明：
+#   [核心]   当天实测能解析出最多"直连站"的，排最前，每次必拉
+#   [扩展]   有直连站但数量少或偶发失败的，做冗余
+#   [候选]   今天打不开的，注释保留，哪天恢复取消注释即可
 # ============================================================================
 
-# ---------- 已验证区（实测 200 且 sites 字段完整） ----------
-
-# 维护者 1：liucn / box —— 目前体量最大，234 站点，响应 437ms
-https://raw.liucn.cc/box/m.json
-
-# 维护者 2：liu673cn/box —— 同源的另一条 CDN 线路，做冗余，234 站点
-https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json
-
-# 维护者 3：gaotianliuyun/gao —— 298 站点，三个入口互为备份
-https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json
-https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
-https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
-
-# 维护者 4：gao 的另外两个精简版，站点少但更稳
+# ---------------------------- [核心] ----------------------------
+# 20 个直连站 / 1772ms —— 当前质量最好的一条
+https://clun.top/box.json
+# 15 个直连站 / 1204ms
+https://cdn.jsdelivr.net/gh/qist/tvbox@master/jsm.json
+# 7 个直连站 / 1201ms
 https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json
+# 7 个直连站 / 3269ms
 https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0825.json
 
-# 维护者 5：jundie —— 24 站点
-# 注意：它配置里的 jar 已 404，所以只能贡献其中的直连 CMS 站点，
-#       脚本会自动丢掉它的 jar 型站点，不会造成空壳。
-http://home.jundie.top:81/top98.json
+# ---------------------------- [扩展] ----------------------------
+# 6 个直连站 / 1822ms
+https://clun.top/jsm.json
+# 6 个直连站 / 1048ms
+https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fongmi.json
+# 1 个直连站 / 1646ms
+https://clun.top/aa.json
+# qist 的原始线路，与 jsDelivr 互为备份
+https://raw.githubusercontent.com/qist/tvbox/master/jsm.json
+# 19 站，直连少但稳定，作为长尾
+https://pastebin.com/raw/sbPpDm9G
 
-# ---------- 你自己的云端自动源（部署完第一部分后取消下面这行注释） ----------
-# 这一步很关键：把你的仓库也放进采集池，等于"自己采集自己"，
-# 形成一个持续扩大的池子，越跑站点越多。
-# https://cdn.jsdelivr.net/gh/zxas550/tvbox-auto-source@main/tvbox_senior.json
+# ---------------------------- [候选 · 今天打不开] ----------------------------
+# 以下地址今天实测失败，注释保留。恢复后去掉 # 即自动纳入。
+# https://raw.liucn.cc/box/m.json                     # 今天返回非 JSON
+# https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json # 今天返回非 JSON
+# https://raw.githubusercontent.com/c120487/00/main/00814.txt  # 今天返回非 JSON
+# https://jijietvbox.lol/tv/xiaosa.json               # 111 站但 0 直连
+# https://jijietvbox.lol/tv/wangxiaoer.json           # 96 站但 0 直连
+# https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json # 298 站全 jar
+# http://home.jundie.top:81/top98.json                # 24 站全 jar
+# https://agit.ai/ddx/TVBox/raw/master/d.json         # 多仓，30s 超时
+# https://tvkj.top/DC.txt                             # 404
+# https://9877.kstore.space/one.json                  # 404
 
-# ---------- 备选区（当日实测不可达，保留待其恢复，默认注释掉） ----------
-# 这几条是圈内流传较广的地址，但今天从本机网络打不开。放在这里是为了
-# 万一哪天恢复了，你取消注释就能用。不注释掉会让每次运行多等 30 秒。
-# https://agit.ai/hu/hcr/raw/branch/master/MMM.txt
-# https://raw.gitmirror.com/gaotianliuyun/gao/master/js.json
-# https://mirror.ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
-# https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fan.json
-# https://cdn.jsdelivr.net/gh/yoursmile66/TVBox@main/XC.json
-# https://cdn.jsdelivr.net/gh/fish2018/tvbox@master/js.json
+# ---------------------------- [js 富矿补充] ----------------------------
+# 298 站，其中 227 个 js 型；抽检 40 个 js 文件全部可下载
+https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json
+# 同类冗余线路
+https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
