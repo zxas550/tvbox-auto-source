@@ -1,5 +1,14 @@
 name: 自动更新订阅源
 
+# ============================================================================
+# 每天北京时间 02:00 与 12:00 各跑一次，也可在 Actions 页面手动触发。
+#
+# 时区换算：GitHub 的 cron 一律按 UTC 计算，北京时间 = UTC+8
+#   北京时间 02:00  →  UTC 18:00（前一天）  →  '0 18 * * *'
+#   北京时间 12:00  →  UTC 04:00            →  '0 4 * * *'
+# 别写成 0 2 * * *，那是 UTC 02:00，等于北京时间上午 10 点。
+# ============================================================================
+
 on:
   schedule:
     - cron: '0 18 * * *'
@@ -16,7 +25,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 50
 
     steps:
       - name: 检出仓库
@@ -27,23 +36,35 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 采集与三级校验
+      - name: 采集与四级校验
         id: collect
         run: |
-          python auto_collect.py --sources sources.list --out . --min-sites 3
+          python auto_collect.py
         continue-on-error: true
 
       - name: 查看结果
         run: |
           echo "退出码：${{ steps.collect.outcome }}"
-          ls -lh tvbox_full.json tvbox_senior.json report.json 2>/dev/null || true
+          ls -lh tvbox_full.json tvbox_senior.json live.txt report.json 2>/dev/null || true
+          python - <<'PY'
+          import json, os
+          for f in ("tvbox_full.json", "tvbox_senior.json"):
+              if os.path.exists(f):
+                  d = json.load(open(f, encoding="utf-8"))
+                  print("%s: %d 个站点 / %d 条直播，更新于 %s"
+                        % (f, len(d.get("sites", [])), len(d.get("lives", [])), d.get("update_time")))
+          if os.path.exists("report.json"):
+              r = json.load(open("report.json", encoding="utf-8"))
+              print("体检: 能播 %s / 可列 %s / js可用 %s / 弱 %s / 死 %s"
+                    % (r.get("能播(L4)"), r.get("可列(L2)"), r.get("js可用"), r.get("弱(L1)"), r.get("死")))
+          PY
 
       - name: 提交并推送
         if: steps.collect.outcome == 'success'
         run: |
           git config user.name  "tvbox-auto-bot"
           git config user.email "tvbox-auto-bot@users.noreply.github.com"
-          git add tvbox_full.json tvbox_senior.json report.json
+          git add tvbox_full.json tvbox_senior.json live.txt report.json
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
           else
@@ -55,4 +76,5 @@ jobs:
       - name: 失败时说明
         if: steps.collect.outcome != 'success'
         run: |
-          echo "::warning::本次采集可用站点不足 3 个，已保留线上旧配置未覆盖。"
+          echo "::warning::本次通过校验的站点不足下限，已保留线上旧配置未覆盖。"
+          echo "请查看上一次 report.json，确认 sources.list 里的地址是否整批失效。"
