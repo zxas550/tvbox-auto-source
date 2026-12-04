@@ -1,32 +1,58 @@
-name: 自动更新TVBox源
+name: 自动更新订阅源
+
 on:
   schedule:
-    - cron: '0 18 * * *'  # 北京时间凌晨2点
-    - cron: '0 4 * * *'   # 北京时间中午12点
-  workflow_dispatch:      # 支持手动触发
+    - cron: '0 18 * * *'
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-collect
+  cancel-in-progress: false
 
 jobs:
-  update:
+  collect:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
+
     steps:
-      - name: 检出仓库代码
+      - name: 检出仓库
         uses: actions/checkout@v4
 
-      - name: 配置Python环境
+      - name: 安装 Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: 安装依赖
-        run: pip install requests
-
-      - name: 执行聚合脚本
-        run: python auto_collect.py
-
-      - name: 提交更新结果
+      - name: 采集与三级校验
+        id: collect
         run: |
-          git config user.name "AutoUpdate Bot"
-          git config user.email "bot@github.com"
-          git add -A
-          git commit -m "自动更新 - $(date +'%Y-%m-%d %H:%M')" || echo "无内容更新"
-          git push
+          python auto_collect.py --sources sources.list --out . --min-sites 3
+        continue-on-error: true
+
+      - name: 查看结果
+        run: |
+          echo "退出码：${{ steps.collect.outcome }}"
+          ls -lh tvbox_full.json tvbox_senior.json report.json 2>/dev/null || true
+
+      - name: 提交并推送
+        if: steps.collect.outcome == 'success'
+        run: |
+          git config user.name  "tvbox-auto-bot"
+          git config user.email "tvbox-auto-bot@users.noreply.github.com"
+          git add tvbox_full.json tvbox_senior.json report.json
+          if git diff --staged --quiet; then
+            echo "内容无变化，跳过提交"
+          else
+            git commit -m "chore(auto): 更新订阅源 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+            git push
+            echo "已推送"
+          fi
+
+      - name: 失败时说明
+        if: steps.collect.outcome != 'success'
+        run: |
+          echo "::warning::本次采集可用站点不足 3 个，已保留线上旧配置未覆盖。"
