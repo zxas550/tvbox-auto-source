@@ -176,6 +176,20 @@
       "ext": "https://lgyy.tv/vodshow/{cateId}--------{catePg}---.html"
     },
     {
+      "key": "drpy_js_ddys",
+      "name": "低端影视(DRPY)",
+      "type": 3,
+      "api": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
+      "ext": "http://home.jundie.top:666/JS/dr_py/js/ddys.js"
+    },
+    {
+      "key": "drpy_js_akjs",
+      "name": "爱看机器人(DRPY)",
+      "type": 3,
+      "api": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
+      "ext": "http://home.jundie.top:666/JS/dr_py/js/爱看机器人.js"
+    },
+    {
       "key": "csp_xb_zbk",
       "name": "真不卡(XBiu)",
       "type": 3,
@@ -348,7 +362,7 @@
       }
     }
   ],
-  "update_time": "2026-12-04 05:34:39",
-  "total_sites": 22,
+  "update_time": "2026-12-04 06:04:23",
+  "total_sites": 24,
   "senior_mode": true
 }
