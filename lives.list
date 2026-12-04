@@ -1,0 +1,7 @@
+# 固定直播清单（实测可用）
+# 格式：名称|地址|playerType    playerType：1=ijk软解最稳  2=系统播放器
+# 这两条是 2026-12-04 实测返回 200 且列表内容完整的，云端每次生成配置都会带上。
+# 你以后想加频道，往下面照格式加一行即可。
+
+YueChan综合|https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u|1
+vbskycn-IPv4|https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt|1

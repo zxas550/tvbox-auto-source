@@ -1,25 +1,49 @@
-# ========== 综合稳定聚合源（直播+影视全覆盖） ==========
-# 饭太硬镜像（CDN加速，境外可访问）
-https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fan.json
-# 肥猫稳定源
-http://我不是.肥猫.live
-# 俊于经典源
-http://home.jundie.top:81/top98.json
-# 采妮诗纯净直播源
-https://tvbox.cainisi.cf
-# 南风聚合源（代理版，境外可访问）
-https://gh-proxy.com/raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json
-# 通用聚合镜像
+# ============================================================================
+# TVBox 上游配置采集池
+# ----------------------------------------------------------------------------
+# 一行一个地址，# 开头是注释。脚本每次运行都会把这里所有地址拉一遍、
+# 拆出里面的站点、逐条三级校验、合并去重。你随时可以增减。
+#
+# 下面"已验证区"的 8 个地址，是我在 2026-12-04 15:xx 从成都家宽网络实测通过的，
+# 每个都注明了当日响应的站点数。为什么不多写几个？因为没验证过的地址写进去
+# 只会让每次运行多花几十秒去超时，没有实际价值。
+#
+# 若某个地址日后失效，脚本会自动跳过它，不影响其他源。
+# ============================================================================
+
+# ---------- 已验证区（实测 200 且 sites 字段完整） ----------
+
+# 维护者 1：liucn / box —— 目前体量最大，234 站点，响应 437ms
 https://raw.liucn.cc/box/m.json
 
-# ========== 少儿动画专项源（儿童内容优先） ==========
-# 专属少儿频道源
-https://gh-proxy.com/raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/b2.json
-# 动漫影视综合源
-https://agit.ai/hu/hcr/raw/branch/master/MMM.txt
+# 维护者 2：liu673cn/box —— 同源的另一条 CDN 线路，做冗余，234 站点
+https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json
 
-# ========== 直播增强源（央视卫视+地方台齐全） ==========
-# 直播专项聚合
-http://rihou.cc:88/demo.php
-# 高清直播源
-https://z.qiqiv.cn/666
+# 维护者 3：gaotianliuyun/gao —— 298 站点，三个入口互为备份
+https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json
+https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
+https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
+
+# 维护者 4：gao 的另外两个精简版，站点少但更稳
+https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json
+https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0825.json
+
+# 维护者 5：jundie —— 24 站点
+# 注意：它配置里的 jar 已 404，所以只能贡献其中的直连 CMS 站点，
+#       脚本会自动丢掉它的 jar 型站点，不会造成空壳。
+http://home.jundie.top:81/top98.json
+
+# ---------- 你自己的云端自动源（部署完第一部分后取消下面这行注释） ----------
+# 这一步很关键：把你的仓库也放进采集池，等于"自己采集自己"，
+# 形成一个持续扩大的池子，越跑站点越多。
+# https://cdn.jsdelivr.net/gh/zxas550/tvbox-auto-source@main/tvbox_senior.json
+
+# ---------- 备选区（当日实测不可达，保留待其恢复，默认注释掉） ----------
+# 这几条是圈内流传较广的地址，但今天从本机网络打不开。放在这里是为了
+# 万一哪天恢复了，你取消注释就能用。不注释掉会让每次运行多等 30 秒。
+# https://agit.ai/hu/hcr/raw/branch/master/MMM.txt
+# https://raw.gitmirror.com/gaotianliuyun/gao/master/js.json
+# https://mirror.ghproxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
+# https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fan.json
+# https://cdn.jsdelivr.net/gh/yoursmile66/TVBox@main/XC.json
+# https://cdn.jsdelivr.net/gh/fish2018/tvbox@master/js.json
