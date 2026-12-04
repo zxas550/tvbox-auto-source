@@ -46,12 +46,20 @@ def log(msg):
 
 
 def http(url, timeout, limit=4 * 1024 * 1024, rng=None):
-    h = {"User-Agent": UA}
+    # Accept-Encoding: identity —— 否则部分站点回 gzip，json/text 解析直接废掉
+    h = {"User-Agent": UA, "Accept-Encoding": "identity"}
     if rng:
         h["Range"] = rng
     req = urllib.request.Request(url, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.status, r.read(limit), r.headers.get("Content-Type", "") or ""
+        data = r.read(limit)
+        if data[:2] == b"\x1f\x8b":
+            try:
+                import gzip
+                data = gzip.decompress(data)
+            except Exception:
+                pass
+        return r.status, data, r.headers.get("Content-Type", "") or ""
 
 
 # ---------------------------------------------------------------- 配置源处理
@@ -446,6 +454,13 @@ def main():
         seen_u.add(lv["url"])
         lives.append(lv)
     log("最终直播源 %d 条（自选 %d + 上游 %d）" % (len(lives), len(curated_ok), len(pool_ok)))
+
+    # 自建精选清单放最前：只含实测可播频道，托管在 jsDelivr 上，国内电视端能拉到
+    repo = os.environ.get("GITHUB_REPOSITORY") or "zxas550/tvbox-auto-source"
+    own_live = "https://cdn.jsdelivr.net/gh/%s@main/live.m3u" % repo
+    lives.insert(0, {"name": "精选直播(央视卫视)", "type": 0, "url": own_live,
+                     "playerType": 1, "epg": "http://ep1.tmuyun.com/?ch={name}&date={date}",
+                     "logo": "https://epg.112114.xyz/logo/{name}.png"})
 
     head = {
         "update_time": time.strftime("%Y-%m-%d %H:%M:%S"),
