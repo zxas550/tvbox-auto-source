@@ -1,0 +1,12 @@
+{
+ "urls": [
+  {
+   "name": "🧸 儿童专区",
+   "url": "https://cdn.jsdelivr.net/gh/zxas550/tvbox-auto-source@main/kids.json"
+  },
+  {
+   "name": "🎬 全家影院",
+   "url": "https://cdn.jsdelivr.net/gh/zxas550/tvbox-auto-source@main/all.json"
+  }
+ ]
+}

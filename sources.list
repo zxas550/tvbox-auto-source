@@ -1,15 +1,14 @@
 # ============================================================================
-# TVBox 上游配置采集池 · 2026-12-04 版
+# TVBox 上游配置采集池 · 2026-12-05 实测版
 # ----------------------------------------------------------------------------
-# 一行一个地址，# 开头是注释。脚本会把这里所有地址拉一遍、抽站、四级校验。
-# 分区说明：
-#   [核心]   当天实测能解析出最多"直连站"的，排最前，每次必拉
-#   [扩展]   有直连站但数量少或偶发失败的，做冗余
-#   [候选]   今天打不开的，注释保留，哪天恢复取消注释即可
+# 一行一个地址，# 开头是注释。auto_collect.py 会逐个拉取、抽直连站、四级校验。
+# 标注里的「N站/M直连」是 2026-12-05 当天实测值，仅供参考，站点域名随时会变。
 # ============================================================================
 
-# ---------------------------- [核心] ----------------------------
-# 20 个直连站 / 1772ms —— 当前质量最好的一条
+# ---------------------------- [核心 · 直连站多] ----------------------------
+# 87 站 / 28 个直连站 —— 实测当前直连密度最高的一条
+https://clun.top/fun.json
+# 20 个直连站 / 1772ms
 https://clun.top/box.json
 # 15 个直连站 / 1204ms
 https://cdn.jsdelivr.net/gh/qist/tvbox@master/jsm.json
@@ -18,33 +17,31 @@ https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json
 # 7 个直连站 / 3269ms
 https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0825.json
 
-# ---------------------------- [扩展] ----------------------------
-# 6 个直连站 / 1822ms
-https://clun.top/jsm.json
+# ---------------------------- [扩展 · 做冗余] ----------------------------
 # 6 个直连站 / 1048ms
 https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fongmi.json
 # 1 个直连站 / 1646ms
 https://clun.top/aa.json
-# qist 的原始线路，与 jsDelivr 互为备份
+# 3 个直连站，48 站
+https://dxawi.github.io/0/0.json
+# qist 原始线路，与 jsDelivr 互为备份
 https://raw.githubusercontent.com/qist/tvbox/master/jsm.json
-# 19 站，直连少但稳定，作为长尾
+# 106 站但直连仅 1 个，作长尾
+https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/api.json
+# 19 站，直连少但稳定
 https://pastebin.com/raw/sbPpDm9G
 
-# ---------------------------- [候选 · 今天打不开] ----------------------------
-# 以下地址今天实测失败，注释保留。恢复后去掉 # 即自动纳入。
-# https://raw.liucn.cc/box/m.json                     # 今天返回非 JSON
-# https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json # 今天返回非 JSON
-# https://raw.githubusercontent.com/c120487/00/main/00814.txt  # 今天返回非 JSON
-# https://jijietvbox.lol/tv/xiaosa.json               # 111 站但 0 直连
-# https://jijietvbox.lol/tv/wangxiaoer.json           # 96 站但 0 直连
-# https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json # 298 站全 jar
-# http://home.jundie.top:81/top98.json                # 24 站全 jar
-# https://agit.ai/ddx/TVBox/raw/master/d.json         # 多仓，30s 超时
-# https://tvkj.top/DC.txt                             # 404
-# https://9877.kstore.space/one.json                  # 404
-
-# ---------------------------- [js 富矿补充] ----------------------------
-# 298 站，其中 227 个 js 型；抽检 40 个 js 文件全部可下载
-https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json
-# 同类冗余线路
-https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json
+# ---------------------------- [候选 · 当天打不开或全 jar] ----------------------------
+# 以下当天实测失败，注释保留，恢复后去掉 # 即自动纳入。
+# https://9280.kstore.space/wex.json                    # 98 站 / 0 直连
+# https://gitlink.org.cn/sunxiaodong/tvbox/raw/master/0825.json  # 0 直连
+# https://raw.liucn.cc/box/m.json                       # 返回非 JSON
+# https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json  # 返回非 JSON
+# https://raw.githubusercontent.com/c120487/00/main/00814.txt   # 返回非 JSON
+# https://jijietvbox.lol/tv/xiaosa.json                 # 111 站 / 0 直连
+# https://jijietvbox.lol/tv/wangxiaoer.json             # 96 站 / 0 直连
+# https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json  # 298 站全 jar/js
+# http://home.jundie.top:81/top98.json                  # 24 站全 jar
+# https://agit.ai/ddx/TVBox/raw/master/d.json           # 多仓，30s 超时
+# https://tvkj.top/DC.txt                               # 404
+# https://9877.kstore.space/one.json                    # 404
