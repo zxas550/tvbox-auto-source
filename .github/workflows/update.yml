@@ -1,8 +1,8 @@
 name: 自动更新订阅源
 
 # 每天北京时间 02:00 与 12:00 各跑一次，也可在 Actions 页面手动 Run workflow。
-# 北京时间 02:00 → UTC 18:00（前一天）→ '0 18 * * *'
-# 北京时间 12:00 → UTC 04:00           → '0 4 * * *'
+# 采集链：auto_collect.py（单仓全量 + 四级校验）→ build_multi.py（派生三仓）
+# 产物：tvbox_full.json / kids.json / all.json / backup.json / multi.json
 
 on:
   schedule:
@@ -35,33 +35,25 @@ jobs:
         run: |
           set -x
           python -V
-          pwd
           ls -la
-          echo "--- auto_collect.py 前 3 字节（应为 23 33 21 或注释起始，不应是 EF BB BF）"
-          head -c 3 auto_collect.py | xxd || true
-          wc -c auto_collect.py sources.list live_sources.list
           echo "--- 语法检查"
-          python -m py_compile auto_collect.py && echo "语法 OK"
+          python -m py_compile auto_collect.py && echo "auto_collect OK"
+          python -m py_compile build_multi.py && echo "build_multi OK"
 
       - name: 采集与四级校验
         run: |
           set -o pipefail
           python -u auto_collect.py 2>&1 | tee collect.log
 
-      - name: 直播转存（只留真能播的频道）
+      - name: 派生多仓（儿童 / 全家 / 备用）
         run: |
           set -o pipefail
-          python -u build_live.py 2>&1 | tee live.log || echo "::warning::直播转存失败，保留线上旧 live.m3u"
-
-      - name: 儿童专源（直连站在前，csp 站备用）
-        run: |
-          set -o pipefail
-          python -u build_child.py 2>&1 | tee child.log || echo "::warning::儿童源构建失败，保留线上旧 tvbox_child.json"
+          python -u build_multi.py --input tvbox_full.json 2>&1 | tee multi.log
 
       - name: 刷新 jsDelivr 缓存
         if: always()
         run: |
-          for f in tvbox_full.json live.m3u tvbox_child.json; do
+          for f in tvbox_full.json kids.json all.json backup.json multi.json; do
             curl -sS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" -o /dev/null \
               && echo "已刷新 $f" || echo "::warning::$f 刷新失败"
           done
@@ -69,21 +61,18 @@ jobs:
       - name: 结果摘要
         if: always()
         run: |
-          echo "=== 日志尾部 ==="
-          tail -n 40 collect.log || true
-          echo "=== 产出文件 ==="
-          ls -lh tvbox_full.json tvbox_senior.json live.txt report.json 2>/dev/null || true
+          echo "=== 多仓派生日志 ==="
+          tail -n 30 multi.log || true
           python - <<'PY'
           import json, os
-          for f in ("tvbox_full.json", "tvbox_senior.json"):
+          for f in ("tvbox_full.json", "kids.json", "all.json"):
               if os.path.exists(f):
                   d = json.load(open(f, encoding="utf-8"))
-                  print("%s: %d 个站点 / %d 条直播 / 更新于 %s"
-                        % (f, len(d.get("sites", [])), len(d.get("lives", [])), d.get("update_time")))
-          if os.path.exists("report.json"):
-              r = json.load(open("report.json", encoding="utf-8"))
-              print("体检: 能播 %s / 可列 %s / js可用 %s / 弱 %s / 死 %s"
-                    % (r.get("能播(L4)"), r.get("可列(L2)"), r.get("js可用"), r.get("弱(L1)"), r.get("死")))
+                  print("%-18s %3d 站" % (f, len(d.get("sites", []))))
+          if os.path.exists("multi_report.json"):
+              r = json.load(open("multi_report.json", encoding="utf-8"))
+              print("剔除成人域名 %d 个 / 含敏感分类的站 %d 个"
+                    % (len(r.get("剔除成人域名", [])), len(r.get("含敏感分类的站", []))))
           PY
 
       - name: 提交并推送
@@ -91,9 +80,9 @@ jobs:
         run: |
           git config user.name  "tvbox-auto-bot"
           git config user.email "tvbox-auto-bot@users.noreply.github.com"
-          git add tvbox_full.json tvbox_senior.json live.txt report.json
-          git add live.m3u live_report.json 2>/dev/null || true
-          git add tvbox_child.json 2>/dev/null || true
+          git add tvbox_full.json report.json 2>/dev/null || true
+          git add kids.json all.json backup.json multi.json multi_report.json 2>/dev/null || true
+          git add tvbox_senior.json live.txt 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
           else
@@ -109,6 +98,8 @@ jobs:
           name: collect-log
           path: |
             collect.log
+            multi.log
             report.json
+            multi_report.json
           if-no-files-found: ignore
           retention-days: 7
