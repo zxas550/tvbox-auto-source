@@ -38,6 +38,38 @@ API_TIMEOUT = 7
 STREAM_TIMEOUT = 7
 PLAY_EXT = (".m3u8", ".mp4", ".flv", ".mkv", ".ts")
 
+# ---------------------------------------------------------------- 关键开关
+# 云端只放直连站（type 0/1）。
+# 原因（实测）：type 3 的 js 站在电视端要逐个下载 drpy2.min.js 再执行，才能拿到分类；
+# 之前一份 553 站的配置里有 511 个 js 站、其中 224 个的加载器指向国内不可达的
+# raw.githubusercontent.com，App 一启动就逐个等超时 —— 界面卡死、闪退都是这么来的。
+# 所以采集阶段直接丢弃 js 站，不再只是"排到后面"。
+DROP_JS = True
+
+# 固定置顶的直连站：本机实测「分类 + 片单 + 播放地址」三项都通过的，永远排在最前。
+# 采集结果里如果也有同一个 api，就去重，不会重复出现。
+FIXED_SITES = [
+    {"key": "ff_feifan", "name": "🐎非凡·动漫", "type": 1,
+     "api": "http://ffzy5.tv/api.php/provide/vod/"},
+    {"key": "hn_hongniu", "name": "🐂红牛·动漫", "type": 1,
+     "api": "https://www.hongniuzy2.com/api.php/provide/vod/"},
+    {"key": "hh_huohu", "name": "🦊火狐·动漫", "type": 1,
+     "api": "https://hhzyapi.com/api.php/provide/vod/"},
+    {"key": "jy_jinying", "name": "🦅金鹰·动漫", "type": 1,
+     "api": "http://jinyingzy.com/provide/vod/"},
+    {"key": "gs_guangsu", "name": "💨光速·动漫", "type": 1,
+     "api": "https://api.guangsuapi.com/api.php/provide/vod/"},
+    {"key": "wj_wujin", "name": "♾无尽·动漫", "type": 1,
+     "api": "https://api.wujinapi.com/api.php/provide/vod/"},
+    {"key": "hy_huya", "name": "🐯虎牙·动漫", "type": 1,
+     "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8"},
+    {"key": "md_modu", "name": "🏙魔都·动漫", "type": 1,
+     "api": "https://www.mdzyapi.com/api.php/provide/vod/"},
+    {"key": "lz_liangzi", "name": "🐝量子·动漫", "type": 1,
+     "api": "https://lzizy1.com/api.php/provide/vod/"},
+]
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -381,14 +413,19 @@ def main():
             log("  + %4d 站  %s" % (len(o.get("sites") or []), url))
 
     seen, sites = set(), []
+    js_dropped = [0]
     for base, o in configs:
         for s in (o.get("sites") or []):
             if not isinstance(s, dict):
                 continue
             typ = str(s.get("type"))
             api = str(s.get("api", "")).strip()
-            # type 0/1：直连 CMS；type 3 且 api 是 .js：drpy，客户端 JsLoader 可跑
+            # type 0/1：直连 CMS；type 3 且 api 是 .js：drpy，需要客户端下载执行
             is_js = (typ == "3" and api.lower().split("?")[0].endswith(".js"))
+            if is_js and DROP_JS:
+                # 见文件头 DROP_JS 说明：js 站会让电视端逐个下载脚本，站多必卡
+                js_dropped[0] += 1
+                continue
             if typ not in ("0", "1") and not is_js:
                 continue
             api = urllib.parse.urljoin(base, api)
@@ -405,7 +442,7 @@ def main():
                 continue
             seen.add(k)
             sites.append(s)
-    log("直连站去重后 %d 个，开始四级校验…" % len(sites))
+    log("直连站去重后 %d 个（丢弃 js 站 %d 个），开始四级校验…" % (len(sites), js_dropped[0]))
 
     results, done = [], 0
     with cf.ThreadPoolExecutor(max_workers=8) as ex:
@@ -439,6 +476,21 @@ def main():
         if r.get("ext"):
             item["ext"] = r.get("ext")
         out_sites.append(item)
+
+    # 实测通过的直连站强制置顶（去重：同一个 api 不重复出现）
+    have = set(api_key(s.get("api")) for s in out_sites)
+    pinned = []
+    for s in FIXED_SITES:
+        if api_key(s["api"]) in have:
+            continue
+        item = dict(s)
+        item.update({"searchable": 1, "quickSearch": 1, "filter": 1})
+        pinned.append(item)
+    if pinned:
+        out_sites = pinned + out_sites
+    out_sites = [s for s in out_sites if str(s.get("type")) in ("0", "1")]
+    log("输出 %d 个直连站（置顶 %d 个实测站），js 站 %d 个"
+        % (len(out_sites), len(pinned), sum(1 for s in out_sites if str(s.get("type")) == "3")))
 
     # 直播：先验自己点名的（放最前），再验上游配置自带的
     curated = [{"name": "主用直播%d" % (i + 1), "type": 0, "url": u, "playerType": 1,

@@ -1,0 +1,204 @@
+{
+ "wallpaper": "https://www.loliapi.com/acg/",
+ "sites": [
+  {
+   "key": "ff_feifan",
+   "name": "🐎非凡·动画",
+   "type": 1,
+   "api": "http://ffzy5.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "hn_hongniu",
+   "name": "🐂红牛·动画",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "hh_huohu",
+   "name": "🦊火狐·动画",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "jy_jinying",
+   "name": "🦅金鹰·动画",
+   "type": 1,
+   "api": "http://jinyingzy.com/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "gs_guangsu",
+   "name": "💨光速·动画",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "wj_wujin",
+   "name": "♾无尽·动画",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "hy_huya",
+   "name": "🐯虎牙·动画",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "md_modu",
+   "name": "🏙魔都·动画",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "lz_liangzi",
+   "name": "🐝量子·动画",
+   "type": 1,
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "儿童儿歌",
+    "动画片",
+    "国产动漫",
+    "中国动漫",
+    "欧美动漫",
+    "海外动漫",
+    "动漫电影",
+    "有声动漫"
+   ]
+  }
+ ],
+ "parses": [
+  {
+   "name": "王",
+   "type": 1,
+   "url": "http://122.228.84.103:7777/api/?key=4Dk5tdayvY6NZufEMG&url="
+  },
+  {
+   "name": "二",
+   "type": 1,
+   "url": "http://110.42.7.182:880/api/?key=7e84f07dc78fbb3406d64a1ab7d966b3&url="
+  },
+  {
+   "name": "小",
+   "type": 1,
+   "url": "http://43.136.176.188:91/api/?key=4ef232e96172b0bda78d393c695fe7c4&url="
+  },
+  {
+   "name": "帅",
+   "type": 1,
+   "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
+  }
+ ],
+ "ads": [
+  "mozai.4gtv.tv",
+  "pv.vipwm.cc",
+  "static-mozai.4gtv.tv"
+ ],
+ "update_time": "2026-12-05 09:17:03"
+}
