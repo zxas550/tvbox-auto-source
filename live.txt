@@ -5,6 +5,6 @@
 主用直播2,https://peterhchina.github.io/iptv/IPTV-V4.m3u
 LIVEfl,https://raw.githubusercontent.com/zeee-u/lzh06/main/fl.m3u
 Guovin,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+suxuang,https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 gambiarras,https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 Kimentanm,https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
-suxuang,https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
