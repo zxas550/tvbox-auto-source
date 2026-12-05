@@ -1,5 +1,5 @@
 {
- "update_time": "2026-12-05 01:58:42",
+ "update_time": "2026-12-05 04:57:45",
  "wallpaper": "",
  "sites": [
   {
@@ -93,6 +93,18 @@
    "filter": 1
   },
   {
+   "key": "艾旦",
+   "name": "艾旦 | 采集",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "ext": {
+    "proxy": "proxy"
+   }
+  },
+  {
    "key": "新浪",
    "name": "新浪 | 采集",
    "type": 1,
@@ -120,31 +132,19 @@
    "filter": 1
   },
   {
-   "key": "艾旦",
-   "name": "艾旦 | 采集",
+   "key": "建安采集",
+   "name": "影视 • 建安",
    "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
-   "filter": 1,
-   "ext": {
-    "proxy": "proxy"
-   }
+   "filter": 1
   },
   {
    "key": "量子",
    "name": "量子┃采集",
    "type": 0,
    "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "建安采集",
-   "name": "影视 • 建安",
-   "type": 1,
-   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -168,15 +168,6 @@
    "filter": 1
   },
   {
-   "key": "金鹰",
-   "name": "金鹰 | 采集",
-   "type": 1,
-   "api": "https://jyzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "极速资源",
    "name": "影视 • 极速[直连]",
    "type": 1,
@@ -195,10 +186,19 @@
    "filter": 1
   },
   {
-   "key": "索尼资源",
-   "name": "索尼┃资源",
+   "key": "金鹰",
+   "name": "金鹰 | 采集",
    "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
+   "api": "https://jyzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "ikun",
+   "name": "ikun | 采集",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -213,19 +213,19 @@
    "filter": 1
   },
   {
-   "key": "索尼",
-   "name": "索尼 | 采集 ",
+   "key": "百度",
+   "name": "百度",
    "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/",
+   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "ikun",
-   "name": "ikun | 采集",
+   "key": "索尼",
+   "name": "索尼 | 采集 ",
    "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "api": "https://suoniapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -249,19 +249,19 @@
    "filter": 1
   },
   {
-   "key": "百度",
-   "name": "百度",
+   "key": "索尼资源",
+   "name": "索尼┃资源",
    "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+   "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "非凡",
-   "name": "影视 • 非凡[直连]",
+   "key": "U酷资源風",
+   "name": "影视 • 尤酷[直连]",
    "type": 1,
-   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -276,10 +276,10 @@
    "filter": 1
   },
   {
-   "key": "樱花",
-   "name": "樱花 | 采集",
+   "key": "非凡",
+   "name": "影视 • 非凡[直连]",
    "type": 1,
-   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -289,6 +289,15 @@
    "name": "非凡┃采集",
    "type": 0,
    "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "樱花",
+   "name": "樱花 | 采集",
+   "type": 1,
+   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -307,15 +316,6 @@
    "name": "360 | 采集",
    "type": 1,
    "api": "https://360zy.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "U酷资源風",
-   "name": "影视 • 尤酷[直连]",
-   "type": 1,
-   "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -411,15 +411,6 @@
    "filter": 1
   },
   {
-   "key": "黑木耳",
-   "name": "黑木耳 | 采集",
-   "type": 1,
-   "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "haiwaikan",
    "name": "海外看┃采集",
    "type": 1,
@@ -438,19 +429,28 @@
    "filter": 1
   },
   {
-   "key": "小绵阳采集",
-   "name": "影视 • 小绵阳",
+   "key": "四个圈",
+   "name": "四圈 | 采集",
    "type": 1,
-   "api": "https://vs.okcdn100.top/api.php/provide/vod",
+   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "四个圈",
-   "name": "四圈 | 采集",
+   "key": "黑木耳",
+   "name": "黑木耳 | 采集",
    "type": 1,
-   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
+   "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "小绵阳采集",
+   "name": "影视 • 小绵阳",
+   "type": 1,
+   "api": "https://vs.okcdn100.top/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -483,14 +483,6 @@
    "logo": "https://epg.112114.xyz/logo/{name}.png"
   },
   {
-   "name": "主用直播3",
-   "type": 0,
-   "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
-   "playerType": 1,
-   "epg": "http://ep1.tmuyun.com/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
    "name": "主用直播1",
    "type": 0,
    "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt",
@@ -502,6 +494,14 @@
    "name": "主用直播2",
    "type": 0,
    "url": "https://peterhchina.github.io/iptv/IPTV-V4.m3u",
+   "playerType": 1,
+   "epg": "http://ep1.tmuyun.com/?ch={name}&date={date}",
+   "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "主用直播3",
+   "type": 0,
+   "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
    "playerType": 1,
    "epg": "http://ep1.tmuyun.com/?ch={name}&date={date}",
    "logo": "https://epg.112114.xyz/logo/{name}.png"
