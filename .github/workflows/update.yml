@@ -53,10 +53,15 @@ jobs:
           set -o pipefail
           python -u build_live.py 2>&1 | tee live.log || echo "::warning::直播转存失败，保留线上旧 live.m3u"
 
+      - name: 儿童专源（直连站在前，csp 站备用）
+        run: |
+          set -o pipefail
+          python -u build_child.py 2>&1 | tee child.log || echo "::warning::儿童源构建失败，保留线上旧 tvbox_child.json"
+
       - name: 刷新 jsDelivr 缓存
         if: always()
         run: |
-          for f in tvbox_full.json live.m3u; do
+          for f in tvbox_full.json live.m3u tvbox_child.json; do
             curl -sS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" -o /dev/null \
               && echo "已刷新 $f" || echo "::warning::$f 刷新失败"
           done
@@ -88,6 +93,7 @@ jobs:
           git config user.email "tvbox-auto-bot@users.noreply.github.com"
           git add tvbox_full.json tvbox_senior.json live.txt report.json
           git add live.m3u live_report.json 2>/dev/null || true
+          git add tvbox_child.json 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
           else
