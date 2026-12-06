@@ -1,52 +1,22 @@
 {
- "生成时间": "2026-12-06 04:59:15",
+ "生成时间": "2026-12-06 18:47:14",
  "配置源": 11,
- "直连站去重": 75,
- "能播(L4)": 18,
- "可列(L2)": 8,
+ "直连站去重": 74,
+ "能播(L4)": 20,
+ "可列(L2)": 6,
  "js可用": 0,
- "弱(L1)": 23,
- "死": 26,
- "直播源": 11,
+ "弱(L1)": 21,
+ "死": 27,
+ "直播源": 10,
  "明细": [
   {
    "name": "火速 | 采集",
    "api": "https://api.huosuapi.cc/api.php/provide/vod/",
    "tier": "verified",
    "score": 98,
-   "ms": 786,
+   "ms": 664,
    "classes": 6,
    "items": 8,
-   "note": ""
-  },
-  {
-   "name": "155 | 采集",
-   "api": "https://155api.com/api.php/provide/vod/",
-   "tier": "verified",
-   "score": 98,
-   "ms": 828,
-   "classes": 24,
-   "items": 20,
-   "note": ""
-  },
-  {
-   "name": "嘿嘿 | 采集",
-   "api": "https://api.heiapi.cc/api.php/provide/vod/",
-   "tier": "verified",
-   "score": 98,
-   "ms": 864,
-   "classes": 65,
-   "items": 1,
-   "note": ""
-  },
-  {
-   "name": "滴滴 | 采集",
-   "api": "https://api.ddapi.cc/api.php/provide/vod/",
-   "tier": "verified",
-   "score": 97,
-   "ms": 979,
-   "classes": 28,
-   "items": 20,
    "note": ""
   },
   {
@@ -54,19 +24,59 @@
    "api": "https://jkunzyapi.com/api.php/provide/vod/",
    "tier": "verified",
    "score": 97,
-   "ms": 1081,
+   "ms": 939,
    "classes": 25,
    "items": 20,
    "note": ""
   },
   {
-   "name": "麻豆 | 采集",
-   "api": "https://91md.me/api.php/provide/vod/",
+   "name": "嘿嘿 | 采集",
+   "api": "https://api.heiapi.cc/api.php/provide/vod/",
    "tier": "verified",
-   "score": 96,
-   "ms": 1299,
-   "classes": 20,
-   "items": 30,
+   "score": 97,
+   "ms": 992,
+   "classes": 65,
+   "items": 1,
+   "note": ""
+  },
+  {
+   "name": "玉兔 | 采集",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "tier": "verified",
+   "score": 97,
+   "ms": 1007,
+   "classes": 25,
+   "items": 10,
+   "note": ""
+  },
+  {
+   "name": "森林 | 采集",
+   "api": "https://slapibf.com/api.php/provide/vod/",
+   "tier": "verified",
+   "score": 97,
+   "ms": 1025,
+   "classes": 42,
+   "items": 20,
+   "note": ""
+  },
+  {
+   "name": "155 | 采集",
+   "api": "https://155api.com/api.php/provide/vod/",
+   "tier": "verified",
+   "score": 97,
+   "ms": 1055,
+   "classes": 24,
+   "items": 20,
+   "note": ""
+  },
+  {
+   "name": "滴滴 | 采集",
+   "api": "https://api.ddapi.cc/api.php/provide/vod/",
+   "tier": "verified",
+   "score": 97,
+   "ms": 1126,
+   "classes": 28,
+   "items": 20,
    "note": ""
   },
   {
@@ -74,29 +84,19 @@
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/?ac=list",
    "tier": "verified",
    "score": 96,
-   "ms": 1312,
+   "ms": 1473,
    "classes": 42,
    "items": 20,
    "note": ""
   },
   {
-   "name": "森林 | 采集",
-   "api": "https://slapibf.com/api.php/provide/vod/",
+   "name": "麻豆 | 采集",
+   "api": "https://91md.me/api.php/provide/vod/",
    "tier": "verified",
-   "score": 96,
-   "ms": 1324,
-   "classes": 42,
-   "items": 20,
-   "note": ""
-  },
-  {
-   "name": "玉兔 | 采集",
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "tier": "verified",
-   "score": 96,
-   "ms": 1455,
-   "classes": 25,
-   "items": 10,
+   "score": 95,
+   "ms": 1512,
+   "classes": 20,
+   "items": 30,
    "note": ""
   },
   {
@@ -104,7 +104,7 @@
    "api": "https://aosikazy.com/api.php/provide/vod/",
    "tier": "verified",
    "score": 95,
-   "ms": 1545,
+   "ms": 1706,
    "classes": 28,
    "items": 50,
    "note": ""
@@ -114,29 +114,9 @@
    "api": "http://fhapi9.com/api.php/provide/vod/",
    "tier": "verified",
    "score": 94,
-   "ms": 1997,
+   "ms": 2003,
    "classes": 32,
    "items": 20,
-   "note": ""
-  },
-  {
-   "name": "乐播 | 采集",
-   "api": "https://lbapi9.com/api.php/provide/vod/",
-   "tier": "verified",
-   "score": 94,
-   "ms": 2046,
-   "classes": 17,
-   "items": 20,
-   "note": ""
-  },
-  {
-   "name": "CCTV",
-   "api": "https://zhangqun19.serv00.net/cctv.php",
-   "tier": "verified",
-   "score": 93,
-   "ms": 2196,
-   "classes": 69,
-   "items": 30,
    "note": ""
   },
   {
@@ -144,7 +124,7 @@
    "api": "https://apilj.com/api.php/provide/vod/",
    "tier": "verified",
    "score": 92,
-   "ms": 2616,
+   "ms": 2595,
    "classes": 30,
    "items": 20,
    "note": ""
@@ -153,8 +133,8 @@
    "name": "大地 | 采集",
    "api": "https://dadiapi.com/apple_m3u8.php",
    "tier": "verified",
-   "score": 92,
-   "ms": 2655,
+   "score": 91,
+   "ms": 2718,
    "classes": 29,
    "items": 20,
    "note": ""
@@ -164,9 +144,39 @@
    "api": "https://shayuapi.com/api.php/provide/vod/",
    "tier": "verified",
    "score": 91,
-   "ms": 2950,
+   "ms": 2927,
    "classes": 22,
    "items": 20,
+   "note": ""
+  },
+  {
+   "name": "CCTV",
+   "api": "https://zhangqun19.serv00.net/cctv.php",
+   "tier": "verified",
+   "score": 91,
+   "ms": 2982,
+   "classes": 69,
+   "items": 30,
+   "note": ""
+  },
+  {
+   "name": "乐播 | 采集",
+   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "tier": "verified",
+   "score": 90,
+   "ms": 3020,
+   "classes": 17,
+   "items": 20,
+   "note": ""
+  },
+  {
+   "name": "少女 | 采集",
+   "api": "https://www.msnii.com/api/xml.php",
+   "tier": "verified",
+   "score": 88,
+   "ms": 813,
+   "classes": 0,
+   "items": 1,
    "note": ""
   },
   {
@@ -174,19 +184,29 @@
    "api": "https://www.msnii.com/api/xml.php",
    "tier": "verified",
    "score": 87,
-   "ms": 1095,
+   "ms": 1084,
    "classes": 0,
    "items": 1,
    "note": ""
   },
   {
-   "name": "少女 | 采集",
-   "api": "https://www.msnii.com/api/xml.php",
+   "name": "艾旦 | 采集",
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
    "tier": "verified",
-   "score": 86,
-   "ms": 1206,
-   "classes": 0,
-   "items": 1,
+   "score": 87,
+   "ms": 4087,
+   "classes": 70,
+   "items": 20,
+   "note": ""
+  },
+  {
+   "name": "创享 | 采集",
+   "api": "https://ys.cxkjg.cn/api/provide/vod/",
+   "tier": "verified",
+   "score": 85,
+   "ms": 8306,
+   "classes": 24,
+   "items": 20,
    "note": ""
   },
   {
@@ -194,7 +214,7 @@
    "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
    "tier": "usable",
    "score": 58,
-   "ms": 667,
+   "ms": 690,
    "classes": 48,
    "items": 1,
    "note": ""
@@ -203,8 +223,8 @@
    "name": "速播 | 采集",
    "api": "https://subocaiji.com/api.php/provide/vod/",
    "tier": "usable",
-   "score": 56,
-   "ms": 1235,
+   "score": 57,
+   "ms": 1000,
    "classes": 44,
    "items": 1,
    "note": ""
@@ -213,30 +233,10 @@
    "name": "暴風 | 采集",
    "api": "https://bfzyapi.com/api.php/provide/vod/",
    "tier": "usable",
-   "score": 56,
-   "ms": 1389,
+   "score": 55,
+   "ms": 1524,
    "classes": 48,
    "items": 14,
-   "note": ""
-  },
-  {
-   "name": "创享 | 采集",
-   "api": "https://ys.cxkjg.cn/api/provide/vod/",
-   "tier": "usable",
-   "score": 45,
-   "ms": 4520,
-   "classes": 24,
-   "items": 20,
-   "note": ""
-  },
-  {
-   "name": "艾旦 | 采集",
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
-   "tier": "usable",
-   "score": 45,
-   "ms": 6024,
-   "classes": 70,
-   "items": 20,
    "note": ""
   },
   {
@@ -244,7 +244,7 @@
    "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
    "tier": "usable",
    "score": 41,
-   "ms": 2310,
+   "ms": 2318,
    "classes": 21,
    "items": 20,
    "note": ""
@@ -253,8 +253,8 @@
    "name": "量子┃采集",
    "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
    "tier": "usable",
-   "score": 41,
-   "ms": 2398,
+   "score": 39,
+   "ms": 2941,
    "classes": 40,
    "items": 1,
    "note": ""
@@ -263,20 +263,10 @@
    "name": "量子 | 采集",
    "api": "https://cj.lziapi.com/api.php/provide/vod/",
    "tier": "usable",
-   "score": 38,
-   "ms": 3006,
+   "score": 36,
+   "ms": 3627,
    "classes": 40,
    "items": 1,
-   "note": ""
-  },
-  {
-   "name": "金鹰 | 采集",
-   "api": "https://jyzyapi.com/api.php/provide/vod/",
-   "tier": "weak",
-   "score": 25,
-   "ms": 275,
-   "classes": 44,
-   "items": 0,
    "note": ""
   },
   {
@@ -284,8 +274,18 @@
    "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
    "tier": "weak",
    "score": 25,
-   "ms": 275,
+   "ms": 267,
    "classes": 48,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "金鹰 | 采集",
+   "api": "https://jyzyapi.com/api.php/provide/vod/",
+   "tier": "weak",
+   "score": 25,
+   "ms": 283,
+   "classes": 44,
    "items": 0,
    "note": ""
   },
@@ -294,28 +294,28 @@
    "api": "https://suoniapi.com/api.php/provide/vod/",
    "tier": "weak",
    "score": 24,
-   "ms": 355,
+   "ms": 377,
    "classes": 61,
    "items": 0,
    "note": ""
   },
   {
-   "name": "ikun | 采集",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "name": "百度",
+   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
    "tier": "weak",
    "score": 24,
-   "ms": 360,
-   "classes": 53,
+   "ms": 438,
+   "classes": 54,
    "items": 0,
    "note": ""
   },
   {
-   "name": "色猫 | 采集",
-   "api": "https://caiji.semaozy.net/inc/apijson_vod.php",
+   "name": "影视 • 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
    "tier": "weak",
    "score": 24,
-   "ms": 421,
-   "classes": 27,
+   "ms": 451,
+   "classes": 39,
    "items": 0,
    "note": ""
   },
@@ -330,32 +330,22 @@
    "note": ""
   },
   {
-   "name": "影视 • 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "tier": "weak",
-   "score": 24,
-   "ms": 458,
-   "classes": 39,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "百度",
-   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-   "tier": "weak",
-   "score": 24,
-   "ms": 475,
-   "classes": 54,
-   "items": 0,
-   "note": ""
-  },
-  {
    "name": "影视 • 索尼[直连]",
    "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
    "tier": "weak",
    "score": 24,
-   "ms": 500,
+   "ms": 564,
    "classes": 61,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "色猫 | 采集",
+   "api": "https://caiji.semaozy.net/inc/apijson_vod.php",
+   "tier": "weak",
+   "score": 24,
+   "ms": 572,
+   "classes": 27,
    "items": 0,
    "note": ""
   },
@@ -363,49 +353,9 @@
    "name": "樱花 | 采集",
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
    "tier": "weak",
-   "score": 24,
-   "ms": 505,
+   "score": 23,
+   "ms": 634,
    "classes": 33,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "大奶子 | 采集",
-   "api": "https://apidanaizi.com/api.php/provide/vod",
-   "tier": "weak",
-   "score": 23,
-   "ms": 694,
-   "classes": 38,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "IK",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
-   "tier": "weak",
-   "score": 23,
-   "ms": 697,
-   "classes": 53,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "奶香 | 采集",
-   "api": "https://naixxzy.com/api.php/provide/vod/",
-   "tier": "weak",
-   "score": 23,
-   "ms": 759,
-   "classes": 33,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "天堂 | 采集",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
-   "tier": "weak",
-   "score": 23,
-   "ms": 775,
-   "classes": 32,
    "items": 0,
    "note": ""
   },
@@ -414,18 +364,38 @@
    "api": "https://api.ukuapi.com/api.php/provide/vod/?ac=list",
    "tier": "weak",
    "score": 23,
-   "ms": 808,
+   "ms": 656,
    "classes": 29,
    "items": 0,
    "note": ""
   },
   {
-   "name": "影视 • 非凡[直连]",
-   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "name": "大奶子 | 采集",
+   "api": "https://apidanaizi.com/api.php/provide/vod",
    "tier": "weak",
    "score": 23,
-   "ms": 814,
-   "classes": 31,
+   "ms": 674,
+   "classes": 38,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "天堂 | 采集",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+   "tier": "weak",
+   "score": 23,
+   "ms": 810,
+   "classes": 32,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "奶香 | 采集",
+   "api": "https://naixxzy.com/api.php/provide/vod/",
+   "tier": "weak",
+   "score": 23,
+   "ms": 834,
+   "classes": 33,
    "items": 0,
    "note": ""
   },
@@ -433,9 +403,19 @@
    "name": "优质 | 采集",
    "api": "https://api.yyzy-tv.vip/inc/apijson.php",
    "tier": "weak",
-   "score": 22,
-   "ms": 1134,
+   "score": 21,
+   "ms": 1342,
    "classes": 62,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "影视 • 非凡[直连]",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "tier": "weak",
+   "score": 21,
+   "ms": 1368,
+   "classes": 31,
    "items": 0,
    "note": ""
   },
@@ -444,28 +424,38 @@
    "api": "https://www.jingpinx.com/api.php/provide/vod/",
    "tier": "weak",
    "score": 21,
-   "ms": 1405,
+   "ms": 1392,
    "classes": 29,
    "items": 0,
    "note": ""
   },
   {
-   "name": "AV | 采集",
-   "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
+   "name": "ikun | 采集",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
    "tier": "weak",
-   "score": 19,
-   "ms": 1822,
-   "classes": 103,
+   "score": 21,
+   "ms": 1446,
+   "classes": 53,
    "items": 0,
    "note": ""
   },
   {
-   "name": "souav | 采集",
-   "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
+   "name": "IK",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+   "tier": "weak",
+   "score": 20,
+   "ms": 1675,
+   "classes": 53,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "非凡 | 采集",
+   "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
    "tier": "weak",
    "score": 19,
-   "ms": 1824,
-   "classes": 103,
+   "ms": 1957,
+   "classes": 31,
    "items": 0,
    "note": ""
   },
@@ -474,7 +464,7 @@
    "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
    "tier": "weak",
    "score": 19,
-   "ms": 1836,
+   "ms": 2075,
    "classes": 31,
    "items": 0,
    "note": ""
@@ -483,38 +473,18 @@
    "name": "360 | 采集",
    "api": "https://360zy.com/api.php/provide/vod/",
    "tier": "weak",
-   "score": 18,
-   "ms": 2241,
+   "score": 17,
+   "ms": 2495,
    "classes": 51,
    "items": 0,
    "note": ""
   },
   {
-   "name": "非凡 | 采集",
-   "api": "https://cj.ffzyapi.com/api.php/provide/vod/",
-   "tier": "weak",
-   "score": 18,
-   "ms": 2265,
-   "classes": 31,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "AV | 采集",
-   "api": "https://www.pgxdy.com/api/xml.php",
+   "name": "湿妹 | 采集",
+   "api": "http://www.afasu.com/api/xml.php",
    "tier": "dead",
    "score": 14,
-   "ms": 502,
-   "classes": 0,
-   "items": 0,
-   "note": ""
-  },
-  {
-   "name": "白嫖 | 采集",
-   "api": "https://www.kxgav.com/api/xml.php",
-   "tier": "dead",
-   "score": 13,
-   "ms": 628,
+   "ms": 406,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -524,17 +494,17 @@
    "api": "https://www.gdlsp.com/api/xml.php",
    "tier": "dead",
    "score": 13,
-   "ms": 706,
+   "ms": 600,
    "classes": 0,
    "items": 0,
    "note": ""
   },
   {
-   "name": "湿妹 | 采集",
-   "api": "http://www.afasu.com/api/xml.php",
+   "name": "AV | 采集",
+   "api": "https://www.pgxdy.com/api/xml.php",
    "tier": "dead",
    "score": 13,
-   "ms": 837,
+   "ms": 681,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -544,7 +514,7 @@
    "api": "https://www.xrbsp.com/api/xml.php",
    "tier": "dead",
    "score": 13,
-   "ms": 871,
+   "ms": 789,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -554,7 +524,7 @@
    "api": "https://wolongzyw.com/api.php/provide/vod/?ac=list",
    "tier": "dead",
    "score": 12,
-   "ms": 990,
+   "ms": 961,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -564,7 +534,17 @@
    "api": "https://apittzy.com/api.php/provide/vod/",
    "tier": "dead",
    "score": 12,
-   "ms": 1068,
+   "ms": 1009,
+   "classes": 0,
+   "items": 0,
+   "note": ""
+  },
+  {
+   "name": "白嫖 | 采集",
+   "api": "https://www.kxgav.com/api/xml.php",
+   "tier": "dead",
+   "score": 12,
+   "ms": 1110,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -574,7 +554,7 @@
    "api": "https://api.wwzy.tv/api.php/provide/vod/",
    "tier": "dead",
    "score": 11,
-   "ms": 1249,
+   "ms": 1409,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -583,8 +563,8 @@
    "name": "芒果 | 采集",
    "api": "https://mgzyz1.com/api.php/provide/vod/",
    "tier": "dead",
-   "score": 10,
-   "ms": 1686,
+   "score": 9,
+   "ms": 1934,
    "classes": 0,
    "items": 0,
    "note": ""
@@ -600,11 +580,21 @@
    "note": "URLError"
   },
   {
+   "name": "影视 • 金蝉",
+   "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+   "tier": "dead",
+   "score": 0,
+   "ms": 33,
+   "classes": 0,
+   "items": 0,
+   "note": "URLError"
+  },
+  {
    "name": "易看 | 采集",
    "api": "https://api.yikanapi.com/api.php/provide/vod/",
    "tier": "dead",
    "score": 0,
-   "ms": 36,
+   "ms": 37,
    "classes": 0,
    "items": 0,
    "note": "URLError"
@@ -614,37 +604,7 @@
    "api": "https://caiji.naichaapi.com/inc/api.php",
    "tier": "dead",
    "score": 0,
-   "ms": 39,
-   "classes": 0,
-   "items": 0,
-   "note": "URLError"
-  },
-  {
-   "name": "影视 • 金蝉",
-   "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
-   "tier": "dead",
-   "score": 0,
-   "ms": 42,
-   "classes": 0,
-   "items": 0,
-   "note": "URLError"
-  },
-  {
-   "name": "乐视",
-   "api": "https://leshiapi.com/api.php/provide/vod",
-   "tier": "dead",
-   "score": 0,
-   "ms": 58,
-   "classes": 0,
-   "items": 0,
-   "note": "URLError"
-  },
-  {
-   "name": "海外看┃采集",
-   "api": "https://haiwaikan.com/api.php/provide/vod",
-   "tier": "dead",
-   "score": 0,
-   "ms": 91,
+   "ms": 43,
    "classes": 0,
    "items": 0,
    "note": "URLError"
@@ -654,17 +614,17 @@
    "api": "https://api.sexnguon.com/api.php/provide/vod/",
    "tier": "dead",
    "score": 0,
-   "ms": 106,
+   "ms": 103,
    "classes": 0,
    "items": 0,
    "note": "URLError"
   },
   {
-   "name": "*抖阴 | 采集",
-   "api": "https://www.888dav.com/api.php/provide/vod/",
+   "name": "海外看┃采集",
+   "api": "https://haiwaikan.com/api.php/provide/vod",
    "tier": "dead",
    "score": 0,
-   "ms": 115,
+   "ms": 106,
    "classes": 0,
    "items": 0,
    "note": "URLError"
@@ -674,7 +634,37 @@
    "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
    "tier": "dead",
    "score": 0,
-   "ms": 139,
+   "ms": 113,
+   "classes": 0,
+   "items": 0,
+   "note": "URLError"
+  },
+  {
+   "name": "*抖阴 | 采集",
+   "api": "https://www.888dav.com/api.php/provide/vod/",
+   "tier": "dead",
+   "score": 0,
+   "ms": 122,
+   "classes": 0,
+   "items": 0,
+   "note": "URLError"
+  },
+  {
+   "name": "色猫2 | 采集",
+   "api": "https://api.maozyapi.com/inc/apijson_vod.php",
+   "tier": "dead",
+   "score": 0,
+   "ms": 155,
+   "classes": 0,
+   "items": 0,
+   "note": "HTTPError"
+  },
+  {
+   "name": "四圈 | 采集",
+   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
+   "tier": "dead",
+   "score": 0,
+   "ms": 167,
    "classes": 0,
    "items": 0,
    "note": "URLError"
@@ -684,27 +674,7 @@
    "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
    "tier": "dead",
    "score": 0,
-   "ms": 139,
-   "classes": 0,
-   "items": 0,
-   "note": "HTTPError"
-  },
-  {
-   "name": "色猫2 | 采集",
-   "api": "https://api.maozyapi.com/inc/apijson_vod.php",
-   "tier": "dead",
-   "score": 0,
-   "ms": 140,
-   "classes": 0,
-   "items": 0,
-   "note": "HTTPError"
-  },
-  {
-   "name": "影视 • 小绵阳",
-   "api": "https://vs.okcdn100.top/api.php/provide/vod",
-   "tier": "dead",
-   "score": 0,
-   "ms": 220,
+   "ms": 173,
    "classes": 0,
    "items": 0,
    "note": "HTTPError"
@@ -714,50 +684,70 @@
    "api": "https://523zyw.me/inc/apijson_vod.php",
    "tier": "dead",
    "score": 0,
-   "ms": 239,
+   "ms": 268,
    "classes": 0,
    "items": 0,
    "note": "URLError"
-  },
-  {
-   "name": "四圈 | 采集",
-   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
-   "tier": "dead",
-   "score": 0,
-   "ms": 324,
-   "classes": 0,
-   "items": 0,
-   "note": "URLError"
-  },
-  {
-   "name": "AIvin | 采集",
-   "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
-   "tier": "dead",
-   "score": 0,
-   "ms": 456,
-   "classes": 0,
-   "items": 0,
-   "note": "HTTPError"
   },
   {
    "name": "花椒 | 采集",
    "api": "https://api.apilyzy.com/api.php/provide/vod/at/xml/",
    "tier": "dead",
    "score": 0,
-   "ms": 488,
+   "ms": 424,
    "classes": 0,
    "items": 0,
    "note": "URLError"
+  },
+  {
+   "name": "影视 • 小绵阳",
+   "api": "https://vs.okcdn100.top/api.php/provide/vod",
+   "tier": "dead",
+   "score": 0,
+   "ms": 457,
+   "classes": 0,
+   "items": 0,
+   "note": "HTTPError"
+  },
+  {
+   "name": "AIvin | 采集",
+   "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
+   "tier": "dead",
+   "score": 0,
+   "ms": 466,
+   "classes": 0,
+   "items": 0,
+   "note": "HTTPError"
   },
   {
    "name": "茅台 | 采集",
    "api": "https://mtzy.me/api.php/provide/vod/",
    "tier": "dead",
    "score": 0,
-   "ms": 502,
+   "ms": 554,
    "classes": 0,
    "items": 0,
    "note": "URLError"
+  },
+  {
+   "name": "souav | 采集",
+   "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
+   "tier": "dead",
+   "score": 0,
+   "ms": 7050,
+   "classes": 0,
+   "items": 0,
+   "note": "TimeoutError"
+  },
+  {
+   "name": "AV | 采集",
+   "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
+   "tier": "dead",
+   "score": 0,
+   "ms": 7050,
+   "classes": 0,
+   "items": 0,
+   "note": "TimeoutError"
   }
  ]
 }
