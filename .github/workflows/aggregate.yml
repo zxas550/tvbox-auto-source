@@ -1,0 +1,69 @@
+name: 合并订阅源（merged.json）
+
+# 作用：把「Python 链校验过的 tvbox_full.json」+「source-list.json 里各上游」+「上一轮 merged.json」
+# 合成一个文件 merged.json，一条地址喂给 App。
+# 与 update.yml / refresh.yml 并行，时间错开，只写 merged.json 和 backup/，不覆盖任何旧产物。
+
+on:
+  schedule:
+    - cron: '0 2,12 * * *'   # UTC 02:00 / 12:00 = 北京时间 10:00 / 20:00（在 Python 链 02:00 / 12:00 之后）
+  workflow_dispatch:
+  push:
+    paths:
+      - 'source-list.json'
+      - 'scripts/merge.js'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-sources
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 合并 + 测速排序 + 备份
+        env:
+          FETCH_TIMEOUT_MS: 15000
+          SPEED_TIMEOUT_MS: 4000
+          SPEED_CONCURRENCY: 16
+          BACKUP_KEEP_DAYS: 14
+          USE_BASE: 1          # 1 = 合并本地已有成品（默认）；0 = 只输出 source-list 内的源
+        run: node scripts/merge.js
+
+      - name: 刷新 jsDelivr 缓存
+        if: always()
+        run: |
+          curl -sS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/merged.json" -o /dev/null \
+            && echo "已刷新 merged.json" || echo "::warning::merged.json 刷新失败"
+
+      - name: 提交并推送
+        run: |
+          git config --local user.name "tvbox-auto-bot"
+          git config --local user.email "tvbox-auto-bot@users.noreply.github.com"
+          git add merged.json
+          git add backup/ 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore(merge): 更新 merged.json $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push
+          fi
+
+      - name: 运行摘要
+        run: |
+          node -e "const d=require('./merged.json');const ok=d.sites.filter(s=>s._speedMs!==9999).length;console.log('| 项目 | 数量 |\n|---|---|\n| sites | '+d.sites.length+' |\n| parses | '+d.parses.length+' |\n| lives | '+d.lives.length+' |\n| 测速连通 | '+ok+'/'+d.sites.length+' |\n| update_time | '+d.update_time+' |')" >> $GITHUB_STEP_SUMMARY
