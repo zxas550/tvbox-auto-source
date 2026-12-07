@@ -25,6 +25,8 @@ jobs:
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: 安装 Python
         uses: actions/setup-python@v5
@@ -87,8 +89,12 @@ jobs:
             echo "内容无变化，跳过提交"
           else
             git commit -m "chore(auto): 更新订阅源 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
-            git push
-            echo "已推送"
+            for i in 1 2 3; do
+              if git push; then echo "已推送（第 $i 次）"; break; fi
+              echo "::warning::第 $i 次 push 被拒，拉取后重试"
+              git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+              sleep 5
+            done
           fi
 
       - name: 上传运行日志
