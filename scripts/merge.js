@@ -21,7 +21,10 @@ const https = require('https');
 const http = require('http');
 
 const ROOT = path.resolve(__dirname, '..');
-const SOURCE_LIST = path.join(ROOT, 'source-list.json');
+const SOURCE_LISTS = [
+  path.join(ROOT, 'source-list.json'),   // 公共上游
+  path.join(ROOT, 'backup-sources.json'),// 从 App 备份里筛出来的自家可用源（可选）
+];
 const OUTPUT = path.join(ROOT, 'merged.json');
 const BACKUP_DIR = path.join(ROOT, 'backup');
 
@@ -38,6 +41,8 @@ const SPEED_TIMEOUT = Number(process.env.SPEED_TIMEOUT_MS || 4000);
 const CONCURRENCY = Number(process.env.SPEED_CONCURRENCY || 16);
 const MAX_REDIRECT = 5;
 const USE_BASE = String(process.env.USE_BASE || '1') !== '0';
+// 手动开关：1 = 只保留 api 是 http(s) 直连接口的站点（体积小、点开能用）；0 = 全保留（默认）
+const ONLY_HTTP = String(process.env.ONLY_HTTP || '0') === '1';
 
 if (!fs.existsSync(BACKUP_DIR)) fs.mkdirSync(BACKUP_DIR, { recursive: true });
 
@@ -76,18 +81,54 @@ function getOnce(url, timeout, redirectLeft) {
   });
 }
 
+/* 宽容解析：不少 TVBox 配置带 BOM、// 注释、尾逗号、非法转义，App 能读，JSON.parse 会报错 */
+function stripComments(t) {
+  let out = '';
+  let i = 0;
+  let instr = false;
+  let esc = false;
+  while (i < t.length) {
+    const c = t[i];
+    if (instr) {
+      out += c;
+      if (esc) esc = false;
+      else if (c === '\\') esc = true;
+      else if (c === '"') instr = false;
+      i++;
+      continue;
+    }
+    if (c === '"') { instr = true; out += c; i++; continue; }
+    if (c === '/' && t[i + 1] === '/') { while (i < t.length && t[i] !== '\n' && t[i] !== '\r') i++; continue; }
+    if (c === '/' && t[i + 1] === '*') { const j = t.indexOf('*/', i + 2); i = j === -1 ? t.length : j + 2; continue; }
+    out += c; i++;
+  }
+  return out;
+}
+
+function parseConfig(text) {
+  const clean = text.replace(/^\uFEFF/, '').trim();
+  const candidates = [
+    clean,
+    stripComments(clean).replace(/,\s*([}\]])/g, '$1'),
+    stripComments(clean).replace(/(?<!\\)\\(?!["\\/bfnrtu])/g, '\\\\').replace(/,\s*([}\]])/g, '$1'),
+  ];
+  for (const c of candidates) {
+    try { const d = JSON.parse(c); if (d && typeof d === 'object') return d; } catch (e) { /* 下一个 */ }
+  }
+  return null;
+}
+
 async function fetchJson(url) {
   for (const target of buildMirrors(url)) {
     try {
       const text = await getOnce(target, FETCH_TIMEOUT, MAX_REDIRECT);
-      try {
-        const data = JSON.parse(text);
-        if (target !== url) console.log(`    [镜像] ${target}`);
-        return data;
-      } catch (e) {
-        console.warn(`    [跳过] 不是标准 JSON：${target}`);
+      const data = parseConfig(text);
+      if (!data) {
+        console.warn(`    [跳过] 无法解析（可能是加密配置）：${target}`);
         return null;
       }
+      if (target !== url) console.log(`    [镜像] ${target}`);
+      return data;
     } catch (e) {
       console.warn(`    [失败] ${target} -> ${e.message}`);
     }
@@ -175,8 +216,18 @@ async function main() {
   }
 
   /* 2) 再拉上游（高优先，覆盖同 key） */
-  const sources = JSON.parse(fs.readFileSync(SOURCE_LIST, 'utf8'))
-    .map((x) => (typeof x === 'string' ? x : x && x.url)).filter(Boolean);
+  const sources = [];
+  for (const file of SOURCE_LISTS) {
+    if (!fs.existsSync(file)) continue;
+    try {
+      JSON.parse(fs.readFileSync(file, 'utf8'))
+        .map((x) => (typeof x === 'string' ? x : x && x.url)).filter(Boolean)
+        .forEach((u) => { if (!sources.includes(u)) sources.push(u); });
+      console.log(`[清单] ${path.basename(file)}：${sources.length} 条累计`);
+    } catch (e) {
+      console.warn(`[清单] ${file} 读取失败：${e.message}`);
+    }
+  }
 
   for (let i = 0; i < sources.length; i++) {
     const url = sources[i];
@@ -217,7 +268,13 @@ async function main() {
   console.log(`开始测速（并发 ${CONCURRENCY}，单条 ${SPEED_TIMEOUT}ms 超时）...`);
   const score = (item) => testUrlSpeed(item.api || item.url || '').then((ms) => Object.assign({}, item, { _speedMs: ms }));
 
-  result.sites = sortBySpeed(await pool(Array.from(maps.sites.values()), score, CONCURRENCY));
+  let siteValues = Array.from(maps.sites.values());
+  if (ONLY_HTTP) {
+    const before = siteValues.length;
+    siteValues = siteValues.filter((s) => /^https?:\/\//i.test(String(s.api || s.url || '')));
+    console.log(`[开关] ONLY_HTTP=1：站点 ${before} → ${siteValues.length}（只留直连接口）`);
+  }
+  result.sites = sortBySpeed(await pool(siteValues, score, CONCURRENCY));
   result.parses = sortBySpeed(await pool(Array.from(maps.parses.values()), score, CONCURRENCY));
   result.lives = sortBySpeed(await pool(Array.from(maps.lives.values()), score, CONCURRENCY));
   result.update_time = new Date().toLocaleString('zh-CN', { hour12: false, timeZone: 'Asia/Shanghai' });

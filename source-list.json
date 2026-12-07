@@ -1,9 +1,37 @@
 [
-  "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-  "https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json",
-  "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-  "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
-  "https://raw.githubusercontent.com/dxawi/0/main/0.json",
-  "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
-  "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json"
+ {
+  "name": "QIST 综合",
+  "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+  "source": "public"
+ },
+ {
+  "name": "Clun 综合",
+  "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json",
+  "source": "public"
+ },
+ {
+  "name": "高天 js",
+  "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+  "source": "public"
+ },
+ {
+  "name": "高天 0821",
+  "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
+  "source": "public"
+ },
+ {
+  "name": "DXAWI",
+  "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
+  "source": "public"
+ },
+ {
+  "name": "高天 0827",
+  "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
+  "source": "public"
+ },
+ {
+  "name": "FongMi 官方",
+  "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
+  "source": "public"
+ }
 ]
