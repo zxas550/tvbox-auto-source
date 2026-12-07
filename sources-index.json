@@ -1,0 +1,64 @@
+{
+ "urls": [
+  {
+   "name": "QIST 综合",
+   "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+  },
+  {
+   "name": "Clun 综合",
+   "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json"
+  },
+  {
+   "name": "高天 js",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+  },
+  {
+   "name": "高天 0821",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
+  },
+  {
+   "name": "DXAWI",
+   "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json"
+  },
+  {
+   "name": "高天 0827",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json"
+  },
+  {
+   "name": "FongMi 官方",
+   "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json"
+  },
+  {
+   "name": "XYQ",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
+  },
+  {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json"
+  },
+  {
+   "name": "动漫专区",
+   "url": "https://www.yingm.cc/dm/dm.json"
+  },
+  {
+   "name": "宝盒",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
+  },
+  {
+   "name": "茄子",
+   "url": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json"
+  },
+  {
+   "name": "L佬",
+   "url": "https://android.lushunming.qzz.io/json/index.json"
+  },
+  {
+   "name": "心魔",
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+  },
+  {
+   "name": "雷蒙",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json"
+  }
+ ]
+}

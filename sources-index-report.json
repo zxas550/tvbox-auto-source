@@ -1,0 +1,158 @@
+{
+ "更新时间": "2026/12/7 20:10:18",
+ "镜像": false,
+ "可用仓": 15,
+ "剔除": 0,
+ "明细": [
+  {
+   "name": "QIST 综合",
+   "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+   "type": "单仓",
+   "sites": 161,
+   "urls": 0,
+   "lives": 3,
+   "source": "public",
+   "origin": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+  },
+  {
+   "name": "Clun 综合",
+   "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json",
+   "type": "单仓",
+   "sites": 79,
+   "urls": 0,
+   "lives": 36,
+   "source": "public",
+   "origin": "https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json"
+  },
+  {
+   "name": "高天 js",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "type": "单仓",
+   "sites": 298,
+   "urls": 0,
+   "lives": 2,
+   "source": "public",
+   "origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+  },
+  {
+   "name": "高天 0821",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
+   "type": "单仓",
+   "sites": 86,
+   "urls": 0,
+   "lives": 16,
+   "source": "public",
+   "origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
+  },
+  {
+   "name": "DXAWI",
+   "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
+   "type": "单仓",
+   "sites": 48,
+   "urls": 0,
+   "lives": 4,
+   "source": "public",
+   "origin": "https://raw.githubusercontent.com/dxawi/0/main/0.json"
+  },
+  {
+   "name": "高天 0827",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
+   "type": "单仓",
+   "sites": 33,
+   "urls": 0,
+   "lives": 0,
+   "source": "public",
+   "origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json"
+  },
+  {
+   "name": "FongMi 官方",
+   "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
+   "type": "单仓",
+   "sites": 3,
+   "urls": 0,
+   "lives": 1,
+   "source": "public",
+   "origin": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json"
+  },
+  {
+   "name": "XYQ",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json",
+   "type": "单仓",
+   "sites": 124,
+   "urls": 0,
+   "lives": 15,
+   "source": "backup",
+   "origin": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
+  },
+  {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json",
+   "type": "单仓",
+   "sites": 62,
+   "urls": 0,
+   "lives": 10,
+   "source": "backup",
+   "origin": "https://szyyds.cn/tv/x.json"
+  },
+  {
+   "name": "动漫专区",
+   "url": "https://www.yingm.cc/dm/dm.json",
+   "type": "单仓",
+   "sites": 27,
+   "urls": 0,
+   "lives": 0,
+   "source": "backup",
+   "origin": "https://www.yingm.cc/dm/dm.json"
+  },
+  {
+   "name": "宝盒",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+   "type": "单仓",
+   "sites": 77,
+   "urls": 0,
+   "lives": 1,
+   "source": "backup",
+   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
+  },
+  {
+   "name": "茄子",
+   "url": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json",
+   "type": "单仓",
+   "sites": 33,
+   "urls": 0,
+   "lives": 3,
+   "source": "backup",
+   "origin": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json"
+  },
+  {
+   "name": "L佬",
+   "url": "https://android.lushunming.qzz.io/json/index.json",
+   "type": "单仓",
+   "sites": 45,
+   "urls": 0,
+   "lives": 4,
+   "source": "backup",
+   "origin": "https://android.lushunming.qzz.io/json/index.json"
+  },
+  {
+   "name": "心魔",
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+   "type": "单仓",
+   "sites": 151,
+   "urls": 0,
+   "lives": 1,
+   "source": "backup",
+   "origin": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
+  },
+  {
+   "name": "雷蒙",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json",
+   "type": "单仓",
+   "sites": 1063,
+   "urls": 0,
+   "lives": 16,
+   "source": "backup",
+   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json"
+  }
+ ]
+}
