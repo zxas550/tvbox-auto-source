@@ -11,7 +11,9 @@ on:
   push:
     paths:
       - 'source-list.json'
+      - 'backup-sources.json'
       - 'scripts/merge.js'
+      - 'scripts/build-index.js'
 
 permissions:
   contents: write
@@ -41,21 +43,32 @@ jobs:
           SPEED_TIMEOUT_MS: 4000
           SPEED_CONCURRENCY: 16
           BACKUP_KEEP_DAYS: 14
-          USE_BASE: 1          # 1 = 合并本地已有成品（默认）；0 = 只输出 source-list 内的源
+          USE_BASE: 1          # 1 = 合并本地已有成品（默认）；0 = 只输出清单内的源
+          ONLY_HTTP: 0         # 0 = 全保留（默认，1990 站）；1 = 只留 http 直连接口的站（141 站，点开就能用）
         run: node scripts/merge.js
+
+      - name: 生成多仓索引（sources-index.json）
+        env:
+          FETCH_TIMEOUT_MS: 20000
+          INDEX_MIRROR: 0        # 0 = 索引直接指向各上游（推荐）；1 = 镜像到 packs/ 并把 spider 改成绝对地址
+          PAGES_BASE: https://zxas550.github.io/tvbox-auto-source
+        run: node scripts/build-index.js
 
       - name: 刷新 jsDelivr 缓存
         if: always()
         run: |
-          curl -sS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/merged.json" -o /dev/null \
-            && echo "已刷新 merged.json" || echo "::warning::merged.json 刷新失败"
+          for f in merged.json sources-index.json; do
+            curl -sS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" -o /dev/null \
+              && echo "已刷新 $f" || echo "::warning::$f 刷新失败"
+          done
 
       - name: 提交并推送
         run: |
           git config --local user.name "tvbox-auto-bot"
           git config --local user.email "tvbox-auto-bot@users.noreply.github.com"
-          git add merged.json
+          git add merged.json sources-index.json sources-index-report.json
           git add backup/ 2>/dev/null || true
+          git add packs/ 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "无变化，跳过提交"
           else
