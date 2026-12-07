@@ -1,0 +1,248 @@
+{
+ "ts": 1796533831,
+ "kw": "庆余年",
+ "total": 25,
+ "alive": 15,
+ "sites": [
+  {
+   "key": "cms01",
+   "name": "无尽",
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 63,
+   "hits": 9,
+   "ms": 2146,
+   "why": ""
+  },
+  {
+   "key": "cms02",
+   "name": "无尽ME",
+   "api": "https://api.wujinapi.me/api.php/provide/vod/",
+   "ok": false,
+   "why": "HTTPError",
+   "ms": 2284
+  },
+  {
+   "key": "cms03",
+   "name": "闪电",
+   "api": "https://sdzyapi.com/api.php/provide/vod/",
+   "ok": false,
+   "classes": 59,
+   "hits": 0,
+   "ms": 2155,
+   "why": "搜不到片"
+  },
+  {
+   "key": "cms04",
+   "name": "快车",
+   "api": "http://kuaichezy.com/api.php/provide/vod/",
+   "ok": false,
+   "classes": 59,
+   "hits": 0,
+   "ms": 1177,
+   "why": "搜不到片"
+  },
+  {
+   "key": "cms05",
+   "name": "OK资源",
+   "api": "https://okzyw.cc/api.php/provide/vod/",
+   "ok": false,
+   "classes": 59,
+   "hits": 0,
+   "ms": 2428,
+   "why": "搜不到片"
+  },
+  {
+   "key": "cms06",
+   "name": "百度",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 54,
+   "hits": 2,
+   "ms": 3804,
+   "why": ""
+  },
+  {
+   "key": "cms07",
+   "name": "醉API",
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 59,
+   "hits": 20,
+   "ms": 4839,
+   "why": ""
+  },
+  {
+   "key": "cms08",
+   "name": "毛台",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+   "ok": false,
+   "classes": 54,
+   "hits": 0,
+   "ms": 3936,
+   "why": "搜不到片"
+  },
+  {
+   "key": "cms09",
+   "name": "量子",
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 40,
+   "hits": 20,
+   "ms": 2881,
+   "why": ""
+  },
+  {
+   "key": "cms10",
+   "name": "天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod/",
+   "ok": false,
+   "classes": 39,
+   "hits": 0,
+   "ms": 1252,
+   "why": "搜不到片"
+  },
+  {
+   "key": "cms11",
+   "name": "魔都",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "ok": true,
+   "classes": 42,
+   "hits": 3,
+   "ms": 2541,
+   "why": ""
+  },
+  {
+   "key": "cms12",
+   "name": "魔都2",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 42,
+   "hits": 3,
+   "ms": 2362,
+   "why": ""
+  },
+  {
+   "key": "cms13",
+   "name": "非凡",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "ok": false,
+   "why": "TimeoutError",
+   "ms": 11295
+  },
+  {
+   "key": "cms14",
+   "name": "非凡5",
+   "api": "http://ffzy5.tv/api.php/provide/vod/",
+   "ok": false,
+   "why": "TimeoutError",
+   "ms": 9373
+  },
+  {
+   "key": "cms15",
+   "name": "非凡API",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+   "ok": false,
+   "why": "URLError",
+   "ms": 9023
+  },
+  {
+   "key": "cms16",
+   "name": "360",
+   "api": "https://360zyzz.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 51,
+   "hits": 3,
+   "ms": 2477,
+   "why": ""
+  },
+  {
+   "key": "cms17",
+   "name": "火狐",
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 48,
+   "hits": 8,
+   "ms": 2316,
+   "why": ""
+  },
+  {
+   "key": "cms18",
+   "name": "极速",
+   "api": "https://jszyapi.com/api.php/provide/vod/",
+   "ok": false,
+   "why": "HTTPError",
+   "ms": 1879
+  },
+  {
+   "key": "cms19",
+   "name": "金鹰",
+   "api": "https://jinyingzy.com/provide/vod/",
+   "ok": true,
+   "classes": 44,
+   "hits": 8,
+   "ms": 2250,
+   "why": ""
+  },
+  {
+   "key": "cms20",
+   "name": "金鹰新",
+   "api": "https://jyzyapi.com/provide/vod/",
+   "ok": true,
+   "classes": 44,
+   "hits": 8,
+   "ms": 1902,
+   "why": ""
+  },
+  {
+   "key": "cms21",
+   "name": "光速",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 44,
+   "hits": 8,
+   "ms": 3419,
+   "why": ""
+  },
+  {
+   "key": "cms22",
+   "name": "速播",
+   "api": "https://subocj.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 44,
+   "hits": 8,
+   "ms": 3150,
+   "why": ""
+  },
+  {
+   "key": "cms23",
+   "name": "红牛",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 44,
+   "hits": 8,
+   "ms": 2092,
+   "why": ""
+  },
+  {
+   "key": "cms24",
+   "name": "虎牙",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/",
+   "ok": true,
+   "classes": 44,
+   "hits": 8,
+   "ms": 3338,
+   "why": ""
+  },
+  {
+   "key": "cms25",
+   "name": "紫TV",
+   "api": "http://www.zitv.cc/api.php/provide/vod/",
+   "ok": true,
+   "classes": 22,
+   "hits": 11,
+   "ms": 4810,
+   "why": ""
+  }
+ ]
+}
