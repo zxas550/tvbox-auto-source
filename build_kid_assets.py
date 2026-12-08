@@ -29,6 +29,7 @@ for d in (INBOX, CACHE, OUT):
 
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 9; TV)"}
 OFFLINE = "--offline" in sys.argv
+MIN_POOL = 40          # 内容池下限：低于这个数视为本轮失败，不发布
 
 # ---------- 已有可靠来源（今天实测过，留档做兜底） ----------
 SITES_KNOWN = {
@@ -237,6 +238,8 @@ def harvest_mango():
     数据由 mgtv_kids.py + mgtv_match.py 产出，这里只吃已验证可播的。"""
     out = []
     f = os.path.join(OUT, "mgtv_matched.json")
+    if not os.path.exists(f):                      # 仓库根目录那份也认
+        f = os.path.join(ROOT, "mgtv_matched.json")
     if not os.path.exists(f):
         return out
     try:
@@ -302,7 +305,14 @@ def tag_of(name, cls):
 
 
 def build_pool(sites):
-    raw = harvest_mango() + harvest_wujin_songs() + harvest_lz_class_gate() + harvest_ip_search()
+    raw = []
+    for leg in (harvest_mango, harvest_wujin_songs, harvest_lz_class_gate, harvest_ip_search):
+        try:
+            got = leg() or []
+            print(f"[猎取] {leg.__name__}: {len(got)} 条")
+            raw += got
+        except Exception as e:                     # 单条腿失败只降级，不中止
+            print(f"[跳过] {leg.__name__}: {type(e).__name__}: {e}")
 
     by_title = {}
     for r in raw:
@@ -407,7 +417,10 @@ def playable(url):
 
 def first_episode(api, vid):
     d = fetch_json(f"{api}?ac=videolist&ids={vid}", ttl=30 * 24 * 3600)
-    v = (d or {}).get("list", [{}])[0]
+    lst = (d or {}).get("list") or []
+    if not lst:                                    # 空列表以前会 IndexError 崩整轮
+        return ""
+    v = lst[0] or {}
     pu = v.get("vod_play_url") or ""
     if not pu:
         return ""
@@ -417,6 +430,7 @@ def first_episode(api, vid):
 
 def verify_refs(items, api_of):
     def one(it):
+      try:
         ok_refs = []
         for r in it["refs"][:2]:
             api = api_of.get(r["site"])
@@ -441,9 +455,30 @@ def verify_refs(items, api_of):
         else:
             it["sites_ok"] = 0
             it["playable"] = False
-        return it
+      except Exception as e:                       # 单条出错只标弱，不炸整轮
+        it.setdefault("sites_ok", 0)
+        it.setdefault("playable", False)
+        it["_err"] = f"{type(e).__name__}: {e}"
+      return it
     with ThreadPoolExecutor(max_workers=6) as ex:
-        return list(ex.map(one, items))
+        items = list(ex.map(one, items))
+    sites_stat = {}                                # 成绩单：工作流要读，以前根本不写
+    for it in items:
+        for r in (it.get("refs") or [])[:2]:
+            if "ok" not in r:
+                continue
+            st = sites_stat.setdefault(r["site"], {"ok": 0, "bad": 0, "how": {}})
+            st["ok" if r["ok"] else "bad"] += 1
+            how = r.get("how") or "-"
+            st["how"][how] = st["how"].get(how, 0) + 1
+    ok_n = sum(1 for it in items if it.get("playable"))
+    json.dump({"updated": datetime.now().strftime("%Y-%m-%d %H:%M"),
+               "total": len(items), "ok": ok_n, "weak": len(items) - ok_n,
+               "sites": sites_stat},
+              open(os.path.join(OUT, "verify_summary.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print(f"[体检] 可播 {ok_n}/{len(items)}")
+    return items
 
 
 def main():
@@ -457,6 +492,12 @@ def main():
         # 标成 weak，排在后面，App 里打"线路可能慢"标记并实时重试
         items.sort(key=lambda x: (not x.get("playable", False), -x.get("sites_ok", 0), -x["eps"]))
     cats = build_categories(items)
+
+    # 云端在海外机器上跑时采集站常连不上，这时绝不能把空池子推上线
+    if len(items) < MIN_POOL and "--allow-empty" not in sys.argv:
+        print(f"[中止] 内容池只有 {len(items)} 部（下限 {MIN_POOL}），保留上一版，不覆盖 out/。")
+        print("       先看上面 [体检] 行的可连站数量：太少说明这台机器连不上采集站。")
+        sys.exit(2)
 
     pool = {"updated": datetime.now().strftime("%Y-%m-%d %H:%M"),
             "count": len(items),
