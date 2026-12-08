@@ -6,7 +6,6 @@ on:
     - cron: '0 12 * * *'   # 北京时间 20:00
   workflow_dispatch:
 
-# 必须给写权限，否则最后 git push 会 403（新仓库默认只读）
 permissions:
   contents: write
 
@@ -29,26 +28,45 @@ jobs:
         run: pip install requests
 
       - name: 构建儿童内容池（含可播验证）
-        run: python build_kid_assets.py --verify
+        shell: bash
+        run: |
+          set -o pipefail
+          python build_kid_assets.py --verify 2>&1 | tee build.log
 
+      # 统计步骤必须 always() 且自带容错：
+      # 否则构建没产出文件时，这一步会以 FileNotFoundError 失败，把真正的错误盖掉
       - name: 体检成绩单
+        if: always()
+        shell: bash
         run: |
           echo "### 内容池构建结果" >> $GITHUB_STEP_SUMMARY
           python - <<'PY' >> $GITHUB_STEP_SUMMARY
-          import json
-          d = json.load(open('out/kid_pool.json', encoding='utf-8'))
-          v = json.load(open('out/verify_summary.json', encoding='utf-8'))
-          print(f'- 内容池 **{d["count"]} 部**，可播 **{v["ok"]}**，待验 **{v["weak"]}**')
-          print(f'- 更新时间 {d["updated"]}')
-          for c in d["categories"]:
-              print(f'- {c["name"]}：{c["count"]} 部（可播 {c["ok"]}）')
+          import json, os
+          def load(p):
+              try:
+                  return json.load(open(p, encoding='utf-8'))
+              except Exception:
+                  return None
+          d = load('out/kid_pool.json'); v = load('out/verify_summary.json')
+          if not d:
+              print('- ❌ 没有产出 out/kid_pool.json，构建没跑完（看上方 build 日志）')
+          else:
+              print(f'- 内容池 **{d.get("count",0)} 部**，更新时间 {d.get("updated","-")}')
+              if v:
+                  print(f'- 可播 **{v.get("ok",0)}** / 待验 **{v.get("weak",0)}**（总 {v.get("total",0)}）')
+                  for s, st in sorted(v.get("sites", {}).items(), key=lambda x: -x[1]["ok"]):
+                      print(f'  - {s}：可播 {st["ok"]} / 失败 {st["bad"]}')
+              else:
+                  print('- ⚠️ 没有 out/verify_summary.json（未跑 --verify 或构建中断）')
           PY
 
       - name: 发布到 kid_pool/
+        shell: bash
         run: |
           git config user.name  "kid-pool-bot"
           git config user.email "bot@users.noreply.github.com"
           mkdir -p kid_pool && cp out/*.json out/*.m3u kid_pool/
           git add kid_pool
           git commit -m "kid_pool $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')" || echo "无变化"
+          git pull --rebase --autostash
           git push
