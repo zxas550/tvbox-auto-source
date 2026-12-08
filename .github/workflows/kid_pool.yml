@@ -1,0 +1,54 @@
+name: kid-pool
+
+on:
+  schedule:
+    - cron: '0 2 * * *'    # 北京时间 10:00
+    - cron: '0 12 * * *'   # 北京时间 20:00
+  workflow_dispatch:
+
+# 必须给写权限，否则最后 git push 会 403（新仓库默认只读）
+permissions:
+  contents: write
+
+concurrency:
+  group: kid-pool
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: pip install requests
+
+      - name: 构建儿童内容池（含可播验证）
+        run: python build_kid_assets.py --verify
+
+      - name: 体检成绩单
+        run: |
+          echo "### 内容池构建结果" >> $GITHUB_STEP_SUMMARY
+          python - <<'PY' >> $GITHUB_STEP_SUMMARY
+          import json
+          d = json.load(open('out/kid_pool.json', encoding='utf-8'))
+          v = json.load(open('out/verify_summary.json', encoding='utf-8'))
+          print(f'- 内容池 **{d["count"]} 部**，可播 **{v["ok"]}**，待验 **{v["weak"]}**')
+          print(f'- 更新时间 {d["updated"]}')
+          for c in d["categories"]:
+              print(f'- {c["name"]}：{c["count"]} 部（可播 {c["ok"]}）')
+          PY
+
+      - name: 发布到 kid_pool/
+        run: |
+          git config user.name  "kid-pool-bot"
+          git config user.email "bot@users.noreply.github.com"
+          mkdir -p kid_pool && cp out/*.json out/*.m3u kid_pool/
+          git add kid_pool
+          git commit -m "kid_pool $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')" || echo "无变化"
+          git push
