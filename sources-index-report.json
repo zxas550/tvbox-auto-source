@@ -1,8 +1,8 @@
 {
- "更新时间": "2026/12/7 20:53:30",
+ "更新时间": "2026/12/8 10:49:43",
  "镜像": false,
- "可用仓": 15,
- "剔除": 0,
+ "可用仓": 14,
+ "剔除": 1,
  "明细": [
   {
    "name": "QIST 综合",
@@ -83,16 +83,6 @@
    "lives": 15,
    "source": "backup",
    "origin": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
-  },
-  {
-   "name": "小马",
-   "url": "https://szyyds.cn/tv/x.json",
-   "type": "单仓",
-   "sites": 62,
-   "urls": 0,
-   "lives": 10,
-   "source": "backup",
-   "origin": "https://szyyds.cn/tv/x.json"
   },
   {
    "name": "动漫专区",
