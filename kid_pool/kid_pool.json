@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08 10:35",
- "count": 182,
+ "updated": "2026-12-08 13:06",
+ "count": 187,
  "categories": [
   {
    "key": "动画片",
    "name": "动画片",
-   "count": 47,
-   "ok": 11
+   "count": 50,
+   "ok": 13
   },
   {
    "key": "英语启蒙",
@@ -18,13 +18,13 @@
    "key": "儿歌",
    "name": "儿歌",
    "count": 58,
-   "ok": 4
+   "ok": 3
   },
   {
    "key": "益智启蒙",
    "name": "益智启蒙",
    "count": 65,
-   "ok": 13
+   "ok": 9
   },
   {
    "key": "车车世界",
@@ -35,8 +35,8 @@
   {
    "key": "动物",
    "name": "动物",
-   "count": 14,
-   "ok": 5
+   "count": 15,
+   "ok": 3
   },
   {
    "key": "恐龙",
@@ -47,7 +47,7 @@
   {
    "key": "动画电影",
    "name": "动画电影",
-   "count": 6,
+   "count": 7,
    "ok": 1
   },
   {
@@ -59,8 +59,8 @@
   {
    "key": "睡前故事",
    "name": "睡前故事",
-   "count": 10,
-   "ok": 1
+   "count": 9,
+   "ok": 0
   },
   {
    "key": "国学诗词",
@@ -587,26 +587,26 @@
    "playable": true
   },
   {
-   "id": "熊出没之丛林总动员",
-   "title": "熊出没之丛林总动员",
-   "subtitle": "第89集完结",
-   "cover": "https://hongniuzyimage.com/cover/930b056793a20ef9c3eb211fe63f434f.jpg",
+   "id": "迪迦奥特曼",
+   "title": "迪迦奥特曼",
+   "subtitle": "已完结",
+   "cover": "https://p1.czzyplay.com/images/123101/poster",
    "tags": [
     "动画片"
    ],
    "lang": "zh",
    "age": "3-8",
    "sites": 1,
-   "eps": 720,
+   "eps": 409,
    "refs": [
     {
      "site": "创享",
-     "id": "133104",
-     "name": "熊出没之丛林总动员",
-     "pic": "https://hongniuzyimage.com/cover/930b056793a20ef9c3eb211fe63f434f.jpg",
-     "note": "第89集完结",
-     "ep": 720,
-     "epu": "https://hn.bfvvs.com/play/PdynOxRe/index.m3u8",
+     "id": "173178",
+     "name": "迪迦奥特曼",
+     "pic": "https://p1.czzyplay.com/images/123101/poster",
+     "note": "已完结",
+     "ep": 409,
+     "epu": "https://svip.czzyplay.com/play/123101/e1/index.m3u8",
      "via": "IP检索",
      "ok": true,
      "how": "直链m3u8"
@@ -614,57 +614,12 @@
    ],
    "best": {
     "site": "创享",
-    "id": "133104",
-    "name": "熊出没之丛林总动员",
-    "pic": "https://hongniuzyimage.com/cover/930b056793a20ef9c3eb211fe63f434f.jpg",
-    "note": "第89集完结",
-    "ep": 720,
-    "epu": "https://hn.bfvvs.com/play/PdynOxRe/index.m3u8",
-    "via": "IP检索",
-    "ok": true,
-    "how": "直链m3u8"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "小猪佩奇学英语绘本故事",
-   "title": "小猪佩奇学英语绘本故事",
-   "subtitle": "第208集完结",
-   "cover": "https://hongniuzyimage.com/cover/8b1fb3312b74d8dd159e15fc6c2b9a23.jpg",
-   "tags": [
-    "动物",
-    "睡前故事"
-   ],
-   "lang": "zh",
-   "age": "4-8",
-   "sites": 1,
-   "eps": 415,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "134528",
-     "name": "小猪佩奇学英语绘本故事",
-     "pic": "https://hongniuzyimage.com/cover/8b1fb3312b74d8dd159e15fc6c2b9a23.jpg",
-     "note": "第208集完结",
-     "ep": 415,
-     "epu": "https://hn.bfvvs.com/play/Yer4Az4b/index.m3u8",
-     "via": "IP检索",
-     "ok": true,
-     "how": "直链m3u8"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "134528",
-    "name": "小猪佩奇学英语绘本故事",
-    "pic": "https://hongniuzyimage.com/cover/8b1fb3312b74d8dd159e15fc6c2b9a23.jpg",
-    "note": "第208集完结",
-    "ep": 415,
-    "epu": "https://hn.bfvvs.com/play/Yer4Az4b/index.m3u8",
+    "id": "173178",
+    "name": "迪迦奥特曼",
+    "pic": "https://p1.czzyplay.com/images/123101/poster",
+    "note": "已完结",
+    "ep": 409,
+    "epu": "https://svip.czzyplay.com/play/123101/e1/index.m3u8",
     "via": "IP检索",
     "ok": true,
     "how": "直链m3u8"
@@ -712,6 +667,50 @@
     "via": "IP检索",
     "ok": true,
     "how": "播放页解析"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 1,
+   "playable": true
+  },
+  {
+   "id": "精灵梦叶罗丽x金花冠",
+   "title": "精灵梦叶罗丽X金花冠",
+   "subtitle": "第34集完结",
+   "cover": "https://hongniuzyimage.com/cover/86dca97feed370ca40f5c9e5b66e354c.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 298,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "135703",
+     "name": "精灵梦叶罗丽X金花冠",
+     "pic": "https://hongniuzyimage.com/cover/86dca97feed370ca40f5c9e5b66e354c.jpg",
+     "note": "第34集完结",
+     "ep": 298,
+     "epu": "https://hn.bfvvs.com/play/QeZEkv6d/index.m3u8",
+     "via": "IP检索",
+     "ok": true,
+     "how": "直链m3u8"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "135703",
+    "name": "精灵梦叶罗丽X金花冠",
+    "pic": "https://hongniuzyimage.com/cover/86dca97feed370ca40f5c9e5b66e354c.jpg",
+    "note": "第34集完结",
+    "ep": 298,
+    "epu": "https://hn.bfvvs.com/play/QeZEkv6d/index.m3u8",
+    "via": "IP检索",
+    "ok": true,
+    "how": "直链m3u8"
    },
    "via": [
     "IP检索"
@@ -846,94 +845,6 @@
    "playable": true
   },
   {
-   "id": "萌鸡小队",
-   "title": "萌鸡小队",
-   "subtitle": "第52集",
-   "cover": "https://hongniuzyimage.com/cover/f8ddf6d7c12e62d733cb1ebc55cb5511.jpg",
-   "tags": [
-    "益智启蒙",
-    "动物"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 5,
-   "eps": 205,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "135420",
-     "name": "萌鸡小队",
-     "pic": "https://hongniuzyimage.com/cover/f8ddf6d7c12e62d733cb1ebc55cb5511.jpg",
-     "note": "第52集",
-     "ep": 205,
-     "epu": "https://hn.bfvvs.com/play/Yer8lDwb/index.m3u8",
-     "via": "IP检索",
-     "ok": true,
-     "how": "直链m3u8"
-    },
-    {
-     "site": "光速",
-     "id": "174712",
-     "name": "萌鸡小队",
-     "pic": "https://img.guangsuimage.com/cover/f8ddf6d7c12e62d733cb1ebc55cb5511.jpg",
-     "note": "第52集",
-     "ep": 103,
-     "epu": "https://v.gsuus.com/play/9avlp0Vd",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    },
-    {
-     "site": "火狐",
-     "id": "71906",
-     "name": "萌鸡小队 第五季",
-     "pic": "https://1img.hitv.com/preview/internettv/sp_images/ott/2018/12/4/dongman/327386/20181204115844567-new.jpg",
-     "note": "全202集",
-     "ep": 91,
-     "epu": "https://play.hhuus.com/play/9b6p45ne",
-     "via": "芒果官方"
-    },
-    {
-     "site": "金鹰",
-     "id": "50780",
-     "name": "萌鸡小队 第五季",
-     "pic": "https://image.jinyingimg.com/cover/2eb04ee8f141bc608ec972d5924a3fd0.jpg",
-     "note": "第46集完结",
-     "ep": 91,
-     "epu": "https://hd.kuktxu.com/play/7e5oX5Bb",
-     "via": "IP检索"
-    },
-    {
-     "site": "虎牙",
-     "id": "48673",
-     "name": "萌鸡小队 第五季",
-     "pic": "https://image.huyajs.com/cover/2eb04ee8f141bc608ec972d5924a3fd0.jpg",
-     "note": "第46集完结",
-     "ep": 46,
-     "epu": "https://1080p.huyall.com/play/7e5oX5Bb/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "135420",
-    "name": "萌鸡小队",
-    "pic": "https://hongniuzyimage.com/cover/f8ddf6d7c12e62d733cb1ebc55cb5511.jpg",
-    "note": "第52集",
-    "ep": 205,
-    "epu": "https://hn.bfvvs.com/play/Yer8lDwb/index.m3u8",
-    "via": "IP检索",
-    "ok": true,
-    "how": "直链m3u8"
-   },
-   "via": [
-    "IP检索",
-    "芒果官方"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
    "id": "贝乐虎英文儿歌",
    "title": "贝乐虎英文儿歌",
    "subtitle": "第72集完结",
@@ -944,20 +855,20 @@
    ],
    "lang": "zh",
    "age": "2-4",
-   "sites": 3,
+   "sites": 4,
    "eps": 137,
    "refs": [
     {
-     "site": "金鹰",
-     "id": "52091",
+     "site": "创享",
+     "id": "134183",
      "name": "贝乐虎英文儿歌",
-     "pic": "https://image.jinyingimg.com/cover/28eac81e9305955df61fc6359b4d7ea1.jpg",
+     "pic": "https://hongniuzyimage.com/cover/28eac81e9305955df61fc6359b4d7ea1.jpg",
      "note": "第72集完结",
      "ep": 137,
-     "epu": "https://hd.kuktxu.com/play/oeEgQqvb",
+     "epu": "https://hn.bfvvs.com/play/9aALO6Oe/index.m3u8",
      "via": "IP检索",
      "ok": true,
-     "how": "播放页解析"
+     "how": "直链m3u8"
     },
     {
      "site": "火狐",
@@ -972,6 +883,16 @@
      "how": "ConnectionError"
     },
     {
+     "site": "金鹰",
+     "id": "52091",
+     "name": "贝乐虎英文儿歌",
+     "pic": "https://image.jinyingimg.com/cover/28eac81e9305955df61fc6359b4d7ea1.jpg",
+     "note": "第72集完结",
+     "ep": 137,
+     "epu": "https://hd.kuktxu.com/play/oeEgQqvb",
+     "via": "IP检索"
+    },
+    {
      "site": "虎牙",
      "id": "49975",
      "name": "贝乐虎英文儿歌",
@@ -983,16 +904,16 @@
     }
    ],
    "best": {
-    "site": "金鹰",
-    "id": "52091",
+    "site": "创享",
+    "id": "134183",
     "name": "贝乐虎英文儿歌",
-    "pic": "https://image.jinyingimg.com/cover/28eac81e9305955df61fc6359b4d7ea1.jpg",
+    "pic": "https://hongniuzyimage.com/cover/28eac81e9305955df61fc6359b4d7ea1.jpg",
     "note": "第72集完结",
     "ep": 137,
-    "epu": "https://hd.kuktxu.com/play/oeEgQqvb",
+    "epu": "https://hn.bfvvs.com/play/9aALO6Oe/index.m3u8",
     "via": "IP检索",
     "ok": true,
-    "how": "播放页解析"
+    "how": "直链m3u8"
    },
    "via": [
     "IP检索"
@@ -1133,82 +1054,6 @@
     "via": "IP检索",
     "ok": true,
     "how": "播放页解析"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "瑞奇宝宝",
-   "title": "瑞奇宝宝第三季",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261118.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-   "tags": [
-    "益智启蒙"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 4,
-   "eps": 103,
-   "refs": [
-    {
-     "site": "魔都",
-     "id": "7617",
-     "name": "瑞奇宝宝第四季",
-     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
-     "note": "52集全",
-     "ep": 52,
-     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
-     "via": "IP检索",
-     "ok": true,
-     "how": "直链m3u8"
-    },
-    {
-     "site": "量子",
-     "id": "30649",
-     "name": "瑞奇宝宝第三季",
-     "pic": "https://p.lzp261118.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "创享",
-     "id": "283898",
-     "name": "瑞奇宝宝第三季",
-     "pic": "https://p.lzp261118.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-     "note": "已完结",
-     "ep": 52,
-     "epu": "https://vip1.lz-cdn5.com/20220814/39905_155eee61/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "魔都2",
-     "id": "7617",
-     "name": "瑞奇宝宝第四季",
-     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
-     "note": "52集全",
-     "ep": 52,
-     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "魔都",
-    "id": "7617",
-    "name": "瑞奇宝宝第四季",
-    "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
-    "note": "52集全",
-    "ep": 52,
-    "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
-    "via": "IP检索",
-    "ok": true,
-    "how": "直链m3u8"
    },
    "via": [
     "IP检索"
@@ -1369,29 +1214,150 @@
    "playable": true
   },
   {
+   "id": "超级飞侠大百科",
+   "title": "超级飞侠大百科 第三季",
+   "subtitle": "第26集",
+   "cover": "https://hongniuzyimage.com/cover/9e14ec35e1dd3fcd6ef3d5e36a09e27a.jpg",
+   "tags": [
+    "科普百科"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 76,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "135638",
+     "name": "超级飞侠大百科 第三季",
+     "pic": "https://hongniuzyimage.com/cover/9e14ec35e1dd3fcd6ef3d5e36a09e27a.jpg",
+     "note": "第26集",
+     "ep": 76,
+     "epu": "https://hn.bfvvs.com/play/Rb43gjga/index.m3u8",
+     "via": "IP检索",
+     "ok": true,
+     "how": "直链m3u8"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "135638",
+    "name": "超级飞侠大百科 第三季",
+    "pic": "https://hongniuzyimage.com/cover/9e14ec35e1dd3fcd6ef3d5e36a09e27a.jpg",
+    "note": "第26集",
+    "ep": 76,
+    "epu": "https://hn.bfvvs.com/play/Rb43gjga/index.m3u8",
+    "via": "IP检索",
+    "ok": true,
+    "how": "直链m3u8"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 1,
+   "playable": true
+  },
+  {
+   "id": "宝宝巴士英文儿歌",
+   "title": "宝宝巴士英文儿歌",
+   "subtitle": "第30集完结",
+   "cover": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+   "tags": [
+    "儿歌",
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "2-4",
+   "sites": 4,
+   "eps": 57,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "134184",
+     "name": "宝宝巴士英文儿歌",
+     "pic": "https://hongniuzyimage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+     "note": "第30集完结",
+     "ep": 57,
+     "epu": "https://hn.bfvvs.com/play/9b6wVxzd/index.m3u8",
+     "via": "IP检索",
+     "ok": true,
+     "how": "直链m3u8"
+    },
+    {
+     "site": "火狐",
+     "id": "73105",
+     "name": "宝宝巴士英文儿歌",
+     "pic": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+     "note": "第30集完结",
+     "ep": 57,
+     "epu": "https://play.hhuus.com/play/Xe0n3o3b",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "金鹰",
+     "id": "52092",
+     "name": "宝宝巴士英文儿歌",
+     "pic": "https://image.jinyingimg.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+     "note": "第30集完结",
+     "ep": 57,
+     "epu": "https://hd.kuktxu.com/play/Pe9zXAYa",
+     "via": "IP检索"
+    },
+    {
+     "site": "虎牙",
+     "id": "49977",
+     "name": "宝宝巴士英文儿歌",
+     "pic": "https://image.huyajs.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+     "note": "第30集完结",
+     "ep": 29,
+     "epu": "https://1080p.huyall.com/play/Pe9zXAYa/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "134184",
+    "name": "宝宝巴士英文儿歌",
+    "pic": "https://hongniuzyimage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+    "note": "第30集完结",
+    "ep": 57,
+    "epu": "https://hn.bfvvs.com/play/9b6wVxzd/index.m3u8",
+    "via": "IP检索",
+    "ok": true,
+    "how": "直链m3u8"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 1,
+   "playable": true
+  },
+  {
    "id": "猪猪侠之竞速小英雄",
    "title": "猪猪侠之竞速小英雄第九季",
-   "subtitle": "更新第06集",
-   "cover": "https://img1.wsyzy.org/upload/vod/20261205-1/94a332f412d869ac16e7d577d8756f38.jpg",
+   "subtitle": "第26集已完结",
+   "cover": "https://hhmage.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
    "tags": [
     "动画片"
    ],
    "lang": "zh",
    "age": "3-8",
-   "sites": 8,
-   "eps": 74,
+   "sites": 7,
+   "eps": 51,
    "refs": [
     {
-     "site": "创享",
-     "id": "1672",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://img1.wsyzy.org/upload/vod/20261205-1/94a332f412d869ac16e7d577d8756f38.jpg",
-     "note": "更新第06集",
-     "ep": 74,
-     "epu": "https://v15.wsyzym3u8.com/202612/04/wvCBh3b7gv27/video/index.m3u8",
+     "site": "金鹰",
+     "id": "166153",
+     "name": "猪猪侠之竞速小英雄第九季",
+     "pic": "https://image.jinyingimage.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
+     "note": "第26集已完结",
+     "ep": 51,
+     "epu": "https://hd.kuktxu.com/play/bqxAKPya",
      "via": "IP检索",
      "ok": true,
-     "how": "直链m3u8"
+     "how": "播放页解析"
     },
     {
      "site": "火狐",
@@ -1404,16 +1370,6 @@
      "via": "IP检索",
      "ok": false,
      "how": "ConnectionError"
-    },
-    {
-     "site": "金鹰",
-     "id": "166153",
-     "name": "猪猪侠之竞速小英雄第九季",
-     "pic": "https://image.jinyingimage.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
-     "note": "第26集已完结",
-     "ep": 51,
-     "epu": "https://hd.kuktxu.com/play/bqxAKPya",
-     "via": "IP检索"
     },
     {
      "site": "光速",
@@ -1430,9 +1386,19 @@
      "id": "214999",
      "name": "猪猪侠之竞速小英雄第十一季",
      "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-     "note": "更新第12集",
+     "note": "第12集",
      "ep": 50,
      "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "虎牙",
+     "id": "164286",
+     "name": "猪猪侠之竞速小英雄第九季",
+     "pic": "https://image.huyajs.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
+     "note": "第26集已完结",
+     "ep": 26,
+     "epu": "https://1080p.huyall.com/play/bqxAKPya/index.m3u8",
      "via": "IP检索"
     },
     {
@@ -1454,29 +1420,19 @@
      "ep": 12,
      "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
      "via": "IP检索"
-    },
-    {
-     "site": "虎牙",
-     "id": "164267",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://image.huyajs.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第12集",
-     "ep": 12,
-     "epu": "https://1080p.huyall.com/play/dPN6OBla/index.m3u8",
-     "via": "IP检索"
     }
    ],
    "best": {
-    "site": "创享",
-    "id": "1672",
-    "name": "猪猪侠之竞速小英雄第十一季",
-    "pic": "https://img1.wsyzy.org/upload/vod/20261205-1/94a332f412d869ac16e7d577d8756f38.jpg",
-    "note": "更新第06集",
-    "ep": 74,
-    "epu": "https://v15.wsyzym3u8.com/202612/04/wvCBh3b7gv27/video/index.m3u8",
+    "site": "金鹰",
+    "id": "166153",
+    "name": "猪猪侠之竞速小英雄第九季",
+    "pic": "https://image.jinyingimage.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
+    "note": "第26集已完结",
+    "ep": 51,
+    "epu": "https://hd.kuktxu.com/play/bqxAKPya",
     "via": "IP检索",
     "ok": true,
-    "how": "直链m3u8"
+    "how": "播放页解析"
    },
    "via": [
     "IP检索"
@@ -1485,320 +1441,42 @@
    "playable": true
   },
   {
-   "id": "宝宝巴士启蒙音乐剧之好习惯养成",
-   "title": "宝宝巴士启蒙音乐剧之好习惯养成",
-   "subtitle": "全33集",
-   "cover": "https://3img.hitv.com/preview/internettv/sp_images/ott/2018/dongman/322349/20180209095543454-new.jpg",
+   "id": "猪猪侠之超星五灵侠",
+   "title": "猪猪侠之超星五灵侠 第五季",
+   "subtitle": "第26集完结",
+   "cover": "https://hongniuzyimage.com/cover/7493594cefaf0a08a47135ea019ac24a.jpg",
    "tags": [
-    "儿歌",
-    "益智启蒙"
+    "动画片"
    ],
    "lang": "zh",
-   "age": "2-4",
-   "sites": 2,
-   "eps": 65,
+   "age": "3-8",
+   "sites": 1,
+   "eps": 51,
    "refs": [
     {
      "site": "创享",
-     "id": "134813",
-     "name": "宝宝巴士启蒙音乐剧之好习惯养成",
-     "pic": "https://hongniuzyimage.com/cover/7ccacc3131595affe7e7c19638e4b1d9.jpg",
-     "note": "第33集",
-     "ep": 65,
-     "epu": "https://hn.bfvvs.com/play/YaOMJmYd/index.m3u8",
+     "id": "133397",
+     "name": "猪猪侠之超星五灵侠 第五季",
+     "pic": "https://hongniuzyimage.com/cover/7493594cefaf0a08a47135ea019ac24a.jpg",
+     "note": "第26集完结",
+     "ep": 51,
+     "epu": "https://hn.bfvvs.com/play/qaQGEqLd/index.m3u8",
      "via": "IP检索",
      "ok": true,
      "how": "直链m3u8"
-    },
-    {
-     "site": "火狐",
-     "id": "59472",
-     "name": "宝宝巴士启蒙音乐剧之好习惯养成",
-     "pic": "https://3img.hitv.com/preview/internettv/sp_images/ott/2018/dongman/322349/20180209095543454-new.jpg",
-     "note": "全33集",
-     "ep": 65,
-     "epu": "https://play.hhuus.com/play/YaOkLgpa",
-     "via": "芒果官方",
-     "ok": false,
-     "how": "ConnectionError"
     }
    ],
    "best": {
     "site": "创享",
-    "id": "134813",
-    "name": "宝宝巴士启蒙音乐剧之好习惯养成",
-    "pic": "https://hongniuzyimage.com/cover/7ccacc3131595affe7e7c19638e4b1d9.jpg",
-    "note": "第33集",
-    "ep": 65,
-    "epu": "https://hn.bfvvs.com/play/YaOMJmYd/index.m3u8",
+    "id": "133397",
+    "name": "猪猪侠之超星五灵侠 第五季",
+    "pic": "https://hongniuzyimage.com/cover/7493594cefaf0a08a47135ea019ac24a.jpg",
+    "note": "第26集完结",
+    "ep": 51,
+    "epu": "https://hn.bfvvs.com/play/qaQGEqLd/index.m3u8",
     "via": "IP检索",
     "ok": true,
     "how": "直链m3u8"
-   },
-   "via": [
-    "IP检索",
-    "芒果官方"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "超级飞侠",
-   "title": "超级飞侠第十季",
-   "subtitle": "第20集完结",
-   "cover": "https://hongniuzyimage.com/cover/426165c5fae9789210ca65f8eea30cf5.jpg",
-   "tags": [
-    "益智启蒙"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 4,
-   "eps": 58,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "134835",
-     "name": "超级飞侠 第八季",
-     "pic": "https://hongniuzyimage.com/cover/426165c5fae9789210ca65f8eea30cf5.jpg",
-     "note": "第20集完结",
-     "ep": 58,
-     "epu": "https://hn.bfvvs.com/play/5eVjwR5e/index.m3u8",
-     "via": "IP检索",
-     "ok": true,
-     "how": "直链m3u8"
-    },
-    {
-     "site": "量子",
-     "id": "4011",
-     "name": "超级飞侠 第四季",
-     "pic": "https://1img.hitv.com/preview/sp_images/2023/04/24/202304241135175404426.jpg",
-     "note": "全24集",
-     "ep": 51,
-     "epu": "https://vip1.lz-cdn5.com/share/90525e70b7842930586545c6f1c9310c",
-     "via": "芒果官方",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "火狐",
-     "id": "70521",
-     "name": "超级飞侠第一季",
-     "pic": "https://1img.hitv.com/preview/sp_images/2023/08/09/202308091724540445687.jpg",
-     "note": "全1集",
-     "ep": 51,
-     "epu": "https://play.hhuus.com/play/Xe07Wx3d",
-     "via": "芒果官方"
-    },
-    {
-     "site": "非凡",
-     "id": "58191",
-     "name": "超级飞侠第四季",
-     "pic": "https://pic.feifeixiang.com/upload/vod/20230726-1/10b547f9907db07ac47d634f3fcc71f6.jpg",
-     "note": "已完结",
-     "ep": 51,
-     "epu": "https://vip.ffzy-play2.com/share/56a17bb7d481e84b38980bddb51d015d",
-     "via": "IP检索"
-    },
-    {
-     "site": "量子",
-     "id": "65794",
-     "name": "超级飞侠第十季",
-     "pic": "https://0img.hitv.com/preview/sp_images/2021/07/09/202107091025024114486.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://vip.lz-cdn16.com/share/d2a61ce418910dbc8bbd0b031147244e",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "82239",
-     "name": "超级飞侠第十五季",
-     "pic": "https://1img.hitv.com/preview/sp_images/2025/05/08/202505081245255877937.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "82239",
-     "name": "超级飞侠第十五季",
-     "pic": "https://1img.hitv.com/preview/sp_images/2025/11/20/202511201505159717262.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "82239",
-     "name": "超级飞侠第十五季",
-     "pic": "https://0img.hitv.com/preview/sp_images/2024/11/20/202411201107502881821.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
-     "via": "芒果官方"
-    },
-    {
-     "site": "创享",
-     "id": "135509",
-     "name": "超级飞侠 第七季",
-     "pic": "https://2img.hitv.com/preview/internettv/sp_images/ott/2019/10/23/dongman/333425/20191023152045729-new.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://hn.bfvvs.com/play/Yer866Lb/index.m3u8",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "65797",
-     "name": "超级飞侠第十四季",
-     "pic": "https://3img.hitv.com/preview/sp_images/2023/05/04/202305041147053548679.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://vip.lz-cdn16.com/share/e4950445cc79fe6c0144a2372626ef1a",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "65796",
-     "name": "超级飞侠第十三季",
-     "pic": "https://1img.hitv.com/preview/sp_images/2022/11/17/202211171031281891731.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://vip.lz-cdn16.com/share/8d9a15b55c2ac9becb69a52624396966",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "82239",
-     "name": "超级飞侠第十五季",
-     "pic": "https://4img.hitv.com/preview/sp_images/2024/04/19/202404191120570581397.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "65795",
-     "name": "超级飞侠第十二季",
-     "pic": "https://4img.hitv.com/preview/sp_images/2022/05/20/202205201050089325323.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://vip.lz-cdn16.com/share/25a81df4364d32613794af6c800db478",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "82239",
-     "name": "超级飞侠第十五季",
-     "pic": "https://2img.hitv.com/preview/sp_images/2023/11/24/202311241534242265313.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
-     "via": "芒果官方"
-    },
-    {
-     "site": "创享",
-     "id": "133416",
-     "name": "超级飞侠 第十一季",
-     "pic": "https://1img.hitv.com/preview/internettv/sp_images/ott/2021/12/3/dongman/405910/20211203113418243-new.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://hn.bfvvs.com/play/PdyyZKVd/index.m3u8",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "82239",
-     "name": "超级飞侠第十五季",
-     "pic": "https://4img.hitv.com/preview/sp_images/2026/06/11/20260611110229032.jpg",
-     "note": "全1集",
-     "ep": 39,
-     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
-     "via": "芒果官方"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "134835",
-    "name": "超级飞侠 第八季",
-    "pic": "https://hongniuzyimage.com/cover/426165c5fae9789210ca65f8eea30cf5.jpg",
-    "note": "第20集完结",
-    "ep": 58,
-    "epu": "https://hn.bfvvs.com/play/5eVjwR5e/index.m3u8",
-    "via": "IP检索",
-    "ok": true,
-    "how": "直链m3u8"
-   },
-   "via": [
-    "IP检索",
-    "芒果官方"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "宝宝巴士英文儿歌",
-   "title": "宝宝巴士英文儿歌",
-   "subtitle": "第30集完结",
-   "cover": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-   "tags": [
-    "儿歌",
-    "益智启蒙"
-   ],
-   "lang": "zh",
-   "age": "2-4",
-   "sites": 3,
-   "eps": 57,
-   "refs": [
-    {
-     "site": "金鹰",
-     "id": "52092",
-     "name": "宝宝巴士英文儿歌",
-     "pic": "https://image.jinyingimg.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-     "note": "第30集完结",
-     "ep": 57,
-     "epu": "https://hd.kuktxu.com/play/Pe9zXAYa",
-     "via": "IP检索",
-     "ok": true,
-     "how": "播放页解析"
-    },
-    {
-     "site": "火狐",
-     "id": "73105",
-     "name": "宝宝巴士英文儿歌",
-     "pic": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-     "note": "第30集完结",
-     "ep": 57,
-     "epu": "https://play.hhuus.com/play/Xe0n3o3b",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    },
-    {
-     "site": "虎牙",
-     "id": "49977",
-     "name": "宝宝巴士英文儿歌",
-     "pic": "https://image.huyajs.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-     "note": "第30集完结",
-     "ep": 29,
-     "epu": "https://1080p.huyall.com/play/Pe9zXAYa/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "金鹰",
-    "id": "52092",
-    "name": "宝宝巴士英文儿歌",
-    "pic": "https://image.jinyingimg.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-    "note": "第30集完结",
-    "ep": 57,
-    "epu": "https://hd.kuktxu.com/play/Pe9zXAYa",
-    "via": "IP检索",
-    "ok": true,
-    "how": "播放页解析"
    },
    "via": [
     "IP检索"
@@ -2159,20 +1837,20 @@
    ],
    "lang": "zh",
    "age": "3-8",
-   "sites": 5,
+   "sites": 4,
    "eps": 19,
    "refs": [
     {
-     "site": "创享",
-     "id": "134852",
+     "site": "金鹰",
+     "id": "53061",
      "name": "小马宝莉：我的可爱标志",
-     "pic": "https://hongniuzyimage.com/cover/b3e6c893288d4eb6ecd2339a8a0afe84.jpg",
+     "pic": "https://image.jinyingimg.com/cover/b3e6c893288d4eb6ecd2339a8a0afe84.jpg",
      "note": "第10集完结",
      "ep": 19,
-     "epu": "https://hn.bfvvs.com/play/penAnRDd/index.m3u8",
+     "epu": "https://hd.kuktxu.com/play/zbqEwlRb",
      "via": "IP检索",
      "ok": true,
-     "how": "直链m3u8"
+     "how": "播放页解析"
     },
     {
      "site": "火狐",
@@ -2185,16 +1863,6 @@
      "via": "IP检索",
      "ok": false,
      "how": "ConnectionError"
-    },
-    {
-     "site": "金鹰",
-     "id": "53061",
-     "name": "小马宝莉：我的可爱标志",
-     "pic": "https://image.jinyingimg.com/cover/b3e6c893288d4eb6ecd2339a8a0afe84.jpg",
-     "note": "第10集完结",
-     "ep": 19,
-     "epu": "https://hd.kuktxu.com/play/zbqEwlRb",
-     "via": "IP检索"
     },
     {
      "site": "光速",
@@ -2218,82 +1886,16 @@
     }
    ],
    "best": {
-    "site": "创享",
-    "id": "134852",
+    "site": "金鹰",
+    "id": "53061",
     "name": "小马宝莉：我的可爱标志",
-    "pic": "https://hongniuzyimage.com/cover/b3e6c893288d4eb6ecd2339a8a0afe84.jpg",
+    "pic": "https://image.jinyingimg.com/cover/b3e6c893288d4eb6ecd2339a8a0afe84.jpg",
     "note": "第10集完结",
     "ep": 19,
-    "epu": "https://hn.bfvvs.com/play/penAnRDd/index.m3u8",
+    "epu": "https://hd.kuktxu.com/play/zbqEwlRb",
     "via": "IP检索",
     "ok": true,
-    "how": "直链m3u8"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "海底小纵队海啸大危机",
-   "title": "海底小纵队：海啸大危机",
-   "subtitle": "正片",
-   "cover": "https://hhmage.com/cover/c989d91897aa1897f5500fee4b6e5d31.jpg",
-   "tags": [
-    "科普百科"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 3,
-   "eps": 1,
-   "refs": [
-    {
-     "site": "金鹰",
-     "id": "83736",
-     "name": "海底小纵队：海啸大危机",
-     "pic": "https://image.jinyingimg.com/cover/c989d91897aa1897f5500fee4b6e5d31.jpg",
-     "note": "正片",
-     "ep": 1,
-     "epu": "https://hd.kuktxu.com/play/1aM09lQe/index.m3u8",
-     "via": "IP检索",
-     "ok": true,
-     "how": "直链m3u8"
-    },
-    {
-     "site": "火狐",
-     "id": "104426",
-     "name": "海底小纵队：海啸大危机",
-     "pic": "https://hhmage.com/cover/c989d91897aa1897f5500fee4b6e5d31.jpg",
-     "note": "正片",
-     "ep": 1,
-     "epu": "https://play.hhuus.com/play/0dNP8mLa/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    },
-    {
-     "site": "虎牙",
-     "id": "81587",
-     "name": "海底小纵队：海啸大危机",
-     "pic": "https://image.huyajs.com/cover/c989d91897aa1897f5500fee4b6e5d31.jpg",
-     "note": "正片",
-     "ep": 1,
-     "epu": "https://1080p.huyall.com/play/1aM09lQe/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "金鹰",
-    "id": "83736",
-    "name": "海底小纵队：海啸大危机",
-    "pic": "https://image.jinyingimg.com/cover/c989d91897aa1897f5500fee4b6e5d31.jpg",
-    "note": "正片",
-    "ep": 1,
-    "epu": "https://hd.kuktxu.com/play/1aM09lQe/index.m3u8",
-    "via": "IP检索",
-    "ok": true,
-    "how": "直链m3u8"
+    "how": "播放页解析"
    },
    "via": [
     "IP检索"
@@ -2379,7 +1981,7 @@
    "lang": "zh",
    "age": "4-8",
    "sites": 5,
-   "eps": 1264,
+   "eps": 1507,
    "refs": [
     {
      "site": "创享",
@@ -2387,7 +1989,7 @@
      "name": "奶龙",
      "pic": "https://pic.jijizyimg.com/upload/vod/20250810-1/b897b1aa7812623570c27b1af07d151c.jpg",
      "note": "已完结",
-     "ep": 1264,
+     "ep": 1507,
      "epu": "https://svip.jijiplay19.com/e2bfca67/20250810/49748/index.m3u8",
      "via": "IP检索",
      "ok": false,
@@ -2442,7 +2044,7 @@
     "name": "奶龙",
     "pic": "https://pic.jijizyimg.com/upload/vod/20250810-1/b897b1aa7812623570c27b1af07d151c.jpg",
     "note": "已完结",
-    "ep": 1264,
+    "ep": 1507,
     "epu": "https://svip.jijiplay19.com/e2bfca67/20250810/49748/index.m3u8",
     "via": "IP检索",
     "ok": false,
@@ -2990,6 +2592,16 @@
      "note": "已完结",
      "ep": 311,
      "epu": "https://vip1.lz-cdn.com/share/1efe3f93c5946a59edbdb0444bc4a463",
+     "via": "关键词[幼儿]+class"
+    },
+    {
+     "site": "量子",
+     "id": "39269",
+     "name": "百变校巴全集",
+     "pic": "https://p.lzp261118.com/upload/vod/20221113-1/94affe936a211349a1c1e4799f6993af.jpg",
+     "note": "已完结",
+     "ep": 311,
+     "epu": "https://vip1.lz-cdn.com/share/1efe3f93c5946a59edbdb0444bc4a463",
      "via": "IP检索"
     }
    ],
@@ -3007,51 +2619,8 @@
    },
    "via": [
     "IP检索",
+    "关键词[幼儿]+class",
     "芒果官方"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "喜羊羊与灰太狼之懒羊羊当大厨",
-   "title": "喜羊羊与灰太狼之懒羊羊当大厨",
-   "subtitle": "已完结",
-   "cover": "https://pic.jijizyimg.com/upload/vod/20251010-1/4fae0e4e591c06f86224b5385bc4e638.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 256,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "120642",
-     "name": "喜羊羊与灰太狼之懒羊羊当大厨",
-     "pic": "https://pic.jijizyimg.com/upload/vod/20251010-1/4fae0e4e591c06f86224b5385bc4e638.jpg",
-     "note": "已完结",
-     "ep": 256,
-     "epu": "https://svip.jijiplay16.com/eed2c823/20251010/46847/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "120642",
-    "name": "喜羊羊与灰太狼之懒羊羊当大厨",
-    "pic": "https://pic.jijizyimg.com/upload/vod/20251010-1/4fae0e4e591c06f86224b5385bc4e638.jpg",
-    "note": "已完结",
-    "ep": 256,
-    "epu": "https://svip.jijiplay16.com/eed2c823/20251010/46847/index.m3u8",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP403"
-   },
-   "via": [
-    "IP检索"
    ],
    "sites_ok": 0,
    "playable": false
@@ -3171,6 +2740,18 @@
      "how": "HTTP404"
     },
     {
+     "site": "量子",
+     "id": "85221",
+     "name": "超级宝贝JOJO第一季",
+     "pic": "https://p.lzp261118.com/upload/vod/20240320-1/c34d54f1fe4d820d347cdfae027b7cc0.jpg",
+     "note": "已完结",
+     "ep": 207,
+     "epu": "https://v.cdnlz19.com/share/2ec189dffa38b370a90ab64599937111",
+     "via": "关键词[亲子]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
      "site": "火狐",
      "id": "72065",
      "name": "超级宝贝JOJO 第一季",
@@ -3178,9 +2759,7 @@
      "note": "第104集完结",
      "ep": 207,
      "epu": "https://play.hhuus.com/play/1aMnlvRb",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
+     "via": "IP检索"
     },
     {
      "site": "艾旦",
@@ -3190,6 +2769,16 @@
      "note": "104集全",
      "ep": 207,
      "epu": "https://yzzy.play-cdn19.com/20240101/11934_e507dcbf/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "创享",
+     "id": "133698",
+     "name": "超级宝贝JOJO 第一季",
+     "pic": "https://hongniuzyimage.com/cover/b2a962c7aa41fe6c579776d7d1b79af1.jpg",
+     "note": "第104集完结",
+     "ep": 207,
+     "epu": "https://hn.bfvvs.com/play/RdGNOm3b/index.m3u8",
      "via": "IP检索"
     },
     {
@@ -3270,6 +2859,16 @@
      "note": "已完结",
      "ep": 103,
      "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
+     "via": "关键词[亲子]+class"
+    },
+    {
+     "site": "量子",
+     "id": "85222",
+     "name": "超级宝贝JOJO第二季",
+     "pic": "https://p.lzp261118.com/upload/vod/20240320-1/a5a6db4b421d48e3cacce39decbc4cee.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
      "via": "IP检索"
     },
     {
@@ -3280,16 +2879,6 @@
      "note": "已完结",
      "ep": 103,
      "epu": "https://vip.ffzy-online1.com/share/b5ab90fa9773176f49e9e5c51fbfac9f",
-     "via": "IP检索"
-    },
-    {
-     "site": "创享",
-     "id": "135166",
-     "name": "超级宝贝JOJO 第二季",
-     "pic": "https://hongniuzyimage.com/cover/721bc4c80edbce69921f70cb2d1920f1.jpg",
-     "note": "第52集",
-     "ep": 103,
-     "epu": "https://hn.bfvvs.com/play/lej2DQve/index.m3u8",
      "via": "IP检索"
     },
     {
@@ -3317,6 +2906,7 @@
    },
    "via": [
     "IP检索",
+    "关键词[亲子]+class",
     "关键词[启蒙]+class",
     "芒果官方"
    ],
@@ -4397,6 +3987,191 @@
    "playable": false
   },
   {
+   "id": "萌鸡小队",
+   "title": "萌鸡小队",
+   "subtitle": "第52集",
+   "cover": "https://img.guangsuimage.com/cover/f8ddf6d7c12e62d733cb1ebc55cb5511.jpg",
+   "tags": [
+    "益智启蒙",
+    "动物"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 5,
+   "eps": 103,
+   "refs": [
+    {
+     "site": "光速",
+     "id": "174712",
+     "name": "萌鸡小队",
+     "pic": "https://img.guangsuimage.com/cover/f8ddf6d7c12e62d733cb1ebc55cb5511.jpg",
+     "note": "第52集",
+     "ep": 103,
+     "epu": "https://v.gsuus.com/play/9avlp0Vd",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "火狐",
+     "id": "71906",
+     "name": "萌鸡小队 第五季",
+     "pic": "https://1img.hitv.com/preview/internettv/sp_images/ott/2018/12/4/dongman/327386/20181204115844567-new.jpg",
+     "note": "全202集",
+     "ep": 91,
+     "epu": "https://play.hhuus.com/play/9b6p45ne",
+     "via": "芒果官方",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "创享",
+     "id": "133674",
+     "name": "萌鸡小队 第五季",
+     "pic": "https://hongniuzyimage.com/cover/2eb04ee8f141bc608ec972d5924a3fd0.jpg",
+     "note": "第46集完结",
+     "ep": 91,
+     "epu": "https://hn.bfvvs.com/play/rb2lQ5Ke/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "金鹰",
+     "id": "50780",
+     "name": "萌鸡小队 第五季",
+     "pic": "https://image.jinyingimg.com/cover/2eb04ee8f141bc608ec972d5924a3fd0.jpg",
+     "note": "第46集完结",
+     "ep": 91,
+     "epu": "https://hd.kuktxu.com/play/7e5oX5Bb",
+     "via": "IP检索"
+    },
+    {
+     "site": "虎牙",
+     "id": "48673",
+     "name": "萌鸡小队 第五季",
+     "pic": "https://image.huyajs.com/cover/2eb04ee8f141bc608ec972d5924a3fd0.jpg",
+     "note": "第46集完结",
+     "ep": 46,
+     "epu": "https://1080p.huyall.com/play/7e5oX5Bb/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "光速",
+    "id": "174712",
+    "name": "萌鸡小队",
+    "pic": "https://img.guangsuimage.com/cover/f8ddf6d7c12e62d733cb1ebc55cb5511.jpg",
+    "note": "第52集",
+    "ep": 103,
+    "epu": "https://v.gsuus.com/play/9avlp0Vd",
+    "via": "IP检索",
+    "ok": false,
+    "how": "ConnectionError"
+   },
+   "via": [
+    "IP检索",
+    "芒果官方"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "瑞奇宝宝",
+   "title": "瑞奇宝宝第三季",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261118.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+   "tags": [
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 4,
+   "eps": 103,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "30649",
+     "name": "瑞奇宝宝第三季",
+     "pic": "https://p.lzp261118.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
+     "via": "关键词[早教]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "30648",
+     "name": "瑞奇宝宝第二季",
+     "pic": "https://p.lzp261118.com/upload/vod/20220815-1/e3b2fe81d06eab9eed40720015f76bee.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://vip1.lz-cdn5.com/share/8ec5b0349f854db2ef01107469dc85e6",
+     "via": "关键词[早教]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "30649",
+     "name": "瑞奇宝宝第三季",
+     "pic": "https://p.lzp261118.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
+     "via": "IP检索"
+    },
+    {
+     "site": "魔都",
+     "id": "7617",
+     "name": "瑞奇宝宝第四季",
+     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
+     "note": "52集全",
+     "ep": 52,
+     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "创享",
+     "id": "283898",
+     "name": "瑞奇宝宝第三季",
+     "pic": "https://p.lzp261118.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+     "note": "已完结",
+     "ep": 52,
+     "epu": "https://vip1.lz-cdn5.com/20220814/39905_155eee61/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "魔都2",
+     "id": "7617",
+     "name": "瑞奇宝宝第四季",
+     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
+     "note": "52集全",
+     "ep": 52,
+     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "30649",
+    "name": "瑞奇宝宝第三季",
+    "pic": "https://p.lzp261118.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+    "note": "已完结",
+    "ep": 103,
+    "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
+    "via": "关键词[早教]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "IP检索",
+    "关键词[早教]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "小猪佩奇",
    "title": "小猪佩奇第九季",
    "subtitle": "全52集",
@@ -4601,6 +4376,16 @@
     },
     {
      "site": "量子",
+     "id": "81448",
+     "name": "宝贝赳赳第五季",
+     "pic": "https://p.lzp261118.com/upload/vod/20240125-1/de7d0362a010a0398cbac2541104f7af.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.cdnlz17.com/share/fa6a0925d911185338b0acc93c66dc92",
+     "via": "关键词[亲子]+class"
+    },
+    {
+     "site": "量子",
      "id": "85224",
      "name": "宝贝赳赳第四季",
      "pic": "https://1img.hitv.com/preview/sp_images/2022/06/28/202206281624260252237.jpg",
@@ -4628,6 +4413,16 @@
      "ep": 59,
      "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
      "via": "关键词[启蒙]+class"
+    },
+    {
+     "site": "量子",
+     "id": "85224",
+     "name": "宝贝赳赳第四季",
+     "pic": "https://p.lzp261118.com/upload/vod/20240320-1/95011cfd7f7de164ca39e64c2f767eea.jpg",
+     "note": "已完结",
+     "ep": 59,
+     "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
+     "via": "关键词[亲子]+class"
     }
    ],
    "best": {
@@ -4643,6 +4438,7 @@
     "how": "HTTP404"
    },
    "via": [
+    "关键词[亲子]+class",
     "关键词[启蒙]+class",
     "芒果官方"
    ],
@@ -5081,7 +4877,7 @@
   },
   {
    "id": "精灵梦叶罗丽",
-   "title": "精灵梦叶罗丽第10季",
+   "title": "精灵梦叶罗丽第十一季（下）",
    "subtitle": "更新至26集",
    "cover": "https://ddmf.net/upload/vod/20260716-1/dbb55c4df15e88a6576eb0cca88e5342.jpg",
    "tags": [
@@ -5089,7 +4885,7 @@
    ],
    "lang": "zh",
    "age": "3-8",
-   "sites": 8,
+   "sites": 7,
    "eps": 98,
    "refs": [
     {
@@ -5105,18 +4901,6 @@
      "how": "HTTP403"
     },
     {
-     "site": "创享",
-     "id": "80999",
-     "name": "精灵梦叶罗丽第10季",
-     "pic": "https://xl.xltupian.com/cover/bf7d6e0ed610603413adf5691602b99e.jpg",
-     "note": "第26集完结",
-     "ep": 76,
-     "epu": "https://play.xluuss.com/play/DdwlxlRe/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    },
-    {
      "site": "无尽",
      "id": "166269",
      "name": "精灵梦叶罗丽 第十一季（下）",
@@ -5124,7 +4908,9 @@
      "note": "更新至26集",
      "ep": 26,
      "epu": "https://v7.ppqrrs.com/wjv7/202607/16/9A39Sq10bm89/video/index.m3u8",
-     "via": "IP检索"
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
     },
     {
      "site": "无尽2",
@@ -5787,6 +5573,157 @@
    "playable": false
   },
   {
+   "id": "米奇妙妙屋",
+   "title": "米奇妙妙屋第四季",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261118.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
+   "tags": [
+    "动物"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 4,
+   "eps": 77,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "42481",
+     "name": "米奇妙妙屋第二季",
+     "pic": "https://p.lzp261118.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
+     "note": "已完结",
+     "ep": 77,
+     "epu": "https://vip1.lz-cdn6.com/share/bfe50086ca73fad392f894e58eb2bf4b",
+     "via": "关键词[早教]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "42482",
+     "name": "米奇妙妙屋第三季",
+     "pic": "https://p.lzp261118.com/upload/vod/20221207-1/a1e77ee50bf96e3e4c79e61c64e18930.jpg",
+     "note": "已完结",
+     "ep": 69,
+     "epu": "https://vip1.lz-cdn6.com/share/63d37ad90673f036d66e310f2b5cc768",
+     "via": "关键词[早教]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "42483",
+     "name": "米奇妙妙屋第四季",
+     "pic": "https://p.lzp261118.com/upload/vod/20221207-1/6b2137502a947dd1743bd6930b4aeb57.jpg",
+     "note": "已完结",
+     "ep": 43,
+     "epu": "https://vip1.lz-cdn6.com/share/a050de22d78530d3428d02b553dceb7a",
+     "via": "关键词[早教]+class"
+    },
+    {
+     "site": "艾旦",
+     "id": "5248",
+     "name": "米奇妙妙屋 第一季",
+     "pic": "https://ddmf.net//upload/vod/20211002-6/8a4f845716d2256743c5cddc8c7acbfc.jpg",
+     "note": "26集全",
+     "ep": 26,
+     "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "量子",
+     "id": "42484",
+     "name": "米奇妙妙屋第五季",
+     "pic": "https://p.lzp261118.com/upload/vod/20221207-1/ad26a25913688aca98a9112b0becebcf.jpg",
+     "note": "已完结",
+     "ep": 19,
+     "epu": "https://vip1.lz-cdn6.com/share/4308acc8c96ae3e22252c9700fb1e2ee",
+     "via": "IP检索"
+    },
+    {
+     "site": "非凡",
+     "id": "54006",
+     "name": "米奇妙妙屋第五季",
+     "pic": "https://pic.feifeixiang.com/upload/vod/20230522-1/9a683792851324a87ecc3a4800d0dab5.jpg",
+     "note": "已完结",
+     "ep": 19,
+     "epu": "https://vod.feifei-online.com/share/e04a9a2d51029f73f5c3b7a085de91ee",
+     "via": "IP检索"
+    },
+    {
+     "site": "创享",
+     "id": "252056",
+     "name": "米奇妙妙屋第五季",
+     "pic": "https://p1.czzyplay.com/images/101988/poster",
+     "note": "已完结",
+     "ep": 19,
+     "epu": "https://svip.czzyplay.com/play/101988/e1/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "42481",
+    "name": "米奇妙妙屋第二季",
+    "pic": "https://p.lzp261118.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
+    "note": "已完结",
+    "ep": 77,
+    "epu": "https://vip1.lz-cdn6.com/share/bfe50086ca73fad392f894e58eb2bf4b",
+    "via": "关键词[早教]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "IP检索",
+    "关键词[早教]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "喜羊羊与灰太狼之智趣羊学堂奇幻成语书",
+   "title": "喜羊羊与灰太狼之智趣羊学堂 第五季 奇幻成语书",
+   "subtitle": "第26集完结",
+   "cover": "https://xl.xltupian.com/cover/9f4cb1fef50363b90192914d7b2b31f8.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 76,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "80996",
+     "name": "喜羊羊与灰太狼之智趣羊学堂 第五季 奇幻成语书",
+     "pic": "https://xl.xltupian.com/cover/9f4cb1fef50363b90192914d7b2b31f8.jpg",
+     "note": "第26集完结",
+     "ep": 76,
+     "epu": "https://play.xluuss.com/play/YaODGKGb/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "80996",
+    "name": "喜羊羊与灰太狼之智趣羊学堂 第五季 奇幻成语书",
+    "pic": "https://xl.xltupian.com/cover/9f4cb1fef50363b90192914d7b2b31f8.jpg",
+    "note": "第26集完结",
+    "ep": 76,
+    "epu": "https://play.xluuss.com/play/YaODGKGb/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "ConnectionError"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "宝宝巴士启蒙音乐剧之细菌来了",
    "title": "宝宝巴士启蒙音乐剧之细菌来了",
    "subtitle": "全36集",
@@ -5872,6 +5809,51 @@
    },
    "via": [
     "儿童儿歌分类"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "宝宝巴士启蒙音乐剧之好习惯养成",
+   "title": "宝宝巴士启蒙音乐剧之好习惯养成",
+   "subtitle": "全33集",
+   "cover": "https://3img.hitv.com/preview/internettv/sp_images/ott/2018/dongman/322349/20180209095543454-new.jpg",
+   "tags": [
+    "儿歌",
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "2-4",
+   "sites": 1,
+   "eps": 65,
+   "refs": [
+    {
+     "site": "火狐",
+     "id": "59472",
+     "name": "宝宝巴士启蒙音乐剧之好习惯养成",
+     "pic": "https://3img.hitv.com/preview/internettv/sp_images/ott/2018/dongman/322349/20180209095543454-new.jpg",
+     "note": "全33集",
+     "ep": 65,
+     "epu": "https://play.hhuus.com/play/YaOkLgpa",
+     "via": "芒果官方",
+     "ok": false,
+     "how": "ConnectionError"
+    }
+   ],
+   "best": {
+    "site": "火狐",
+    "id": "59472",
+    "name": "宝宝巴士启蒙音乐剧之好习惯养成",
+    "pic": "https://3img.hitv.com/preview/internettv/sp_images/ott/2018/dongman/322349/20180209095543454-new.jpg",
+    "note": "全33集",
+    "ep": 65,
+    "epu": "https://play.hhuus.com/play/YaOkLgpa",
+    "via": "芒果官方",
+    "ok": false,
+    "how": "ConnectionError"
+   },
+   "via": [
+    "芒果官方"
    ],
    "sites_ok": 0,
    "playable": false
@@ -6109,7 +6091,7 @@
    ],
    "lang": "zh",
    "age": "3-6",
-   "sites": 3,
+   "sites": 2,
    "eps": 52,
    "refs": [
     {
@@ -6135,16 +6117,6 @@
      "via": "IP检索",
      "ok": false,
      "how": "HTTP403"
-    },
-    {
-     "site": "创享",
-     "id": "135437",
-     "name": "贝乐虎之超级汽车 第二季",
-     "pic": "https://hongniuzyimage.com/cover/7829e6d847f0b9d897d940aa3f3b7b46.jpg",
-     "note": "第26集",
-     "ep": 51,
-     "epu": "https://hn.bfvvs.com/play/QeZYRWJd/index.m3u8",
-     "via": "IP检索"
     }
    ],
    "best": {
@@ -6206,6 +6178,237 @@
    },
    "via": [
     "儿童儿歌分类"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "小猪佩奇英文版",
+   "title": "小猪佩奇 第一季 英文版",
+   "subtitle": "第52集完结",
+   "cover": "https://img.guangsuimage.com/cover/f6a93586c65233c024e23ffcec1d3007.jpg",
+   "tags": [
+    "动物"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 52,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "302858",
+     "name": "小猪佩奇 第一季 英文版",
+     "pic": "https://img.guangsuimage.com/cover/f6a93586c65233c024e23ffcec1d3007.jpg",
+     "note": "第52集完结",
+     "ep": 52,
+     "epu": "https://v.gsuus.com/play/7e5zrNRa/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "302858",
+    "name": "小猪佩奇 第一季 英文版",
+    "pic": "https://img.guangsuimage.com/cover/f6a93586c65233c024e23ffcec1d3007.jpg",
+    "note": "第52集完结",
+    "ep": 52,
+    "epu": "https://v.gsuus.com/play/7e5zrNRa/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "ConnectionError"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "超级飞侠",
+   "title": "超级飞侠第十季",
+   "subtitle": "全24集",
+   "cover": "https://1img.hitv.com/preview/sp_images/2023/04/24/202304241135175404426.jpg",
+   "tags": [
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 4,
+   "eps": 51,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "4011",
+     "name": "超级飞侠 第四季",
+     "pic": "https://1img.hitv.com/preview/sp_images/2023/04/24/202304241135175404426.jpg",
+     "note": "全24集",
+     "ep": 51,
+     "epu": "https://vip1.lz-cdn5.com/share/90525e70b7842930586545c6f1c9310c",
+     "via": "芒果官方",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "火狐",
+     "id": "70521",
+     "name": "超级飞侠第一季",
+     "pic": "https://1img.hitv.com/preview/sp_images/2023/08/09/202308091724540445687.jpg",
+     "note": "全1集",
+     "ep": 51,
+     "epu": "https://play.hhuus.com/play/Xe07Wx3d",
+     "via": "芒果官方",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "非凡",
+     "id": "58191",
+     "name": "超级飞侠第四季",
+     "pic": "https://pic.feifeixiang.com/upload/vod/20230726-1/10b547f9907db07ac47d634f3fcc71f6.jpg",
+     "note": "已完结",
+     "ep": 51,
+     "epu": "https://vip.ffzy-play2.com/share/56a17bb7d481e84b38980bddb51d015d",
+     "via": "IP检索"
+    },
+    {
+     "site": "量子",
+     "id": "65794",
+     "name": "超级飞侠第十季",
+     "pic": "https://0img.hitv.com/preview/sp_images/2021/07/09/202107091025024114486.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://vip.lz-cdn16.com/share/d2a61ce418910dbc8bbd0b031147244e",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "82239",
+     "name": "超级飞侠第十五季",
+     "pic": "https://1img.hitv.com/preview/sp_images/2025/05/08/202505081245255877937.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "82239",
+     "name": "超级飞侠第十五季",
+     "pic": "https://1img.hitv.com/preview/sp_images/2025/11/20/202511201505159717262.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "82239",
+     "name": "超级飞侠第十五季",
+     "pic": "https://0img.hitv.com/preview/sp_images/2024/11/20/202411201107502881821.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
+     "via": "芒果官方"
+    },
+    {
+     "site": "创享",
+     "id": "135509",
+     "name": "超级飞侠 第七季",
+     "pic": "https://2img.hitv.com/preview/internettv/sp_images/ott/2019/10/23/dongman/333425/20191023152045729-new.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://hn.bfvvs.com/play/Yer866Lb/index.m3u8",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "65797",
+     "name": "超级飞侠第十四季",
+     "pic": "https://3img.hitv.com/preview/sp_images/2023/05/04/202305041147053548679.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://vip.lz-cdn16.com/share/e4950445cc79fe6c0144a2372626ef1a",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "65796",
+     "name": "超级飞侠第十三季",
+     "pic": "https://1img.hitv.com/preview/sp_images/2022/11/17/202211171031281891731.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://vip.lz-cdn16.com/share/8d9a15b55c2ac9becb69a52624396966",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "82239",
+     "name": "超级飞侠第十五季",
+     "pic": "https://4img.hitv.com/preview/sp_images/2024/04/19/202404191120570581397.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "65795",
+     "name": "超级飞侠第十二季",
+     "pic": "https://4img.hitv.com/preview/sp_images/2022/05/20/202205201050089325323.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://vip.lz-cdn16.com/share/25a81df4364d32613794af6c800db478",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "82239",
+     "name": "超级飞侠第十五季",
+     "pic": "https://2img.hitv.com/preview/sp_images/2023/11/24/202311241534242265313.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
+     "via": "芒果官方"
+    },
+    {
+     "site": "创享",
+     "id": "133416",
+     "name": "超级飞侠 第十一季",
+     "pic": "https://1img.hitv.com/preview/internettv/sp_images/ott/2021/12/3/dongman/405910/20211203113418243-new.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://hn.bfvvs.com/play/PdyyZKVd/index.m3u8",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "82239",
+     "name": "超级飞侠第十五季",
+     "pic": "https://4img.hitv.com/preview/sp_images/2026/06/11/20260611110229032.jpg",
+     "note": "全1集",
+     "ep": 39,
+     "epu": "https://v.cdnlz19.com/share/f84c76bab4c292f023613b276edf4293",
+     "via": "芒果官方"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "4011",
+    "name": "超级飞侠 第四季",
+    "pic": "https://1img.hitv.com/preview/sp_images/2023/04/24/202304241135175404426.jpg",
+    "note": "全24集",
+    "ep": 51,
+    "epu": "https://vip1.lz-cdn5.com/share/90525e70b7842930586545c6f1c9310c",
+    "via": "芒果官方",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "IP检索",
+    "芒果官方"
    ],
    "sites_ok": 0,
    "playable": false
@@ -7224,7 +7427,7 @@
    ],
    "lang": "zh",
    "age": "3-8",
-   "sites": 5,
+   "sites": 4,
    "eps": 39,
    "refs": [
     {
@@ -7240,18 +7443,6 @@
      "how": "ConnectionError"
     },
     {
-     "site": "创享",
-     "id": "136406",
-     "name": "海绵宝宝 第十五季",
-     "pic": "https://xl.xltupian.com/cover/a764a5307281c81141e0b022e1cd3de7.jpg",
-     "note": "第23-24集完结",
-     "ep": 34,
-     "epu": "https://play.xluuss.com/play/7axZORld/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    },
-    {
      "site": "火狐",
      "id": "68622",
      "name": "海绵宝宝 第十季",
@@ -7259,7 +7450,9 @@
      "note": "第11集完结",
      "ep": 21,
      "epu": "https://play.hhuus.com/play/Rb4JXWke",
-     "via": "IP检索"
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
     },
     {
      "site": "金鹰",
@@ -8315,82 +8508,6 @@
    "playable": false
   },
   {
-   "id": "米奇妙妙屋",
-   "title": "米奇妙妙屋第五季",
-   "subtitle": "26集全",
-   "cover": "https://ddmf.net//upload/vod/20211002-6/8a4f845716d2256743c5cddc8c7acbfc.jpg",
-   "tags": [
-    "动物"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 4,
-   "eps": 26,
-   "refs": [
-    {
-     "site": "艾旦",
-     "id": "5248",
-     "name": "米奇妙妙屋 第一季",
-     "pic": "https://ddmf.net//upload/vod/20211002-6/8a4f845716d2256743c5cddc8c7acbfc.jpg",
-     "note": "26集全",
-     "ep": 26,
-     "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP401"
-    },
-    {
-     "site": "量子",
-     "id": "42484",
-     "name": "米奇妙妙屋第五季",
-     "pic": "https://p.lzp261118.com/upload/vod/20221207-1/ad26a25913688aca98a9112b0becebcf.jpg",
-     "note": "已完结",
-     "ep": 19,
-     "epu": "https://vip1.lz-cdn6.com/share/4308acc8c96ae3e22252c9700fb1e2ee",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "非凡",
-     "id": "54006",
-     "name": "米奇妙妙屋第五季",
-     "pic": "https://pic.feifeixiang.com/upload/vod/20230522-1/9a683792851324a87ecc3a4800d0dab5.jpg",
-     "note": "已完结",
-     "ep": 19,
-     "epu": "https://vod.feifei-online.com/share/e04a9a2d51029f73f5c3b7a085de91ee",
-     "via": "IP检索"
-    },
-    {
-     "site": "创享",
-     "id": "252056",
-     "name": "米奇妙妙屋第五季",
-     "pic": "https://p1.czzyplay.com/images/101988/poster",
-     "note": "已完结",
-     "ep": 19,
-     "epu": "https://svip.czzyplay.com/play/101988/e1/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "艾旦",
-    "id": "5248",
-    "name": "米奇妙妙屋 第一季",
-    "pic": "https://ddmf.net//upload/vod/20211002-6/8a4f845716d2256743c5cddc8c7acbfc.jpg",
-    "note": "26集全",
-    "ep": 26,
-    "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP401"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "汪汪队之小砾与工程家族",
    "title": "汪汪队之小砾与工程家族 第三季",
    "subtitle": "全26集",
@@ -8881,50 +8998,6 @@
    "playable": false
   },
   {
-   "id": "赛文奥特曼约定的结果",
-   "title": "赛文奥特曼 约定的结果",
-   "subtitle": "第12集完结",
-   "cover": "https://img.guangsuimage.com/cover/eb32da3d6324b2016e4a04e8123ef958.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 12,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "300969",
-     "name": "赛文奥特曼 约定的结果",
-     "pic": "https://img.guangsuimage.com/cover/eb32da3d6324b2016e4a04e8123ef958.jpg",
-     "note": "第12集完结",
-     "ep": 12,
-     "epu": "https://v.gsuus.com/play/6dBY22ob/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "300969",
-    "name": "赛文奥特曼 约定的结果",
-    "pic": "https://img.guangsuimage.com/cover/eb32da3d6324b2016e4a04e8123ef958.jpg",
-    "note": "第12集完结",
-    "ep": 12,
-    "epu": "https://v.gsuus.com/play/6dBY22ob/index.m3u8",
-    "via": "IP检索",
-    "ok": false,
-    "how": "ConnectionError"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "动物王国",
    "title": "动物王国",
    "subtitle": "更新至15集",
@@ -9199,50 +9272,6 @@
    "playable": false
   },
   {
-   "id": "乐高星球大战重建银河系",
-   "title": "乐高星球大战：重建银河系",
-   "subtitle": "第4集完结",
-   "cover": "https://img.guangsuimage.com/cover/8c6dcc4e048cbce98d9881c6880303e1.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 7,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "297179",
-     "name": "乐高星球大战：重建银河系",
-     "pic": "https://img.guangsuimage.com/cover/8c6dcc4e048cbce98d9881c6880303e1.jpg",
-     "note": "第4集完结",
-     "ep": 7,
-     "epu": "https://v.gsuus.com/play/qaQ4Y3qe/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "297179",
-    "name": "乐高星球大战：重建银河系",
-    "pic": "https://img.guangsuimage.com/cover/8c6dcc4e048cbce98d9881c6880303e1.jpg",
-    "note": "第4集完结",
-    "ep": 7,
-    "epu": "https://v.gsuus.com/play/qaQ4Y3qe/index.m3u8",
-    "via": "IP检索",
-    "ok": false,
-    "how": "ConnectionError"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "喜羊羊与灰太狼之破界山海诀番外篇",
    "title": "喜羊羊与灰太狼之破界山海诀番外篇",
    "subtitle": "第03集已完结",
@@ -9507,6 +9536,170 @@
    },
    "via": [
     "儿童儿歌分类"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "蜡笔小新呼唤传说跳吧朋友",
+   "title": "蜡笔小新：呼唤传说！跳吧！朋友！",
+   "subtitle": "HD",
+   "cover": "https://p.lzp261118.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 3,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "37451",
+     "name": "蜡笔小新：呼唤传说！跳吧！朋友！",
+     "pic": "https://p.lzp261118.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
+     "note": "HD",
+     "ep": 3,
+     "epu": "https://vip1.lz-cdn7.com/share/8f87878fd33e07ea418c37fa7ac69b73",
+     "via": "关键词[幼儿]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "37451",
+    "name": "蜡笔小新：呼唤传说！跳吧！朋友！",
+    "pic": "https://p.lzp261118.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
+    "note": "HD",
+    "ep": 3,
+    "epu": "https://vip1.lz-cdn7.com/share/8f87878fd33e07ea418c37fa7ac69b73",
+    "via": "关键词[幼儿]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[幼儿]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "熊出没重启未来",
+   "title": "熊出没·重启未来",
+   "subtitle": "更新HD",
+   "cover": "https://shandianpic.vip/upload/vod/20250501-1/f76894b19f09e40c966296be5cd310fc.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 3,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "114978",
+     "name": "熊出没·重启未来",
+     "pic": "https://shandianpic.vip/upload/vod/20250501-1/f76894b19f09e40c966296be5cd310fc.jpg",
+     "note": "更新HD",
+     "ep": 3,
+     "epu": "https://v5.qqqrst.com/yyv5/202502/02/9PJZziSddH19/video/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "114978",
+    "name": "熊出没·重启未来",
+    "pic": "https://shandianpic.vip/upload/vod/20250501-1/f76894b19f09e40c966296be5cd310fc.jpg",
+    "note": "更新HD",
+    "ep": 3,
+    "epu": "https://v5.qqqrst.com/yyv5/202502/02/9PJZziSddH19/video/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP403"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "海底小纵队海啸大危机",
+   "title": "海底小纵队：海啸大危机",
+   "subtitle": "HD",
+   "cover": "https://img1.wsyzy.org/upload/vod/20250901-1/11af8b7848dede0b2e50fec5fab58d01.jpg",
+   "tags": [
+    "科普百科"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 4,
+   "eps": 2,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "115396",
+     "name": "海底小纵队：海啸大危机",
+     "pic": "https://img1.wsyzy.org/upload/vod/20250901-1/11af8b7848dede0b2e50fec5fab58d01.jpg",
+     "note": "HD",
+     "ep": 2,
+     "epu": "https://pic1.mgzywpic.com/20260701/hFiBLaeB/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
+    },
+    {
+     "site": "火狐",
+     "id": "104426",
+     "name": "海底小纵队：海啸大危机",
+     "pic": "https://hhmage.com/cover/c989d91897aa1897f5500fee4b6e5d31.jpg",
+     "note": "正片",
+     "ep": 1,
+     "epu": "https://play.hhuus.com/play/0dNP8mLa/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "金鹰",
+     "id": "83736",
+     "name": "海底小纵队：海啸大危机",
+     "pic": "https://image.jinyingimg.com/cover/c989d91897aa1897f5500fee4b6e5d31.jpg",
+     "note": "正片",
+     "ep": 1,
+     "epu": "https://hd.kuktxu.com/play/1aM09lQe/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "虎牙",
+     "id": "81587",
+     "name": "海底小纵队：海啸大危机",
+     "pic": "https://image.huyajs.com/cover/c989d91897aa1897f5500fee4b6e5d31.jpg",
+     "note": "正片",
+     "ep": 1,
+     "epu": "https://1080p.huyall.com/play/1aM09lQe/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "115396",
+    "name": "海底小纵队：海啸大危机",
+    "pic": "https://img1.wsyzy.org/upload/vod/20250901-1/11af8b7848dede0b2e50fec5fab58d01.jpg",
+    "note": "HD",
+    "ep": 2,
+    "epu": "https://pic1.mgzywpic.com/20260701/hFiBLaeB/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP403"
+   },
+   "via": [
+    "IP检索"
    ],
    "sites_ok": 0,
    "playable": false
@@ -10312,6 +10505,63 @@
    "playable": false
   },
   {
+   "id": "托马斯大电影之世界探险记",
+   "title": "托马斯大电影之世界探险记",
+   "subtitle": "HD中字",
+   "cover": "https://pic.feifeixiang.com/upload/vod/20221114-1/82434a79ced9188ea5bc8da8411cf537.jpg",
+   "tags": [
+    "车车世界",
+    "动画电影"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 2,
+   "eps": 1,
+   "refs": [
+    {
+     "site": "非凡",
+     "id": "12067",
+     "name": "托马斯大电影之世界探险记",
+     "pic": "https://pic.feifeixiang.com/upload/vod/20221114-1/82434a79ced9188ea5bc8da8411cf537.jpg",
+     "note": "HD中字",
+     "ep": 1,
+     "epu": "https://vip.ffzy-play6.com/20221108/5242_6671245c/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
+    },
+    {
+     "site": "创享",
+     "id": "279334",
+     "name": "托马斯大电影之世界探险记",
+     "pic": "https://p1.czzyplay.com/images/145164/poster",
+     "note": "HD中字",
+     "ep": 1,
+     "epu": "https://play.subokk.com/play/qaQnYoLb/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    }
+   ],
+   "best": {
+    "site": "非凡",
+    "id": "12067",
+    "name": "托马斯大电影之世界探险记",
+    "pic": "https://pic.feifeixiang.com/upload/vod/20221114-1/82434a79ced9188ea5bc8da8411cf537.jpg",
+    "note": "HD中字",
+    "ep": 1,
+    "epu": "https://vip.ffzy-play6.com/20221108/5242_6671245c/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP403"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "罗小黑战记2",
    "title": "罗小黑战记2",
    "subtitle": "HD",
@@ -10589,6 +10839,94 @@
    "playable": false
   },
   {
+   "id": "爸爸去哪儿2",
+   "title": "爸爸去哪儿2",
+   "subtitle": "HD",
+   "cover": "https://p.lzp261118.com/upload/vod/20220428-1/9b4180f0e3b0ab71d20dfa9c154564de.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 1,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "11804",
+     "name": "爸爸去哪儿2",
+     "pic": "https://p.lzp261118.com/upload/vod/20220428-1/9b4180f0e3b0ab71d20dfa9c154564de.jpg",
+     "note": "HD",
+     "ep": 1,
+     "epu": "https://vip1.lz-cdn1.com/20220428/3559_47433e5e/index.m3u8",
+     "via": "关键词[亲子]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "11804",
+    "name": "爸爸去哪儿2",
+    "pic": "https://p.lzp261118.com/upload/vod/20220428-1/9b4180f0e3b0ab71d20dfa9c154564de.jpg",
+    "note": "HD",
+    "ep": 1,
+    "epu": "https://vip1.lz-cdn1.com/20220428/3559_47433e5e/index.m3u8",
+    "via": "关键词[亲子]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[亲子]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "小熊的夏天",
+   "title": "小熊的夏天",
+   "subtitle": "HD",
+   "cover": "https://p.lzp261118.com/upload/vod/20220502-1/4fed73fd032e8bac7c044f3f35559356.jpg",
+   "tags": [
+    "动物"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 1,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "12828",
+     "name": "小熊的夏天",
+     "pic": "https://p.lzp261118.com/upload/vod/20220502-1/4fed73fd032e8bac7c044f3f35559356.jpg",
+     "note": "HD",
+     "ep": 1,
+     "epu": "https://vip1.lz-cdn1.com/20220502/4041_69dc84a4/index.m3u8",
+     "via": "关键词[幼儿]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "12828",
+    "name": "小熊的夏天",
+    "pic": "https://p.lzp261118.com/upload/vod/20220502-1/4fed73fd032e8bac7c044f3f35559356.jpg",
+    "note": "HD",
+    "ep": 1,
+    "epu": "https://vip1.lz-cdn1.com/20220502/4041_69dc84a4/index.m3u8",
+    "via": "关键词[幼儿]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[幼儿]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "巧虎奇幻舞台历险记",
    "title": "巧虎奇幻舞台历险记",
    "subtitle": "HD",
@@ -10633,56 +10971,11 @@
    "playable": false
   },
   {
-   "id": "海底小纵队洞穴大冒险",
-   "title": "海底小纵队：洞穴大冒险",
-   "subtitle": "HD中字",
-   "cover": "https://p1.czzyplay.com/images/82374/poster",
+   "id": "小马宝莉特辑之逃跑的彩虹",
+   "title": "小马宝莉特辑之逃跑的彩虹",
+   "subtitle": "正片",
+   "cover": "https://img.guangsuimage.com/cover/f52243969e08ee691c7cdde04a38da40.jpg",
    "tags": [
-    "科普百科"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 1,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "210201",
-     "name": "海底小纵队：洞穴大冒险",
-     "pic": "https://p1.czzyplay.com/images/82374/poster",
-     "note": "HD中字",
-     "ep": 1,
-     "epu": "https://svip.mgzywbofang.com/20260810/jKUcjiJm/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "210201",
-    "name": "海底小纵队：洞穴大冒险",
-    "pic": "https://p1.czzyplay.com/images/82374/poster",
-    "note": "HD中字",
-    "ep": 1,
-    "epu": "https://svip.mgzywbofang.com/20260810/jKUcjiJm/index.m3u8",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP403"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "托马斯大电影之世界探险记",
-   "title": "托马斯大电影之世界探险记",
-   "subtitle": "HD中字",
-   "cover": "https://pic.feifeixiang.com/upload/vod/20221114-1/82434a79ced9188ea5bc8da8411cf537.jpg",
-   "tags": [
-    "车车世界",
     "动画电影"
    ],
    "lang": "zh",
@@ -10691,29 +10984,29 @@
    "eps": 1,
    "refs": [
     {
-     "site": "非凡",
-     "id": "12067",
-     "name": "托马斯大电影之世界探险记",
-     "pic": "https://pic.feifeixiang.com/upload/vod/20221114-1/82434a79ced9188ea5bc8da8411cf537.jpg",
-     "note": "HD中字",
+     "site": "创享",
+     "id": "303226",
+     "name": "小马宝莉特辑之逃跑的彩虹",
+     "pic": "https://img.guangsuimage.com/cover/f52243969e08ee691c7cdde04a38da40.jpg",
+     "note": "正片",
      "ep": 1,
-     "epu": "https://vip.ffzy-play6.com/20221108/5242_6671245c/index.m3u8",
+     "epu": "https://v.gsuus.com/play/6dBYBLWb/index.m3u8",
      "via": "IP检索",
      "ok": false,
-     "how": "HTTP403"
+     "how": "ConnectionError"
     }
    ],
    "best": {
-    "site": "非凡",
-    "id": "12067",
-    "name": "托马斯大电影之世界探险记",
-    "pic": "https://pic.feifeixiang.com/upload/vod/20221114-1/82434a79ced9188ea5bc8da8411cf537.jpg",
-    "note": "HD中字",
+    "site": "创享",
+    "id": "303226",
+    "name": "小马宝莉特辑之逃跑的彩虹",
+    "pic": "https://img.guangsuimage.com/cover/f52243969e08ee691c7cdde04a38da40.jpg",
+    "note": "正片",
     "ep": 1,
-    "epu": "https://vip.ffzy-play6.com/20221108/5242_6671245c/index.m3u8",
+    "epu": "https://v.gsuus.com/play/6dBYBLWb/index.m3u8",
     "via": "IP检索",
     "ok": false,
-    "how": "HTTP403"
+    "how": "ConnectionError"
    },
    "via": [
     "IP检索"
