@@ -1,0 +1,10 @@
+少儿频道,#genre#
+浙江少儿,https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+福建福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+
+海外少儿,#genre#
+韩国 EBS 少儿,http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+
+备用频道,#genre#
+河北广电通道1,https://event.pull.hebtv.com/jishi/cp1.m3u8
+河北广电通道2,https://event.pull.hebtv.com/jishi/cp2.m3u8
