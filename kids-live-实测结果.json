@@ -1,0 +1,107 @@
+[
+ {
+  "name": "CCTV-14 少儿",
+  "url": "https://event.pull.hebtv.com/jishi/cp2.m3u8",
+  "group": "✅已验证",
+  "ok": true,
+  "code": "200"
+ },
+ {
+  "name": "浙江少儿",
+  "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+  "group": "✅已验证",
+  "ok": true,
+  "code": "200"
+ },
+ {
+  "name": "福建福州少儿",
+  "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+  "group": "✅已验证",
+  "ok": true,
+  "code": "200"
+ },
+ {
+  "name": "宁夏少儿",
+  "url": "https://hls.ningxiahuangheyun.com/live/nxse1M.m3u8",
+  "group": "✅已验证",
+  "ok": true,
+  "code": "200"
+ },
+ {
+  "name": "河北少儿",
+  "url": "http://1.94.31.214/php/hebei.php?id=sekj",
+  "group": "✅已验证",
+  "ok": true,
+  "code": "200"
+ },
+ {
+  "name": "韩国EBS少儿",
+  "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8",
+  "group": "✅已验证",
+  "ok": true,
+  "code": "200"
+ },
+ {
+  "name": "甘肃少儿(我这边403)",
+  "url": "https://hls.gstv.com.cn/49048r/922k96.m3u8",
+  "group": "🔶地区候选",
+  "ok": false,
+  "code": "403"
+ },
+ {
+  "name": "内蒙古少儿(我这边403)",
+  "url": "https://livestream-bt.nmtv.cn/nmtv/2318general.m3u8?txSecret=a2c948908728a0733cecbe1fadea23dc&txTime=771E8800",
+  "group": "🔶地区候选",
+  "ok": false,
+  "code": "403"
+ },
+ {
+  "name": "福建少儿(我这边502)",
+  "url": "http://8.138.7.223/tv/fjtv1.php?id=fjse",
+  "group": "🔶地区候选",
+  "ok": false,
+  "code": "502"
+ },
+ {
+  "name": "南京少儿(我这边502)",
+  "url": "http://live.nbs.cn/channels/njtv/sepd/nbs23.m3u8",
+  "group": "🔶地区候选",
+  "ok": false,
+  "code": "502"
+ },
+ {
+  "name": "金鹰卡通(我这边502)",
+  "url": "http://itv.iptv1688.top:2016/itv.php?id=%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A",
+  "group": "🔶地区候选",
+  "ok": false,
+  "code": "502"
+ },
+ {
+  "name": "黑龙江少儿(我这边000)",
+  "url": "http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221226304/index.m3u8",
+  "group": "🔶地区候选",
+  "ok": false,
+  "code": "ReadTimeout"
+ },
+ {
+  "name": "河北广电备用通道 1",
+  "url": "https://event.pull.hebtv.com/jishi/cp1.m3u8",
+  "group": "🔷备用通道",
+  "ok": true,
+  "code": "200"
+ },
+ {
+  "name": "河北广电备用通道 5",
+  "url": "https://event.pull.hebtv.com/jishi/cp5.m3u8",
+  "group": "🔷备用通道",
+  "ok": true,
+  "code": "200"
+ },
+ {
+  "name": "河北广电备用通道 6",
+  "url": "https://event.pull.hebtv.com/jishi/cp6.m3u8",
+  "group": "🔷备用通道",
+  "ok": true,
+  "code": "200"
+ }
+]

@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 group-title="✅已验证" tvg-name="CCTV-14 少儿",CCTV-14 少儿
+https://event.pull.hebtv.com/jishi/cp2.m3u8
+#EXTINF:-1 group-title="✅已验证" tvg-name="浙江少儿",浙江少儿
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 group-title="✅已验证" tvg-name="福建福州少儿",福建福州少儿
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 group-title="✅已验证" tvg-name="宁夏少儿",宁夏少儿
+https://hls.ningxiahuangheyun.com/live/nxse1M.m3u8
+#EXTINF:-1 group-title="✅已验证" tvg-name="河北少儿",河北少儿
+http://1.94.31.214/php/hebei.php?id=sekj
+#EXTINF:-1 group-title="✅已验证" tvg-name="韩国EBS少儿",韩国EBS少儿
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 group-title="🔶地区候选" tvg-name="甘肃少儿(我这边403)",甘肃少儿(我这边403)
+https://hls.gstv.com.cn/49048r/922k96.m3u8
+#EXTINF:-1 group-title="🔶地区候选" tvg-name="内蒙古少儿(我这边403)",内蒙古少儿(我这边403)
+https://livestream-bt.nmtv.cn/nmtv/2318general.m3u8?txSecret=a2c948908728a0733cecbe1fadea23dc&txTime=771E8800
+#EXTINF:-1 group-title="🔶地区候选" tvg-name="福建少儿(我这边502)",福建少儿(我这边502)
+http://8.138.7.223/tv/fjtv1.php?id=fjse
+#EXTINF:-1 group-title="🔶地区候选" tvg-name="南京少儿(我这边502)",南京少儿(我这边502)
+http://live.nbs.cn/channels/njtv/sepd/nbs23.m3u8
+#EXTINF:-1 group-title="🔶地区候选" tvg-name="金鹰卡通(我这边502)",金鹰卡通(我这边502)
+http://itv.iptv1688.top:2016/itv.php?id=%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A
+#EXTINF:-1 group-title="🔶地区候选" tvg-name="黑龙江少儿(我这边000)",黑龙江少儿(我这边000)
+http://39.134.182.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221226304/index.m3u8
+#EXTINF:-1 group-title="🔷备用通道" tvg-name="河北广电cp1",河北广电cp1
+https://event.pull.hebtv.com/jishi/cp1.m3u8
+#EXTINF:-1 group-title="🔷备用通道" tvg-name="河北广电cp5",河北广电cp5
+https://event.pull.hebtv.com/jishi/cp5.m3u8
+#EXTINF:-1 group-title="🔷备用通道" tvg-name="河北广电cp6",河北广电cp6
+https://event.pull.hebtv.com/jishi/cp6.m3u8

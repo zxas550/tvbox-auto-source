@@ -1,0 +1,234 @@
+{
+ "updated": "2026-12-08 08:47",
+ "sources": [
+  {
+   "file": "kids-tv-20261207.json",
+   "sites_added": 0
+  },
+  {
+   "file": "mobile-full-20261207.json",
+   "sites_added": 4
+  }
+ ],
+ "sites": [
+  {
+   "name": "量子",
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": true,
+   "kidCat": "",
+   "note": "国产动画+益智最深，class 带儿童指纹"
+  },
+  {
+   "name": "无尽",
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "64",
+   "note": "儿童儿歌分类纯净：CoCoMelon/English Singsing"
+  },
+  {
+   "name": "非凡",
+   "api": "http://ffzy5.tv/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": "动漫片分类纯国产儿童动画"
+  },
+  {
+   "name": "火狐",
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "魔都",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "艾旦",
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "创享",
+   "api": "https://ys.cxkjg.cn/api/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "无尽2",
+   "api": "https://api.wujinapi.net/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "金鹰",
+   "api": "http://jinyingzy.com/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "光速",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "虎牙",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "魔都2",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "from": "内置白名单",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "非凡TV",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "from": "mobile-full-20261207.json",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "金鹰新",
+   "api": "https://jyzyapi.com/api.php/provide/vod/",
+   "from": "mobile-full-20261207.json",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "红牛",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "from": "mobile-full-20261207.json",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  },
+  {
+   "name": "天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "from": "mobile-full-20261207.json",
+   "kidClass": false,
+   "kidCat": "",
+   "note": ""
+  }
+ ],
+ "live": {
+  "count": 15,
+  "groups": [
+   "✅已验证",
+   "🔶地区候选",
+   "🔷备用通道"
+  ]
+ },
+ "pool": {
+  "count": 232,
+  "categories": [
+   {
+    "key": "动画片",
+    "name": "动画片",
+    "count": 90,
+    "ok": 82
+   },
+   {
+    "key": "英语启蒙",
+    "name": "英语启蒙",
+    "count": 40,
+    "ok": 10
+   },
+   {
+    "key": "儿歌",
+    "name": "儿歌",
+    "count": 58,
+    "ok": 24
+   },
+   {
+    "key": "益智启蒙",
+    "name": "益智启蒙",
+    "count": 66,
+    "ok": 65
+   },
+   {
+    "key": "车车世界",
+    "name": "车车世界",
+    "count": 16,
+    "ok": 13
+   },
+   {
+    "key": "动物",
+    "name": "动物",
+    "count": 14,
+    "ok": 13
+   },
+   {
+    "key": "恐龙",
+    "name": "恐龙",
+    "count": 7,
+    "ok": 7
+   },
+   {
+    "key": "动画电影",
+    "name": "动画电影",
+    "count": 10,
+    "ok": 8
+   },
+   {
+    "key": "科普百科",
+    "name": "科普百科",
+    "count": 6,
+    "ok": 4
+   },
+   {
+    "key": "睡前故事",
+    "name": "睡前故事",
+    "count": 9,
+    "ok": 4
+   },
+   {
+    "key": "国学诗词",
+    "name": "国学诗词",
+    "count": 4,
+    "ok": 3
+   },
+   {
+    "key": "数学启蒙",
+    "name": "数学启蒙",
+    "count": 4,
+    "ok": 2
+   },
+   {
+    "key": "安全课堂",
+    "name": "安全课堂",
+    "count": 3,
+    "ok": 3
+   }
+  ]
+ }
+}
