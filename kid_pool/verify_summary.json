@@ -1,24 +1,21 @@
 {
- "updated": "2026-12-08 03:51",
- "total": 194,
- "ok": 26,
- "weak": 168,
+ "updated": "2026-12-08 09:18",
+ "total": 179,
+ "ok": 32,
+ "weak": 147,
  "sites": {
-  "创享": {
-   "ok": 14,
-   "bad": 11,
-   "how": {
-    "HTTP403": 8,
-    "直链m3u8": 14,
-    "ConnectionError": 2,
-    "HTTP404": 1
-   }
-  },
   "量子": {
    "ok": 0,
-   "bad": 86,
+   "bad": 66,
    "how": {
-    "HTTP404": 86
+    "HTTP404": 66
+   }
+  },
+  "火狐": {
+   "ok": 0,
+   "bad": 42,
+   "how": {
+    "ConnectionError": 42
    }
   },
   "无尽": {
@@ -28,50 +25,53 @@
     "HTTP403": 54
    }
   },
+  "创享": {
+   "ok": 17,
+   "bad": 8,
+   "how": {
+    "直链m3u8": 17,
+    "ConnectionError": 2,
+    "HTTP403": 5,
+    "HTTP404": 1
+   }
+  },
   "艾旦": {
    "ok": 0,
    "bad": 13,
    "how": {
-    "HTTP403": 11,
+    "HTTP403": 10,
     "HTTP404": 1,
+    "HTTP401": 1,
     "播放页无m3u8": 1
    }
   },
   "金鹰": {
    "ok": 6,
-   "bad": 2,
+   "bad": 0,
    "how": {
     "播放页解析": 5,
-    "ReadTimeout": 2,
     "直链m3u8": 1
-   }
-  },
-  "火狐": {
-   "ok": 0,
-   "bad": 43,
-   "how": {
-    "ConnectionError": 43
    }
   },
   "非凡": {
    "ok": 0,
-   "bad": 11,
+   "bad": 12,
    "how": {
-    "HTTP403": 11
+    "HTTP403": 12
    }
   },
   "光速": {
    "ok": 0,
-   "bad": 5,
+   "bad": 6,
    "how": {
-    "ConnectionError": 5
+    "ConnectionError": 6
    }
   },
   "魔都": {
-   "ok": 8,
+   "ok": 10,
    "bad": 0,
    "how": {
-    "直链m3u8": 8
+    "直链m3u8": 10
    }
   },
   "魔都2": {
