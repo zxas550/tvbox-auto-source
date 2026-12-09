@@ -1,11 +1,10 @@
 精选直播(央视卫视),https://cdn.jsdelivr.net/gh/zxas550/tvbox-auto-source@main/live.m3u
 主用直播4,https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u
-主用直播3,https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 主用直播1,https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt
+主用直播3,https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 主用直播2,https://peterhchina.github.io/iptv/IPTV-V4.m3u
 LIVEfl,https://raw.githubusercontent.com/zeee-u/lzh06/main/fl.m3u
 Guovin,https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 suxuang,https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 gambiarras,https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 Kimentanm,https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
-zwrt,https://github.com/zwrt/IPTV/blob/Files/Adult.m3u
