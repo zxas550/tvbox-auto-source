@@ -1,7 +1,7 @@
 {
- "更新时间": "2026/12/9 21:13:45",
+ "更新时间": "2026/12/10 08:51:42",
  "镜像": false,
- "可用仓": 14,
+ "可用仓": 26,
  "剔除": 1,
  "明细": [
   {
@@ -75,6 +75,106 @@
    "origin": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json"
   },
   {
+   "name": "王二小",
+   "url": "https://9280.kstore.vip/newwex.json",
+   "type": "单仓",
+   "sites": 97,
+   "urls": 0,
+   "lives": 2,
+   "source": "iface20260818",
+   "origin": "https://9280.kstore.vip/newwex.json"
+  },
+  {
+   "name": "宝盒接口",
+   "url": "https://宝盒接口.top",
+   "type": "单仓",
+   "sites": 77,
+   "urls": 0,
+   "lives": 5,
+   "source": "iface20260818",
+   "origin": "https://宝盒接口.top"
+  },
+  {
+   "name": "枫斗",
+   "url": "http://枫斗.top/tv",
+   "type": "单仓",
+   "sites": 198,
+   "urls": 0,
+   "lives": 3,
+   "source": "iface20260818",
+   "origin": "http://枫斗.top/tv"
+  },
+  {
+   "name": "菜妮丝",
+   "url": "https://tv.菜妮丝.top",
+   "type": "单仓",
+   "sites": 37,
+   "urls": 0,
+   "lives": 0,
+   "source": "iface20260818",
+   "origin": "https://tv.菜妮丝.top"
+  },
+  {
+   "name": "壹影聚合 219站",
+   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json",
+   "type": "单仓",
+   "sites": 219,
+   "urls": 0,
+   "lives": 8,
+   "source": "cloud-20261209",
+   "origin": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json"
+  },
+  {
+   "name": "牛虎聚合 196站",
+   "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
+   "type": "单仓",
+   "sites": 196,
+   "urls": 0,
+   "lives": 14,
+   "source": "cloud-20261209",
+   "origin": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
+  },
+  {
+   "name": "TVBox官方汇总 160站",
+   "url": "https://raw.githubusercontent.com/TVboxorg/Tvbox/main/dist/official.json",
+   "type": "单仓",
+   "sites": 160,
+   "urls": 0,
+   "lives": 23,
+   "source": "cloud-20261209",
+   "origin": "https://raw.githubusercontent.com/TVboxorg/Tvbox/main/dist/official.json"
+  },
+  {
+   "name": "anaer_meow 77站",
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/0/anaer_meow.json",
+   "type": "单仓",
+   "sites": 77,
+   "urls": 0,
+   "lives": 30,
+   "source": "cloud-20261209",
+   "origin": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/0/anaer_meow.json"
+  },
+  {
+   "name": "thdjk 48站",
+   "url": "https://ztha.top/TVBox/thdjk.json",
+   "type": "单仓",
+   "sites": 48,
+   "urls": 0,
+   "lives": 7,
+   "source": "cloud-20261209",
+   "origin": "https://ztha.top/TVBox/thdjk.json"
+  },
+  {
+   "name": "自托管·直采仓 15源",
+   "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json",
+   "type": "单仓",
+   "sites": 19,
+   "urls": 0,
+   "lives": 0,
+   "source": "cloud-20261209",
+   "origin": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
+  },
+  {
    "name": "XYQ",
    "url": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json",
    "type": "单仓",
@@ -83,6 +183,16 @@
    "lives": 15,
    "source": "backup",
    "origin": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
+  },
+  {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json",
+   "type": "单仓",
+   "sites": 62,
+   "urls": 0,
+   "lives": 10,
+   "source": "backup",
+   "origin": "https://szyyds.cn/tv/x.json"
   },
   {
    "name": "动漫专区",
@@ -135,14 +245,24 @@
    "origin": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
   },
   {
-   "name": "雷蒙",
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json",
+   "name": "雷蒙(自托管修复版)",
+   "url": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json",
    "type": "单仓",
    "sites": 1063,
    "urls": 0,
    "lives": 16,
    "source": "backup",
-   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json"
+   "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
+  },
+  {
+   "name": "高天 js 代理",
+   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "type": "单仓",
+   "sites": 298,
+   "urls": 0,
+   "lives": 2,
+   "source": "cloud-20261209",
+   "origin": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
