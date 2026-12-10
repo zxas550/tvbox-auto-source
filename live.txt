@@ -10,6 +10,6 @@
 主用直播4,https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 主用直播10,https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E6%92%AD%E7%94%B5%E5%8F%B0202506.m3u
 LIVEfl,https://raw.githubusercontent.com/zeee-u/lzh06/main/fl.m3u
+suxuang,https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
 gambiarras,https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 zwrt,https://github.com/zwrt/IPTV/blob/Files/Adult.m3u
-suxuang,https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
