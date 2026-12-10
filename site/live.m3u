@@ -55,8 +55,6 @@ https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 https://m.italkbbtv.com/live/6a30f74820a80832dc74e2c7
 #EXTINF:-1 tvg-name="西藏卫视" group-title="卫视",西藏卫视
 http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="NewTV动作电影" group-title="电影",NewTV动作电影
-https://iptv.catvod.com/live.php?id=NewTV%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1
 #EXTINF:-1 tvg-name="射雕英雄传" group-title="电影",射雕英雄传
 https://live.metshop.top/huya/23824164
 #EXTINF:-1 tvg-name="电影梁家辉" group-title="电影",电影梁家辉
@@ -85,8 +83,6 @@ http://api2.52tb.xyz/info?id=423&token=20230218htjgzi
 https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 #EXTINF:-1 tvg-name="中国蓝新闻" group-title="新闻",中国蓝新闻
 https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
-#EXTINF:-1 tvg-name="临平新闻频道" group-title="新闻",临平新闻频道
-http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
 #EXTINF:-1 tvg-name="余姚新闻综合" group-title="新闻",余姚新闻综合
 https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 tvg-name="农安新闻综合" group-title="新闻",农安新闻综合
@@ -129,16 +125,12 @@ http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd
 https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
 #EXTINF:-1 tvg-name="旺苍新闻综合" group-title="新闻",旺苍新闻综合
 http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-#EXTINF:-1 tvg-name="晋城新闻" group-title="新闻",晋城新闻
-http://live.jinnews.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-name="松原新闻综合" group-title="新闻",松原新闻综合
 https://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-name="松原新闻综合 线路2" group-title="新闻",松原新闻综合 线路2
 http://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-name="武义新闻综合" group-title="新闻",武义新闻综合
 http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="武进新闻频道" group-title="新闻",武进新闻频道
-https://live.wjyanghu.com/live/CH1.m3u8
 #EXTINF:-1 tvg-name="江夏新闻综合" group-title="新闻",江夏新闻综合
 http://59.175.226.142:280/gb28181/xwzh.m3u8
 #EXTINF:-1 tvg-name="江津新闻综合" group-title="新闻",江津新闻综合
@@ -147,10 +139,6 @@ http://222.179.155.21:1935/ch1.m3u8?zzhongqd
 http://222.179.155.21:1935/ch1.m3u8
 #EXTINF:-1 tvg-name="江苏南京新闻" group-title="新闻",江苏南京新闻
 http://api2.52tb.xyz/info?id=466&token=20230218htjgzi
-#EXTINF:-1 tvg-name="汶川新闻综合" group-title="新闻",汶川新闻综合
-http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd
-#EXTINF:-1 tvg-name="汶川新闻综合 线路2" group-title="新闻",汶川新闻综合 线路2
-http://live.iwcmt.cn:90/live/zhxw.m3u8
 #EXTINF:-1 tvg-name="河北石家庄新闻" group-title="新闻",河北石家庄新闻
 http://api2.52tb.xyz/info?id=487&token=20230218htjgzi
 #EXTINF:-1 tvg-name="河南河南新闻" group-title="新闻",河南河南新闻
@@ -179,8 +167,6 @@ http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="萧山新闻综合 线路2" group-title="新闻",萧山新闻综合 线路2
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
-#EXTINF:-1 tvg-name="衢江新闻综合" group-title="新闻",衢江新闻综合
-http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="衢江新闻综合 线路2" group-title="新闻",衢江新闻综合 线路2
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
 #EXTINF:-1 tvg-name="诸暨新闻综合" group-title="新闻",诸暨新闻综合
@@ -283,8 +269,6 @@ https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 http://play1-qk.nmtv.cn/live/1769652109096027.m3u8
 #EXTINF:-1 tvg-name="QTV-2" group-title="地方",QTV-2
 http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
-#EXTINF:-1 tvg-name="Qinghai TV" group-title="地方",Qinghai TV
-https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8
 #EXTINF:-1 tvg-name="Siping TV" group-title="地方",Siping TV
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-name="TVBS亚洲" group-title="地方",TVBS亚洲
@@ -393,8 +377,6 @@ https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w117
 http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 #EXTINF:-1 tvg-name="固镇影视频道" group-title="地方",固镇影视频道
 http://www.guzhenm.com:7004/hls/hd-live.m3u8
-#EXTINF:-1 tvg-name="奎屯汉语综合" group-title="地方",奎屯汉语综合
-http://218.84.12.186:8001/hls/main/playlist.m3u8
 #EXTINF:-1 tvg-name="富裕综合" group-title="地方",富裕综合
 http://221.209.44.174:1980/hls/1001.m3u8
 #EXTINF:-1 tvg-name="平泉影视频道" group-title="地方",平泉影视频道
@@ -443,8 +425,6 @@ http://live.xysrmt.cn/shpd/sd/live.m3u8?zjiangsd
 http://m.m3u8.wifiwx.com/live/wifiwx-494.m3u8
 #EXTINF:-1 tvg-name="昌黎综合频道" group-title="地方",昌黎综合频道
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="晋城公共" group-title="地方",晋城公共
-http://live.jinnews.com.cn/ggpd/sd/live.m3u8
 #EXTINF:-1 tvg-name="晋江电视台" group-title="地方",晋江电视台
 http://stream.jinjiang.tv/1/sd/live.m3u8?zfud
 #EXTINF:-1 tvg-name="松原公共频道" group-title="地方",松原公共频道
@@ -505,8 +485,6 @@ https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?
 #EXTINF:-1 tvg-name="浙江钱江都市" group-title="地方",浙江钱江都市
 http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
-#EXTINF:-1 tvg-name="湖州长兴综合" group-title="地方",湖州长兴综合
-http://l.cztvcloud.com/channels/lantian/SXchangxing1/720p.m3u8
 #EXTINF:-1 tvg-name="玛纳斯综合" group-title="地方",玛纳斯综合
 http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
 #EXTINF:-1 tvg-name="璧山综合频道" group-title="地方",璧山综合频道

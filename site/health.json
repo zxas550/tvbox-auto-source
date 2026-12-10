@@ -1,5 +1,5 @@
 {
- "ts": 1796846705,
+ "ts": 1796933884,
  "kw": "庆余年",
  "total": 25,
  "alive": 19,
@@ -11,7 +11,7 @@
    "ok": true,
    "classes": 63,
    "hits": 9,
-   "ms": 627,
+   "ms": 1561,
    "why": ""
   },
   {
@@ -21,7 +21,7 @@
    "ok": true,
    "classes": 63,
    "hits": 9,
-   "ms": 636,
+   "ms": 603,
    "why": ""
   },
   {
@@ -31,7 +31,7 @@
    "ok": false,
    "classes": 59,
    "hits": 0,
-   "ms": 1604,
+   "ms": 1113,
    "why": "搜不到片"
   },
   {
@@ -41,7 +41,7 @@
    "ok": false,
    "classes": 59,
    "hits": 0,
-   "ms": 747,
+   "ms": 1354,
    "why": "搜不到片"
   },
   {
@@ -49,10 +49,8 @@
    "name": "OK资源",
    "api": "https://okzyw.cc/api.php/provide/vod/",
    "ok": false,
-   "classes": 59,
-   "hits": 0,
-   "ms": 562,
-   "why": "搜不到片"
+   "why": "TimeoutError",
+   "ms": 9502
   },
   {
    "key": "cms06",
@@ -61,7 +59,7 @@
    "ok": true,
    "classes": 54,
    "hits": 2,
-   "ms": 1684,
+   "ms": 1666,
    "why": ""
   },
   {
@@ -71,7 +69,7 @@
    "ok": true,
    "classes": 59,
    "hits": 20,
-   "ms": 1289,
+   "ms": 1155,
    "why": ""
   },
   {
@@ -81,7 +79,7 @@
    "ok": false,
    "classes": 54,
    "hits": 0,
-   "ms": 2383,
+   "ms": 1870,
    "why": "搜不到片"
   },
   {
@@ -91,7 +89,7 @@
    "ok": true,
    "classes": 40,
    "hits": 20,
-   "ms": 1423,
+   "ms": 1944,
    "why": ""
   },
   {
@@ -101,7 +99,7 @@
    "ok": false,
    "classes": 39,
    "hits": 0,
-   "ms": 473,
+   "ms": 1199,
    "why": "搜不到片"
   },
   {
@@ -111,7 +109,7 @@
    "ok": true,
    "classes": 42,
    "hits": 3,
-   "ms": 663,
+   "ms": 1322,
    "why": ""
   },
   {
@@ -121,7 +119,7 @@
    "ok": true,
    "classes": 42,
    "hits": 3,
-   "ms": 1576,
+   "ms": 1647,
    "why": ""
   },
   {
@@ -131,7 +129,7 @@
    "ok": true,
    "classes": 31,
    "hits": 8,
-   "ms": 1440,
+   "ms": 510,
    "why": ""
   },
   {
@@ -141,7 +139,7 @@
    "ok": true,
    "classes": 31,
    "hits": 8,
-   "ms": 1045,
+   "ms": 1397,
    "why": ""
   },
   {
@@ -151,7 +149,7 @@
    "ok": true,
    "classes": 31,
    "hits": 8,
-   "ms": 1571,
+   "ms": 1816,
    "why": ""
   },
   {
@@ -161,7 +159,7 @@
    "ok": true,
    "classes": 51,
    "hits": 3,
-   "ms": 1217,
+   "ms": 663,
    "why": ""
   },
   {
@@ -171,7 +169,7 @@
    "ok": true,
    "classes": 48,
    "hits": 8,
-   "ms": 1231,
+   "ms": 1016,
    "why": ""
   },
   {
@@ -181,7 +179,7 @@
    "ok": true,
    "classes": 48,
    "hits": 8,
-   "ms": 541,
+   "ms": 874,
    "why": ""
   },
   {
@@ -191,7 +189,7 @@
    "ok": true,
    "classes": 44,
    "hits": 8,
-   "ms": 1538,
+   "ms": 1793,
    "why": ""
   },
   {
@@ -201,7 +199,7 @@
    "ok": true,
    "classes": 44,
    "hits": 8,
-   "ms": 879,
+   "ms": 522,
    "why": ""
   },
   {
@@ -211,7 +209,7 @@
    "ok": true,
    "classes": 44,
    "hits": 8,
-   "ms": 4072,
+   "ms": 1117,
    "why": ""
   },
   {
@@ -221,7 +219,7 @@
    "ok": true,
    "classes": 44,
    "hits": 8,
-   "ms": 1753,
+   "ms": 1180,
    "why": ""
   },
   {
@@ -231,7 +229,7 @@
    "ok": true,
    "classes": 44,
    "hits": 8,
-   "ms": 866,
+   "ms": 837,
    "why": ""
   },
   {
@@ -241,7 +239,7 @@
    "ok": true,
    "classes": 44,
    "hits": 8,
-   "ms": 608,
+   "ms": 953,
    "why": ""
   },
   {
@@ -250,7 +248,7 @@
    "api": "http://www.zitv.cc/api.php/provide/vod/",
    "ok": false,
    "why": "HTTPError",
-   "ms": 139
+   "ms": 288
   }
  ]
 }
