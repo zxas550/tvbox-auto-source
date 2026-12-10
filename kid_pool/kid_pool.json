@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 13:22",
+ "updated": "2026-12-10 03:40",
  "count": 176,
  "categories": [
   {
@@ -1017,7 +1017,7 @@
   {
    "id": "开心锤锤story御兽之巅",
    "title": "开心锤锤Story：御兽之巅",
-   "subtitle": "第39集",
+   "subtitle": "第45集",
    "cover": "https://hhmage.com/cover/dc6ace5000a76a37d53b670b376817a7.jpg",
    "tags": [
     "动画片"
@@ -1025,15 +1025,15 @@
    "lang": "zh",
    "age": "3-8",
    "sites": 4,
-   "eps": 77,
+   "eps": 89,
    "refs": [
     {
      "site": "金鹰",
      "id": "165979",
      "name": "开心锤锤Story：御兽之巅",
      "pic": "https://image.jinyingimage.com/cover/dc6ace5000a76a37d53b670b376817a7.jpg",
-     "note": "第39集",
-     "ep": 77,
+     "note": "第45集",
+     "ep": 89,
      "epu": "https://hd.kuktxu.com/play/bkR6poKa",
      "via": "IP检索",
      "ok": true,
@@ -1044,8 +1044,8 @@
      "id": "185960",
      "name": "开心锤锤Story：御兽之巅",
      "pic": "https://hhmage.com/cover/dc6ace5000a76a37d53b670b376817a7.jpg",
-     "note": "第39集",
-     "ep": 77,
+     "note": "第45集",
+     "ep": 89,
      "epu": "https://play.hhuus.com/play/elY8qpVa",
      "via": "IP检索",
      "ok": false,
@@ -1056,8 +1056,8 @@
      "id": "226049",
      "name": "开心锤锤Story：御兽之巅",
      "pic": "https://img.guangsuimage.com/cover/dc6ace5000a76a37d53b670b376817a7.jpg",
-     "note": "第39集",
-     "ep": 77,
+     "note": "第45集",
+     "ep": 89,
      "epu": "https://v.gsuus.com/play/egJ7lkDd",
      "via": "IP检索"
     },
@@ -1077,8 +1077,8 @@
     "id": "165979",
     "name": "开心锤锤Story：御兽之巅",
     "pic": "https://image.jinyingimage.com/cover/dc6ace5000a76a37d53b670b376817a7.jpg",
-    "note": "第39集",
-    "ep": 77,
+    "note": "第45集",
+    "ep": 89,
     "epu": "https://hd.kuktxu.com/play/bkR6poKa",
     "via": "IP检索",
     "ok": true,
@@ -1224,64 +1224,94 @@
    "playable": true
   },
   {
-   "id": "猪猪侠之竞速小英雄11",
-   "title": "猪猪侠之竞速小英雄11",
-   "subtitle": "更新至第14集",
-   "cover": "https://p.lzp261118.com/upload/vod/20261206-1/ea8538a0d2a010b9babf547912f3c372.webp",
+   "id": "猪猪侠之竞速小英雄",
+   "title": "猪猪侠之竞速小英雄第十一季",
+   "subtitle": "第16集",
+   "cover": "https://hhmage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
    "tags": [
     "动画片"
    ],
    "lang": "zh",
    "age": "3-8",
-   "sites": 3,
-   "eps": 27,
+   "sites": 6,
+   "eps": 33,
    "refs": [
     {
-     "site": "魔都",
-     "id": "93884",
-     "name": "猪猪侠之竞速小英雄11",
-     "pic": "https://www.mdzypic.com/upload/vod/20261204-1/1f6d087d99a0cf324e4be5a9150f2138.webp",
-     "note": "更新至14集",
-     "ep": 15,
-     "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
+     "site": "金鹰",
+     "id": "166124",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://image.jinyingimage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第16集",
+     "ep": 33,
+     "epu": "https://hd.kuktxu.com/play/dPN6OBla",
      "via": "IP检索",
      "ok": true,
-     "how": "直链m3u8"
+     "how": "播放页解析"
     },
     {
-     "site": "量子",
-     "id": "169786",
-     "name": "猪猪侠之竞速小英雄11",
-     "pic": "https://p.lzp261118.com/upload/vod/20261206-1/ea8538a0d2a010b9babf547912f3c372.webp",
-     "note": "更新至第14集",
-     "ep": 27,
-     "epu": "https://v.lzv40.com/20261206/M4qbwrzY/index.html",
+     "site": "火狐",
+     "id": "186105",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://hhmage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第16集",
+     "ep": 33,
+     "epu": "https://play.hhuus.com/play/aQWAPDqd",
      "via": "IP检索",
      "ok": false,
-     "how": "HTTP404"
+     "how": "ConnectionError"
     },
     {
-     "site": "魔都2",
-     "id": "93884",
-     "name": "猪猪侠之竞速小英雄11",
-     "pic": "https://www.mdzypic.com/upload/vod/20261204-1/1f6d087d99a0cf324e4be5a9150f2138.webp",
-     "note": "更新至14集",
-     "ep": 15,
-     "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
+     "site": "光速",
+     "id": "226194",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://img.guangsuimage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第16集",
+     "ep": 33,
+     "epu": "https://v.gsuus.com/play/dNk7MzKe",
+     "via": "IP检索"
+    },
+    {
+     "site": "虎牙",
+     "id": "164267",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://image.huyajs.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第16集",
+     "ep": 17,
+     "epu": "https://1080p.huyall.com/play/dPN6OBla/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "无尽",
+     "id": "177150",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://pic.wujintupian.com/upload/vod/20261204-1/e5f043ea8edf48eab02176a7458cf8b3.jpg",
+     "note": "更新至16集",
+     "ep": 16,
+     "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "无尽2",
+     "id": "177150",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://pic.wujintupian.com/upload/vod/20261204-1/e5f043ea8edf48eab02176a7458cf8b3.jpg",
+     "note": "更新至16集",
+     "ep": 16,
+     "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
      "via": "IP检索"
     }
    ],
    "best": {
-    "site": "魔都",
-    "id": "93884",
-    "name": "猪猪侠之竞速小英雄11",
-    "pic": "https://www.mdzypic.com/upload/vod/20261204-1/1f6d087d99a0cf324e4be5a9150f2138.webp",
-    "note": "更新至14集",
-    "ep": 15,
-    "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
+    "site": "金鹰",
+    "id": "166124",
+    "name": "猪猪侠之竞速小英雄第十一季",
+    "pic": "https://image.jinyingimage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+    "note": "第16集",
+    "ep": 33,
+    "epu": "https://hd.kuktxu.com/play/dPN6OBla",
     "via": "IP检索",
     "ok": true,
-    "how": "直链m3u8"
+    "how": "播放页解析"
    },
    "via": [
     "IP检索"
@@ -2956,6 +2986,18 @@
      "via": "关键词[识字]+class",
      "ok": false,
      "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "87439",
+     "name": "虹猫蓝兔快乐识字",
+     "pic": "https://p.lzp261118.com/upload/vod/20240423-1/feb73bfa5a3fb755586a7cd6dbf8ce0c.jpg",
+     "note": "已完结",
+     "ep": 159,
+     "epu": "https://v.cdnlz19.com/share/813c26fc0c3bf64573a10eafb3f8e5ee",
+     "via": "关键词[虹猫蓝兔]+class",
+     "ok": false,
+     "how": "HTTP404"
     }
    ],
    "best": {
@@ -2971,6 +3013,7 @@
     "how": "HTTP404"
    },
    "via": [
+    "关键词[虹猫蓝兔]+class",
     "关键词[识字]+class"
    ],
    "sites_ok": 0,
@@ -3050,8 +3093,8 @@
      "id": "153232",
      "name": "雪王来了！",
      "pic": "https://p.lzp261118.com/upload/vod/20260821-1/cf48810c6c966b5d4718f776af840559.jpg",
-     "note": "更新至第35集",
-     "ep": 69,
+     "note": "更新至第36集",
+     "ep": 71,
      "epu": "https://v.lzcdn31.com/share/85dca1d270f7f9aef00c9d372f114482",
      "via": "IP检索",
      "ok": false,
@@ -3092,8 +3135,8 @@
      "id": "168781",
      "name": "雪王来了",
      "pic": "https://pic.wujintupian.com/upload/vod/20260821-1/9b2349508679cd89d578cf6d5b0a2dd1.png",
-     "note": "更新至35集",
-     "ep": 35,
+     "note": "更新至36集",
+     "ep": 36,
      "epu": "https://v3.ppqrrs.com/wjv3/202608/21/zdvH2t6KY597/video/index.m3u8",
      "via": "IP检索"
     },
@@ -3102,8 +3145,8 @@
      "id": "168781",
      "name": "雪王来了",
      "pic": "https://pic.wujintupian.com/upload/vod/20260821-1/9b2349508679cd89d578cf6d5b0a2dd1.png",
-     "note": "更新至35集",
-     "ep": 35,
+     "note": "更新至36集",
+     "ep": 36,
      "epu": "https://v3.ppqrrs.com/wjv3/202608/21/zdvH2t6KY597/video/index.m3u8",
      "via": "IP检索"
     },
@@ -3207,6 +3250,18 @@
      "via": "关键词[益智]+class",
      "ok": false,
      "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "87440",
+     "name": "虹猫蓝兔乐翻天",
+     "pic": "https://p.lzp261118.com/upload/vod/20240423-1/2c1d6eb81d55223f1db9fd8c6fabb9d5.jpg",
+     "note": "已完结",
+     "ep": 129,
+     "epu": "https://v.cdnlz19.com/share/9f82b195b129c873424298c3285a2dc7",
+     "via": "关键词[虹猫蓝兔]+class",
+     "ok": false,
+     "how": "HTTP404"
     }
    ],
    "best": {
@@ -3222,7 +3277,8 @@
     "how": "HTTP404"
    },
    "via": [
-    "关键词[益智]+class"
+    "关键词[益智]+class",
+    "关键词[虹猫蓝兔]+class"
    ],
    "sites_ok": 0,
    "playable": false
@@ -5463,112 +5519,6 @@
    "playable": false
   },
   {
-   "id": "猪猪侠之竞速小英雄",
-   "title": "猪猪侠之竞速小英雄第九季",
-   "subtitle": "更新第14集",
-   "cover": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 7,
-   "eps": 58,
-   "refs": [
-    {
-     "site": "艾旦",
-     "id": "214999",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-     "note": "更新第14集",
-     "ep": 58,
-     "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    },
-    {
-     "site": "火狐",
-     "id": "186135",
-     "name": "猪猪侠之竞速小英雄第九季",
-     "pic": "https://hhmage.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
-     "note": "第26集已完结",
-     "ep": 51,
-     "epu": "https://play.hhuus.com/play/erkgLQLa",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    },
-    {
-     "site": "金鹰",
-     "id": "166153",
-     "name": "猪猪侠之竞速小英雄第九季",
-     "pic": "https://image.jinyingimage.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
-     "note": "第26集已完结",
-     "ep": 51,
-     "epu": "https://hd.kuktxu.com/play/bqxAKPya",
-     "via": "IP检索"
-    },
-    {
-     "site": "光速",
-     "id": "226223",
-     "name": "猪猪侠之竞速小英雄第九季",
-     "pic": "https://img.guangsuimage.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
-     "note": "第26集已完结",
-     "ep": 51,
-     "epu": "https://v.gsuus.com/play/bo2AGNLa",
-     "via": "IP检索"
-    },
-    {
-     "site": "虎牙",
-     "id": "164286",
-     "name": "猪猪侠之竞速小英雄第九季",
-     "pic": "https://image.huyajs.com/cover/0bb84838ba4229bfe0d8d824a1ac9938.jpg",
-     "note": "第26集已完结",
-     "ep": 26,
-     "epu": "https://1080p.huyall.com/play/bqxAKPya/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "无尽",
-     "id": "177150",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://pic.wujintupian.com/upload/vod/20261204-1/e5f043ea8edf48eab02176a7458cf8b3.jpg",
-     "note": "更新至14集",
-     "ep": 14,
-     "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "无尽2",
-     "id": "177150",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://pic.wujintupian.com/upload/vod/20261204-1/e5f043ea8edf48eab02176a7458cf8b3.jpg",
-     "note": "更新至14集",
-     "ep": 14,
-     "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "艾旦",
-    "id": "214999",
-    "name": "猪猪侠之竞速小英雄第十一季",
-    "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-    "note": "更新第14集",
-    "ep": 58,
-    "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP403"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "宝宝巴士启蒙音乐剧之百变奇妙家族",
    "title": "宝宝巴士启蒙音乐剧之百变奇妙家族",
    "subtitle": "全27集",
@@ -7549,6 +7499,82 @@
    },
    "via": [
     "儿童儿歌分类"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "猪猪侠之竞速小英雄11",
+   "title": "猪猪侠之竞速小英雄11",
+   "subtitle": "更新至第16集",
+   "cover": "https://p.lzp261118.com/upload/vod/20261206-1/ea8538a0d2a010b9babf547912f3c372.webp",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 4,
+   "eps": 31,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "169786",
+     "name": "猪猪侠之竞速小英雄11",
+     "pic": "https://p.lzp261118.com/upload/vod/20261206-1/ea8538a0d2a010b9babf547912f3c372.webp",
+     "note": "更新至第16集",
+     "ep": 31,
+     "epu": "https://v.lzv40.com/20261206/M4qbwrzY/index.html",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "艾旦",
+     "id": "215247",
+     "name": "猪猪侠之竞速小英雄11",
+     "pic": "https://ddmf.net/upload/vod/20261206-1/4d52197ab1ac6a7445cf6f039f2bce25.webp",
+     "note": "更新至第16集",
+     "ep": 31,
+     "epu": "https://v.lzv40.com/20261206/M4qbwrzY/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "魔都",
+     "id": "93884",
+     "name": "猪猪侠之竞速小英雄11",
+     "pic": "https://www.mdzypic.com/upload/vod/20261204-1/1f6d087d99a0cf324e4be5a9150f2138.webp",
+     "note": "更新至14集",
+     "ep": 15,
+     "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "魔都2",
+     "id": "93884",
+     "name": "猪猪侠之竞速小英雄11",
+     "pic": "https://www.mdzypic.com/upload/vod/20261204-1/1f6d087d99a0cf324e4be5a9150f2138.webp",
+     "note": "更新至14集",
+     "ep": 15,
+     "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "169786",
+    "name": "猪猪侠之竞速小英雄11",
+    "pic": "https://p.lzp261118.com/upload/vod/20261206-1/ea8538a0d2a010b9babf547912f3c372.webp",
+    "note": "更新至第16集",
+    "ep": 31,
+    "epu": "https://v.lzv40.com/20261206/M4qbwrzY/index.html",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "IP检索"
    ],
    "sites_ok": 0,
    "playable": false
