@@ -1,0 +1,179 @@
+{
+ "spider": "",
+ "wallpaper": "",
+ "sites": [
+  {
+   "key": "zj01",
+   "name": "巨量资源",
+   "type": 0,
+   "api": "https://api.juliang.live/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj02",
+   "name": "暴风资源",
+   "type": 0,
+   "api": "https://bfzy2.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj03",
+   "name": "量子资源",
+   "type": 0,
+   "api": "https://lzizy1.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj04",
+   "name": "量子资源B",
+   "type": 0,
+   "api": "https://lzizy.net/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj05",
+   "name": "最大资源",
+   "type": 0,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj06",
+   "name": "最大资源B",
+   "type": 0,
+   "api": "https://zuida.xyz/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj07",
+   "name": "光速资源",
+   "type": 0,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj08",
+   "name": "金鹰资源B",
+   "type": 0,
+   "api": "https://jinyingzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj09",
+   "name": "金鹰资源",
+   "type": 0,
+   "api": "https://jyzyapi.com/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj10",
+   "name": "速播资源",
+   "type": 0,
+   "api": "https://subocj.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj11",
+   "name": "速播资源B",
+   "type": 0,
+   "api": "https://www.subozy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj12",
+   "name": "红牛资源",
+   "type": 0,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj13",
+   "name": "火狐资源",
+   "type": 0,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj14",
+   "name": "虎牙资源",
+   "type": 0,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj15",
+   "name": "木头资源",
+   "type": 0,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj16",
+   "name": "西瓜资源",
+   "type": 0,
+   "api": "https://xiguazy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj17",
+   "name": "大象资源",
+   "type": 0,
+   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj18",
+   "name": "优酷资源",
+   "type": 0,
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "zj19",
+   "name": "爆点资源",
+   "type": 0,
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  }
+ ],
+ "lives": [],
+ "warningText": "直采接口 · 云端实测通过（分类/列表/搜索/详情/m3u8） · 直采站（每家一条，15 个，不吃 jar）"
+}

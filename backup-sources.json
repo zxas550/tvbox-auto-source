@@ -35,8 +35,13 @@
   "source": "backup"
  },
  {
-  "name": "雷蒙",
-  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json",
+  "name": "雷蒙(自托管修复版)",
+  "url": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json",
   "source": "backup"
+ },
+ {
+  "name": "高天 js 代理",
+  "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+  "source": "cloud-20261209"
  }
 ]

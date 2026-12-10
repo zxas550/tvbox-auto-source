@@ -33,5 +33,60 @@
   "name": "FongMi 官方",
   "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
   "source": "public"
+ },
+ {
+  "name": "王二小",
+  "url": "https://9280.kstore.vip/newwex.json",
+  "source": "iface20260818"
+ },
+ {
+  "name": "凯速 fish",
+  "url": "https://6800.kstore.vip/fish.json",
+  "source": "iface20260818"
+ },
+ {
+  "name": "宝盒接口",
+  "url": "https://宝盒接口.top",
+  "source": "iface20260818"
+ },
+ {
+  "name": "枫斗",
+  "url": "http://枫斗.top/tv",
+  "source": "iface20260818"
+ },
+ {
+  "name": "菜妮丝",
+  "url": "https://tv.菜妮丝.top",
+  "source": "iface20260818"
+ },
+ {
+  "name": "壹影聚合 219站",
+  "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json",
+  "source": "cloud-20261209"
+ },
+ {
+  "name": "牛虎聚合 196站",
+  "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
+  "source": "cloud-20261209"
+ },
+ {
+  "name": "TVBox官方汇总 160站",
+  "url": "https://raw.githubusercontent.com/TVboxorg/Tvbox/main/dist/official.json",
+  "source": "cloud-20261209"
+ },
+ {
+  "name": "anaer_meow 77站",
+  "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/0/anaer_meow.json",
+  "source": "cloud-20261209"
+ },
+ {
+  "name": "thdjk 48站",
+  "url": "https://ztha.top/TVBox/thdjk.json",
+  "source": "cloud-20261209"
+ },
+ {
+  "name": "自托管·直采仓 15源",
+  "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json",
+  "source": "cloud-20261209"
  }
 ]

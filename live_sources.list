@@ -1,20 +1,43 @@
 # ============================================================================
-# 直播源清单 · 2026-12-04 实测
+# 直播源清单 · 2026-12-09 复测
 # ----------------------------------------------------------------------------
 # 每行一个 m3u / txt 地址。评分依据：
-#   每条源随机抽 12 个频道，真去拉流，m3u8 要拿到 #EXTM3U 才算可播。
-# 排在前面的：371 频道 / 抽样 12 条全可播 / 平均 644ms（走 jsDelivr，不碰 raw 域名）
+#   随机抽 10 个频道真去拉流，拿到 #EXTM3U 或 TS 流才算可播。
+#   本机抽测受网络环境影响，实际电视端通常更好。
 # ============================================================================
 
-# 371 频道 · 抽样 12/12 可播 · 644ms  —— 主用
+# 371 频道 · 抽样 12/12 可播 · 644ms  —— 主用（走 jsDelivr，不碰 raw 域名）
 https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt
 
 # 281 频道 · 抽样 12/12 可播 · 1324ms —— 备用（GitHub Pages，国内可达）
 https://peterhchina.github.io/iptv/IPTV-V4.m3u
 
+# 1619 频道 · 抽样 3/10 可播 · 477ms —— 新增，量最大，与下面一条二选一即可
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+
+# 120 频道 · 抽样 5/10 可播 · 633ms —— 新增，命中率较高
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+
+# 61 频道 · 抽样 4/10 可播 · 420ms —— 新增，频道少但干净
+https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
+
 # 442 频道 · 抽样 11/12 可播 · 747ms —— 备用（走 raw 域名，偶尔超时）
 https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 
-# 1136 频道但抽样仅 4/12 可播，只做长尾补充，默认关闭
-# https://hebijunge.github.io/tvbox-config/lives/live.txt
+# 525 频道但抽样仅 2/10 可播，只做长尾补充，默认关闭
 https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u
+
+# ============================================================================
+# 以下为 2026-12-09 云端全量复测新增（18,524 条逐条实测，可用 5,169 条）
+# 完整清单已打包成自托管文件，一行顶上面全部
+# ============================================================================
+
+# 5,169 条 · 云端逐条实测拉到 #EXTM3U · 按 18 类分组（央视/卫视/地方/体育/少儿/音乐/电台/景区…）
+# 上传 packs/live_ok.m3u 后生效，未上传时是 404
+https://zxas550.github.io/tvbox-auto-source/packs/live_ok.m3u
+
+# 同内容 TVBox 格式（分组,#genre#），给只认 txt 的壳用
+https://zxas550.github.io/tvbox-auto-source/packs/live_ok.txt
+
+# 广播电台单类 347 条（云端 75% 可达，最稳的一类）
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E6%92%AD%E7%94%B5%E5%8F%B0202506.m3u

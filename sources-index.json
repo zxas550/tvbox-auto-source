@@ -29,8 +29,56 @@
    "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json"
   },
   {
+   "name": "王二小",
+   "url": "https://9280.kstore.vip/newwex.json"
+  },
+  {
+   "name": "凯速 fish",
+   "url": "https://6800.kstore.vip/fish.json"
+  },
+  {
+   "name": "宝盒接口",
+   "url": "https://宝盒接口.top"
+  },
+  {
+   "name": "枫斗",
+   "url": "http://枫斗.top/tv"
+  },
+  {
+   "name": "菜妮丝",
+   "url": "https://tv.菜妮丝.top"
+  },
+  {
+   "name": "壹影聚合 219站",
+   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json"
+  },
+  {
+   "name": "牛虎聚合 196站",
+   "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
+  },
+  {
+   "name": "TVBox官方汇总 160站",
+   "url": "https://raw.githubusercontent.com/TVboxorg/Tvbox/main/dist/official.json"
+  },
+  {
+   "name": "anaer_meow 77站",
+   "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/0/anaer_meow.json"
+  },
+  {
+   "name": "thdjk 48站",
+   "url": "https://ztha.top/TVBox/thdjk.json"
+  },
+  {
+   "name": "自托管·直采仓 15源",
+   "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
+  },
+  {
    "name": "XYQ",
    "url": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
+  },
+  {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json"
   },
   {
    "name": "动漫专区",
@@ -53,8 +101,12 @@
    "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"
   },
   {
-   "name": "雷蒙",
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json"
+   "name": "雷蒙(自托管修复版)",
+   "url": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
+  },
+  {
+   "name": "高天 js 代理",
+   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
