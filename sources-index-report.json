@@ -1,14 +1,14 @@
 {
- "更新时间": "2026/12/10 11:32:09",
+ "更新时间": "2026/12/10 21:24:10",
  "镜像": false,
- "可用仓": 26,
- "剔除": 1,
+ "可用仓": 25,
+ "剔除": 2,
  "明细": [
   {
    "name": "QIST 综合",
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
    "type": "单仓",
-   "sites": 151,
+   "sites": 156,
    "urls": 0,
    "lives": 3,
    "source": "public",
@@ -128,7 +128,7 @@
    "name": "牛虎聚合 196站",
    "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
    "type": "单仓",
-   "sites": 194,
+   "sites": 196,
    "urls": 0,
    "lives": 14,
    "source": "cloud-20261209",
@@ -183,16 +183,6 @@
    "lives": 15,
    "source": "backup",
    "origin": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
-  },
-  {
-   "name": "小马",
-   "url": "https://szyyds.cn/tv/x.json",
-   "type": "单仓",
-   "sites": 62,
-   "urls": 0,
-   "lives": 10,
-   "source": "backup",
-   "origin": "https://szyyds.cn/tv/x.json"
   },
   {
    "name": "动漫专区",
