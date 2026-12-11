@@ -89,3 +89,135 @@ http://107.150.60.122/live/sctv2.m3u8
 http://107.150.60.122/live/sctv3.m3u8
 #EXTINF:-1 tvg-name="四川新闻" group-title="四川本地",四川新闻
 http://107.150.60.122/live/sctv4.m3u8
+#EXTINF:-1 tvg-name="福建少儿" group-title="少儿",福建少儿
+http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8
+#EXTINF:-1 tvg-name="福州少儿" group-title="少儿",福州少儿
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 tvg-name="青岛少儿频道" group-title="少儿",青岛少儿频道
+http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
+#EXTINF:-1 tvg-name="山东少儿" group-title="少儿",山东少儿
+http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东少儿" group-title="少儿",山东少儿
+http://61.162.52.6:8088/newlive/live/hls/66/live.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" group-title="少儿",浙江少儿
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 tvg-name="CCTV-14 少儿" group-title="少儿",CCTV-14 少儿
+http://183.250.156.180:9999/newlive/live/hls/15/live.m3u8
+#EXTINF:-1 tvg-name="CCTV-14 少儿" group-title="少儿",CCTV-14 少儿
+http://107.150.60.122/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-name="岱岳TV" group-title="其他地区",岱岳TV
+http://1.94.31.214/php/qilu.php?id=tady
+#EXTINF:-1 tvg-name="东映" group-title="其他地区",东映
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs27&isp=6
+#EXTINF:-1 tvg-name="肥城生活" group-title="其他地区",肥城生活
+http://1.94.31.214/php/qilu.php?id=tafcsh
+#EXTINF:-1 tvg-name="福建电视剧" group-title="其他地区",福建电视剧
+http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
+#EXTINF:-1 tvg-name="福建经济生活" group-title="其他地区",福建经济生活
+http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8
+#EXTINF:-1 tvg-name="福建旅游" group-title="其他地区",福建旅游
+http://183.250.156.180:9999/newlive/live/hls/24/live.m3u8
+#EXTINF:-1 tvg-name="福建乡村振兴" group-title="其他地区",福建乡村振兴
+http://183.250.156.180:9999/newlive/live/hls/21/live.m3u8
+#EXTINF:-1 tvg-name="福建新闻" group-title="其他地区",福建新闻
+http://183.250.156.180:9999/newlive/live/hls/22/live.m3u8
+#EXTINF:-1 tvg-name="福建综合" group-title="其他地区",福建综合
+http://183.250.156.180:9999/newlive/live/hls/19/live.m3u8
+#EXTINF:-1 tvg-name="济阳综合" group-title="其他地区",济阳综合
+http://1.94.31.214/php/qilu.php?id=jnjyzh
+#EXTINF:-1 tvg-name="剧场" group-title="其他地区",剧场
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs20&isp=6
+#EXTINF:-1 tvg-name="平阴综合" group-title="其他地区",平阴综合
+http://1.94.31.214/php/qilu.php?id=jnpyzh
+#EXTINF:-1 tvg-name="银河" group-title="其他地区",银河
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs29&isp=6
+#EXTINF:-1 tvg-name="Anshun Comprehensive News Channel" group-title="其他地区",Anshun Comprehensive News Channel
+https://hplayer1.juyun.tv/camera/154379194.m3u8
+#EXTINF:-1 tvg-name="Baicheng TV" group-title="其他地区",Baicheng TV
+https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="其他地区",CCTV-9 纪录
+https://xykt-fix.github.io/Y77.m3u8
+#EXTINF:-1 tvg-name="Chaozhou Public Channel" group-title="其他地区",Chaozhou Public Channel
+http://113.64.146.48:1688/hls/4/index.m3u8
+#EXTINF:-1 tvg-name="Chifeng Comprehensive News Chanel" group-title="其他地区",Chifeng Comprehensive News Chanel
+http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+#EXTINF:-1 tvg-name="Chuxiong News Channel" group-title="其他地区",Chuxiong News Channel
+http://hwapi.yntv.net/ew265l/848y54.m3u8
+#EXTINF:-1 tvg-name="Fujian Children's Channel" group-title="其他地区",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+#EXTINF:-1 tvg-name="Fujian Straits TV" group-title="其他地区",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+#EXTINF:-1 tvg-name="Guangxi Variety & Travel Channel" group-title="其他地区",Guangxi Variety & Travel Channel
+http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-name="Harbin Comprehensive News Channel" group-title="其他地区",Harbin Comprehensive News Channel
+https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+#EXTINF:-1 tvg-name="Harbin Movie Channel" group-title="其他地区",Harbin Movie Channel
+https://stream.hrbtv.net/yspd/playlist.m3u8
+#EXTINF:-1 tvg-name="Hebi News Channel" group-title="其他地区",Hebi News Channel
+http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
+#EXTINF:-1 tvg-name="Hunan Economy Channel" group-title="其他地区",Hunan Economy Channel
+https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+#EXTINF:-1 tvg-name="Jilin City Channel" group-title="其他地区",Jilin City Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
+#EXTINF:-1 tvg-name="Jilin Lifestyle Channel" group-title="其他地区",Jilin Lifestyle Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
+#EXTINF:-1 tvg-name="Jilin Movie Channel" group-title="其他地区",Jilin Movie Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
+#EXTINF:-1 tvg-name="Jilin Rural Channel" group-title="其他地区",Jilin Rural Channel
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
+#EXTINF:-1 tvg-name="Jingmen Comprehensive News Channel" group-title="其他地区",Jingmen Comprehensive News Channel
+https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
+#EXTINF:-1 tvg-name="Lanzhou Comprehensive News Channel" group-title="其他地区",Lanzhou Comprehensive News Channel
+https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 tvg-name="Lanzhou Culture & Tourism Channel" group-title="其他地区",Lanzhou Culture & Tourism Channel
+https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 tvg-name="QTV-2" group-title="其他地区",QTV-2
+http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8
+#EXTINF:-1 tvg-name="QTV-5" group-title="其他地区",QTV-5
+http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8
+#EXTINF:-1 tvg-name="Siping TV" group-title="其他地区",Siping TV
+http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
+#EXTINF:-1 tvg-name="Tonghua TV" group-title="其他地区",Tonghua TV
+http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-name="Xiamen Star TV China" group-title="其他地区",Xiamen Star TV China
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
+#EXTINF:-1 tvg-name="Xinjiang TV 5" group-title="其他地区",Xinjiang TV 5
+http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Xinjiang TV 8" group-title="其他地区",Xinjiang TV 8
+http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+#EXTINF:-1 tvg-name="Xizang TV Chinese" group-title="其他地区",Xizang TV Chinese
+https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
+#EXTINF:-1 tvg-name="Xizang TV Tibetan" group-title="其他地区",Xizang TV Tibetan
+https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+#EXTINF:-1 tvg-name="Yanbian Cinese Comprehensive Channel" group-title="其他地区",Yanbian Cinese Comprehensive Channel
+https://srs.iybtv.cn/video/YBTV11/index.m3u8
+#EXTINF:-1 tvg-name="Yichang Sanxia General Channel" group-title="其他地区",Yichang Sanxia General Channel
+https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+#EXTINF:-1 tvg-name="Yichang Sanxia Travel & Life Channel" group-title="其他地区",Yichang Sanxia Travel & Life Channel
+https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 tvg-name="Zhejiang International Channel" group-title="其他地区",Zhejiang International Channel
+https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 tvg-name="东森戏剧" group-title="港澳台/海外",东森戏剧
+https://smt.1678520.xyz/163189/dsxj
+#EXTINF:-1 tvg-name="凤凰中文" group-title="港澳台/海外",凤凰中文
+http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="港澳台/海外",凤凰资讯
+http://120.198.95.220:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="环球电视台" group-title="港澳台/海外",环球电视台
+http://utv1.hqtvzb.com:9999/hls/world.m3u8
+#EXTINF:-1 tvg-name="客家生活" group-title="港澳台/海外",客家生活
+https://livepull.hellohakka.cn/live/ch_kejiashenghuo.m3u8
+#EXTINF:-1 tvg-name="香港国际" group-title="港澳台/海外",香港国际
+http://player4.juyun.tv/camera/158562106.m3u8
+#EXTINF:-1 tvg-name="福州新闻综合" group-title="更多频道",福州新闻综合
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+#EXTINF:-1 tvg-name="康巴卫视" group-title="更多频道",康巴卫视
+http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 tvg-name="青岛体育休闲" group-title="更多频道",青岛体育休闲
+http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8
+#EXTINF:-1 tvg-name="青岛新闻综合" group-title="更多频道",青岛新闻综合
+http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
+#EXTINF:-1 tvg-name="青岛影视频道" group-title="更多频道",青岛影视频道
+http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8
+#EXTINF:-1 tvg-name="通化电视台" group-title="更多频道",通化电视台
+http://139.211.217.79:9004/hls/75/index.m3u8
