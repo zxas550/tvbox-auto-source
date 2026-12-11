@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-11",
   "note": "内置源热更：sites 按 key 匹配内置站，给到的字段覆盖、没给的字段不动；key 不存在则新增为站；remove 里的 key 会被删；lives 按 name 匹配。改完保存即可，客户端下次启动自动拉取。",
   "sites": [
@@ -7,15 +7,6 @@
       "key": "zj11",
       "name": "速播资源B",
       "api": "https://www.subozy.tv/api.php/provide/vod/"
-    },
-    {
-      "key": "hotfix01",
-      "name": "热更验证站",
-      "type": 0,
-      "api": "https://lzizy.net/api.php/provide/vod/",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
     }
   ],
   "lives": [],
