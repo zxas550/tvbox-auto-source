@@ -1,16 +1,16 @@
 {
- "更新时间": "2026/12/11 11:27:15",
+ "更新时间": "2026/12/11 21:11:16",
  "镜像": false,
- "可用仓": 26,
- "剔除": 1,
+ "可用仓": 25,
+ "剔除": 2,
  "明细": [
   {
    "name": "QIST 综合",
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
    "type": "单仓",
-   "sites": 151,
+   "sites": 152,
    "urls": 0,
-   "lives": 3,
+   "lives": 5,
    "source": "public",
    "origin": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
   },
@@ -128,7 +128,7 @@
    "name": "牛虎聚合 196站",
    "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
    "type": "单仓",
-   "sites": 196,
+   "sites": 197,
    "urls": 0,
    "lives": 14,
    "source": "cloud-20261209",
@@ -253,16 +253,6 @@
    "lives": 16,
    "source": "backup",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
-  },
-  {
-   "name": "高天 js 代理",
-   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "type": "单仓",
-   "sites": 298,
-   "urls": 0,
-   "lives": 2,
-   "source": "cloud-20261209",
-   "origin": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
