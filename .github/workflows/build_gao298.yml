@@ -1,0 +1,73 @@
+name: 生成 gao298 配置
+
+# 从 gaotianliuyun/gao 拉 js.json，生成云端可加载配置（路径绝对化 + wogg.json 修正）
+on:
+  push:
+    paths:
+      - 'build_gao298.py'
+      - '.github/workflows/build_gao298.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '0 20 * * 0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-gao298
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 生成配置
+        run: |
+          set -o pipefail
+          python -u build_gao298.py 2>&1 | tee gao298.log
+
+      - name: 校验 JSON
+        run: |
+          python - <<'PY'
+          import json
+          for f in ("gao298.json", "gao298-full.json", "gao298-raw.json"):
+              d = json.load(open(f, encoding="utf-8"))
+              bad = [s["key"] for s in d["sites"] if "./" in json.dumps(s, ensure_ascii=False)]
+              print(f, "sites", len(d["sites"]), "rel_paths", len(bad), "spider", d["spider"][:40])
+              assert "sites" in d and len(d["sites"]) > 250, f
+              assert not bad, bad
+          PY
+
+      - name: 提交产物
+        run: |
+          git config user.name  "tvbox-auto-bot"
+          git config user.email "tvbox-auto-bot@users.noreply.github.com"
+          git add gao298.json gao298-full.json gao298-raw.json gao298_stats.json
+          if git diff --staged --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore(gao298): 重新生成配置 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+            for i in 1 2 3; do
+              if git push; then echo "已推送"; break; fi
+              git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+              sleep 5
+            done
+          fi
+
+      - name: 上传日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gao298-log
+          path: gao298.log
+          if-no-files-found: ignore
+          retention-days: 3
