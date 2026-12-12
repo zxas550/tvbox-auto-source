@@ -73,6 +73,10 @@
    "url": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
   },
   {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json"
+  },
+  {
    "name": "动漫专区",
    "url": "https://www.yingm.cc/dm/dm.json"
   },
@@ -95,10 +99,6 @@
   {
    "name": "雷蒙(自托管修复版)",
    "url": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
-  },
-  {
-   "name": "高天 js 代理",
-   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
