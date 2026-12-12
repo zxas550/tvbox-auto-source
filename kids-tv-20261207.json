@@ -36,7 +36,7 @@
    "key": "k_ff",
    "name": "🐎非凡·国产儿童动画",
    "type": 1,
-   "api": "http://ffzy5.tv/api.php/provide/vod/",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
