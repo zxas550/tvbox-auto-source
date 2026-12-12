@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-12",
   "note": "云端文件多镜像清单。pages 在部分地区会 12-16 秒超时或偶发失败，客户端拉取时按 order 顺序快速失败切换：单条 4 秒未出首字节就换下一条，不要在单条上死等。相对路径指 “前缀 + 文件名”。",
   "order": ["raw", "gh-proxy", "ghfast", "jsdelivr", "pages"],
@@ -18,6 +18,8 @@
     "tvbox_child.json",
     "mobile-full-20261212.json",
     "source_health.json",
+    "live_health_20261212.json",
+    "packs/live_cn_fix_1212.m3u",
     "packs/pianku_builtin_patch.json",
     "packs/live_v5_extra.m3u",
     "packs/live_ok.m3u"
@@ -27,6 +29,8 @@
     "kid_pool_tv.json": 1045,
     "mobile-full-20261212.json": 3.3,
     "source_health.json": 3.4,
+    "live_health_20261212.json": 1.7,
+    "packs/live_cn_fix_1212.m3u": 9.2,
     "packs/live_ok.m3u": 580,
     "packs/live_v5_extra.m3u": 15
   },
