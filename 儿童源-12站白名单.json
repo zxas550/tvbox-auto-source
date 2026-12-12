@@ -4,7 +4,7 @@
       "key": "pk1",
       "name": "非凡",
       "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod/",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -109,5 +109,5 @@
       "filterable": 0
     }
   ],
-  "note": "2026-12-07 实测可用，仅动漫分类；已剔除色情站与不通站"
+  "note": "2026-12-07 实测可用，仅动漫分类；已剔除色情站与不通站。2026-12-12 仅将 pk1 非凡主域名从 ffzy5.tv 换成同库 ffzy.tv（同在 33099 实测可查），站名与数量未变"
 }
