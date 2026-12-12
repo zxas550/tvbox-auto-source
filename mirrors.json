@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12-12",
   "note": "云端文件多镜像清单。pages 在部分地区会 12-16 秒超时或偶发失败，客户端拉取时按 order 顺序快速失败切换：单条 4 秒未出首字节就换下一条，不要在单条上死等。相对路径指 “前缀 + 文件名”。",
   "order": ["raw", "gh-proxy", "ghfast", "jsdelivr", "pages"],
@@ -16,21 +16,38 @@
     "kid_pool_tv.json",
     "pianku_kids.json",
     "tvbox_child.json",
+    "kids-tv-20261207.json",
+    "儿童源-12站白名单.json",
     "mobile-full-20261212.json",
     "source_health.json",
     "live_health_20261212.json",
+    "live_all_stats.json",
+    "packs/live_all.m3u",
     "packs/live_cn_fix_1212.m3u",
+    "packs/live_extra_intl_1212.m3u",
     "packs/pianku_builtin_patch.json",
     "packs/live_v5_extra.m3u",
     "packs/live_ok.m3u"
   ],
+  "live_all": {
+    "path": "packs/live_all.m3u",
+    "channels": 5299,
+    "bytes": 805053,
+    "desc": "全量直播汇总包：live_ok + 央视数字包 + 国内新增 + 境外新增 四表合并去重后探活得出，已按分组排序",
+    "build": "由 Actions 工作流 build_live_all.yml 调用 build_live_all.py 生成，原始四表任一变动会自动重跑",
+    "caution": "探活出口在美国，个别频道在国内可用性会有差异；客户端仍应在播放前做一次本地探测，失败自动换下一路",
+    "updated": "2026-12-12 14:32"
+  },
   "size_kb": {
     "kid_pool.json": 957,
     "kid_pool_tv.json": 1045,
     "mobile-full-20261212.json": 3.3,
     "source_health.json": 3.4,
     "live_health_20261212.json": 1.7,
+    "live_all_stats.json": 0.6,
+    "packs/live_all.m3u": 786,
     "packs/live_cn_fix_1212.m3u": 9.2,
+    "packs/live_extra_intl_1212.m3u": 28,
     "packs/live_ok.m3u": 580,
     "packs/live_v5_extra.m3u": 15
   },
@@ -40,6 +57,7 @@
     "raw_kid_pool_full": "0.88s",
     "gh_proxy_kid_pool_full": "1.53s",
     "jsdelivr_kid_pool_full": "4.22s",
+    "raw_live_all": "0.86s / 805KB",
     "pages_headers": "gzip 已开启，187KB 传输 / 1102KB 解压"
   }
 }
