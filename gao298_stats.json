@@ -1,0 +1,56 @@
+{
+ "updated": "2026-12-12",
+ "upstream": "gaotianliuyun/gao js.json",
+ "sites_total": 298,
+ "sites_usable": 297,
+ "sites_full": 298,
+ "type_all": 3,
+ "spider": "jar/pg.jar md5 dffec63fb83a2b31b8606bd4bf6bead9",
+ "referenced_files": {
+  "checked": 249,
+  "ok": 245,
+  "missing": 4,
+  "bytes_ok": 6123167
+ },
+ "missing_files": [
+  "js/西门[V2].js（上游 404，脚本本体不存在，该站无法工作，仅保留在 full 版）"
+ ],
+ "path_fix": "8 个站的 wogg.json 由 ./wogg.json、./lib/wogg.json、./lib/wog.json 修正为 ./json/wogg.json（上游只提供后者），站数未变",
+ "groups": {
+  "影视": 136,
+  "弹幕": 38,
+  "网盘": 15,
+  "动漫": 14,
+  "起飞": 13,
+  "磁力": 10,
+  "阿里": 8,
+  "夸克": 8,
+  "官源": 6,
+  "听书": 6,
+  "搜索": 5,
+  "音频": 5,
+  "MV": 4,
+  "体育": 4,
+  "聚合": 4,
+  "少儿": 3,
+  "其他": 3,
+  "电视": 2,
+  "直播": 2,
+  "广播": 2,
+  "路飞": 1,
+  "视频": 1,
+  "科普": 1,
+  "配置": 1,
+  "书籍": 1,
+  "手机": 1,
+  "相声": 1,
+  "评书": 1,
+  "格斗": 1
+ },
+ "runtime_requirement": "需要 App 支持 type:3 + jar spider（csp_* 类），且内置 assets/js/lib/cheerio 供 drpy2.min.js 使用；缺一不可",
+ "files": {
+  "gao298.json": "gh-proxy 主用，297 站",
+  "gao298-full.json": "同主用但 298 站全保留",
+  "gao298-raw.json": "raw 直链备用，297 站"
+ }
+}
