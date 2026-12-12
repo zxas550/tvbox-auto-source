@@ -5,7 +5,7 @@
    "key": "ff_feifan",
    "name": "🐎非凡·动画",
    "type": 1,
-   "api": "http://ffzy5.tv/api.php/provide/vod/",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -200,5 +200,5 @@
   "pv.vipwm.cc",
   "static-mozai.4gtv.tv"
  ],
- "update_time": "2026-12-05 04:59:53"
+ "update_time": "2026-12-12 10:00:00"
 }
