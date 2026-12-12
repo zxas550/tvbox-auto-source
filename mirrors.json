@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "note": "云端文件多镜像清单。pages 在部分地区会 12-16 秒超时或偶发失败，客户端拉取时按 order 顺序快速失败切换：单条 4 秒未出首字节就换下一条，不要在单条上死等。相对路径指 “前缀 + 文件名”。",
+  "order": ["raw", "gh-proxy", "ghfast", "jsdelivr", "pages"],
+  "timeout_ms_each": 4000,
+  "mirrors": {
+    "raw": "https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/",
+    "gh-proxy": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/",
+    "ghfast": "https://ghfast.top/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/",
+    "jsdelivr": "https://cdn.jsdelivr.net/gh/zxas550/tvbox-auto-source@main/",
+    "pages": "https://zxas550.github.io/tvbox-auto-source/"
+  },
+  "files": [
+    "kid_pool.json",
+    "kid_pool_tv.json",
+    "pianku_kids.json",
+    "tvbox_child.json",
+    "packs/pianku_builtin_patch.json",
+    "packs/live_v5_extra.m3u",
+    "packs/live_ok.m3u"
+  ],
+  "size_kb": {
+    "kid_pool.json": 957,
+    "kid_pool_tv.json": 1045,
+    "packs/live_ok.m3u": 580,
+    "packs/live_v5_extra.m3u": 15
+  },
+  "probe_20261212": {
+    "note": "云主机（成都）实测，同一文件不同路径，仅供排查参考，不同地区结果会差很多",
+    "pages_kid_pool_full": "3.05s（首测曾 12s 超时）",
+    "raw_kid_pool_full": "0.88s",
+    "gh_proxy_kid_pool_full": "1.53s",
+    "jsdelivr_kid_pool_full": "4.22s",
+    "pages_headers": "gzip 已开启，187KB 传输 / 1102KB 解压"
+  }
+}
