@@ -1,5 +1,5 @@
 {
- "更新时间": "2026/12/11 21:11:16",
+ "更新时间": "2026/12/12 11:17:10",
  "镜像": false,
  "可用仓": 25,
  "剔除": 2,
@@ -185,16 +185,6 @@
    "origin": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
   },
   {
-   "name": "小马",
-   "url": "https://szyyds.cn/tv/x.json",
-   "type": "单仓",
-   "sites": 62,
-   "urls": 0,
-   "lives": 10,
-   "source": "backup",
-   "origin": "https://szyyds.cn/tv/x.json"
-  },
-  {
    "name": "动漫专区",
    "url": "https://www.yingm.cc/dm/dm.json",
    "type": "单仓",
@@ -253,6 +243,16 @@
    "lives": 16,
    "source": "backup",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
+  },
+  {
+   "name": "高天 js 代理",
+   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "type": "单仓",
+   "sites": 298,
+   "urls": 0,
+   "lives": 2,
+   "source": "cloud-20261209",
+   "origin": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
