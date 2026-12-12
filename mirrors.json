@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12-12",
   "note": "云端文件多镜像清单。pages 在部分地区会 12-16 秒超时或偶发失败，客户端拉取时按 order 顺序快速失败切换：单条 4 秒未出首字节就换下一条，不要在单条上死等。相对路径指 “前缀 + 文件名”。",
   "order": ["raw", "gh-proxy", "ghfast", "jsdelivr", "pages"],
@@ -19,6 +19,10 @@
     "kids-tv-20261207.json",
     "儿童源-12站白名单.json",
     "mobile-full-20261212.json",
+    "gao298.json",
+    "gao298-full.json",
+    "gao298-raw.json",
+    "gao298_stats.json",
     "source_health.json",
     "live_health_20261212.json",
     "live_all_stats.json",
@@ -29,6 +33,20 @@
     "packs/live_v5_extra.m3u",
     "packs/live_ok.m3u"
   ],
+  "gao298": {
+    "primary": "gao298.json",
+    "full": "gao298-full.json",
+    "backup_raw": "gao298-raw.json",
+    "sites_total": 298,
+    "sites_usable": 297,
+    "sites_full": 298,
+    "desc": "gaotianliuyun/gao 的 298 个 type:3 站转成远程绝对路径配置，jar 与 js 均不落本仓，直指上游镜像，上游更新自动跟随",
+    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9",
+    "jar_verified": "pg.jar 经 gh-proxy 与 raw 均下载完整 2684075 字节，md5 实测 dffec63fb83a2b31b8606bd4bf6bead9，与配置内声明的 md5 一致",
+    "assets_ok": "249 个被引用资源中 245 个存在（合计 6.1MB）；真缺失仅 js/西门[V2].js 一个",
+    "runtime_requirement": "需 App 支持 type:3 + jar spider（csp_* 类），且内置 assets/js/lib/cheerio 供 drpy2.min.js 使用，两者缺一不可",
+    "build": "由 Actions 工作流 build_gao298.yml 调用 build_gao298.py 生成，每周日自动重跑一次"
+  },
   "live_all": {
     "path": "packs/live_all.m3u",
     "channels": 5299,
@@ -42,6 +60,10 @@
     "kid_pool.json": 957,
     "kid_pool_tv.json": 1045,
     "mobile-full-20261212.json": 3.3,
+    "gao298.json": 104,
+    "gao298-full.json": 105,
+    "gao298-raw.json": 93,
+    "gao298_stats.json": 1.3,
     "source_health.json": 3.4,
     "live_health_20261212.json": 1.7,
     "live_all_stats.json": 0.6,
@@ -58,6 +80,9 @@
     "gh_proxy_kid_pool_full": "1.53s",
     "jsdelivr_kid_pool_full": "4.22s",
     "raw_live_all": "0.86s / 805KB",
+    "raw_gao298": "107KB 可读，结构校验 297 站，残留相对路径 0",
+    "gh_proxy_pg_jar": "2.24s / 2684075字节 / md5 命中",
+    "raw_pg_jar": "0.69s / 2684075字节 / md5 命中",
     "pages_headers": "gzip 已开启，187KB 传输 / 1102KB 解压"
   }
 }
