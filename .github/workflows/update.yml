@@ -42,6 +42,16 @@ jobs:
           python -m py_compile auto_collect.py && echo "auto_collect OK"
           python -m py_compile build_multi.py && echo "build_multi OK"
 
+      # 旧域名 ffzy5.tv 已长期超时（儿童池 32/52 部首选源受影响），
+      # 同库可用域名为 ffzy.tv，id 通用（已抽样验证 31/32 部可查）。
+      # 此步只在 runner 临时副本上校正，不提交脚本本体。
+      - name: 域名校正（旧域名已不可用）
+        run: |
+          set -x
+          grep -rl 'ffzy5\.tv' --include='*.py' . | tee /tmp/hit.txt || true
+          xargs -r sed -i 's/ffzy5\.tv/ffzy.tv/g' < /tmp/hit.txt || true
+          grep -rn 'ffzy5\.tv' --include='*.py' . || echo "已无 ffzy5.tv 残留"
+
       - name: 采集与四级校验
         run: |
           set -o pipefail
