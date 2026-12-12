@@ -1,0 +1,67 @@
+name: 生成全量直播表
+
+# 合并仓库内四个直播源文件 -> 去重 -> 并发探活 -> 输出 packs/live_all.m3u
+# 修改 build_live_all.py 或本文件时会自动触发，也可在 Actions 页面手动 Run。
+
+on:
+  push:
+    paths:
+      - 'build_live_all.py'
+      - 'packs/live_ok.m3u'
+      - 'packs/live_v5_extra.m3u'
+      - 'packs/live_cn_fix_1212.m3u'
+      - 'packs/live_extra_intl_1212.m3u'
+      - '.github/workflows/build_live_all.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-live-all
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 合并与探活
+        run: |
+          set -o pipefail
+          python -u build_live_all.py 2>&1 | tee live_all.log
+
+      - name: 提交产物
+        run: |
+          git config user.name  "tvbox-auto-bot"
+          git config user.email "tvbox-auto-bot@users.noreply.github.com"
+          git add packs/live_all.m3u live_all_stats.json 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore(live): 生成全量直播表 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+            for i in 1 2 3; do
+              if git push; then echo "已推送"; break; fi
+              git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+              sleep 5
+            done
+          fi
+
+      - name: 上传日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-all-log
+          path: live_all.log
+          if-no-files-found: ignore
+          retention-days: 3
