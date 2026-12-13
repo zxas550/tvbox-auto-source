@@ -239,15 +239,6 @@
    "ext": "http://app.kzjtv.com$$$null$$$1"
   },
   {
-   "key": "NanGua",
-   "name": "弹幕 | 南瓜[jar]",
-   "type": 3,
-   "api": "csp_NanGua",
-   "searchable": 1,
-   "changeable": 1,
-   "ext": "null$$$1"
-  },
-  {
    "key": "PushShare",
    "name": "弹幕 | 资源分享[jar]",
    "type": 3,
@@ -730,17 +721,6 @@
    "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json"
   },
   {
-   "key": "Gitcafe",
-   "name": "阿里 | 纸条[jar]",
-   "type": 3,
-   "api": "csp_Gitcafe",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json",
-   "timeout": 30
-  },
-  {
    "key": "小紙條",
    "name": "阿里 | 小紙條[jar]",
    "type": 3,
@@ -748,16 +728,6 @@
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 0,
-   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json",
-   "timeout": 30
-  },
-  {
-   "key": "七夜",
-   "name": "阿里 | 七夜[jar]",
-   "type": 3,
-   "api": "csp_Dovx",
-   "searchable": 1,
-   "changeable": 0,
    "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/lib/token.json",
    "timeout": 30
   },
