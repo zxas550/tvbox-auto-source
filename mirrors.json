@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updated": "2026-12-12",
+  "version": 6,
+  "updated": "2026-12-13",
   "note": "云端文件多镜像清单。pages 在部分地区会 12-16 秒超时或偶发失败，客户端拉取时按 order 顺序快速失败切换：单条 4 秒未出首字节就换下一条，不要在单条上死等。相对路径指 “前缀 + 文件名”。",
   "order": ["raw", "gh-proxy", "ghfast", "jsdelivr", "pages"],
   "timeout_ms_each": 4000,
@@ -21,8 +21,9 @@
     "mobile-full-20261212.json",
     "gao298.json",
     "gao298-full.json",
-    "gao298-raw.json",
+    "gao298-merge.json",
     "gao298_stats.json",
+    "sources-index.json",
     "source_health.json",
     "live_health_20261212.json",
     "live_all_stats.json",
@@ -36,25 +37,31 @@
   "gao298": {
     "primary": "gao298.json",
     "full": "gao298-full.json",
-    "backup_raw": "gao298-raw.json",
+    "merge": "gao298-merge.json",
+    "deprecated": ["gao298-raw.json（v1 遗留，不再自动更新，留档不删）"],
     "sites_total": 298,
-    "sites_usable": 297,
+    "sites_usable": 294,
     "sites_full": 298,
-    "desc": "gaotianliuyun/gao 的 298 个 type:3 站转成远程绝对路径配置，jar 与 js 均不落本仓，直指上游镜像，上游更新自动跟随",
-    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9",
-    "jar_verified": "pg.jar 经 gh-proxy 与 raw 均下载完整 2684075 字节，md5 实测 dffec63fb83a2b31b8606bd4bf6bead9，与配置内声明的 md5 一致",
-    "assets_ok": "249 个被引用资源中 245 个存在（合计 6.1MB）；真缺失仅 js/西门[V2].js 一个",
-    "runtime_requirement": "需 App 支持 type:3 + jar spider（csp_* 类），且内置 assets/js/lib/cheerio 供 drpy2.min.js 使用，两者缺一不可",
-    "build": "由 Actions 工作流 build_gao298.yml 调用 build_gao298.py 生成，每周日自动重跑一次"
+    "csp_sites": 71,
+    "csp_ok": 68,
+    "jar": "pg.jar 2684075 字节，md5 dffec63fb83a2b31b8606bd4bf6bead9，内含 130 个 com.github.catvod.spider 类（从 classes.dex 逐个正则提取）",
+    "unreachable": {
+      "NanGua": "pg.jar 无 com.github.catvod.spider.NanGua",
+      "Gitcafe": "pg.jar 无 com.github.catvod.spider.Gitcafe",
+      "七夜": "pg.jar 无 com.github.catvod.spider.Dovx",
+      "drpy_js_西门[V2]": "脚本 js/西门[V2].js 上游 404"
+    },
+    "merge": "无全局 spider，68 个 csp_ 站每站自带 jar 字段，可经 sources-index 多仓合并而不抢主配置的 spider（MultiConfig.merge 用 deepCopy 保留 jar 字段）",
+    "js_deps": "drpy2.min.js 只引 assets://js/lib/cheerio.min.js 与 assets://js/lib/crypto-js.js，App assets 内均存在（356592 / 198120 字节），FileUtils.loadModule 的 assets:// 分支直接 open，不需要外置镜像",
+    "build": "由 Actions 工作流 build_gao298.yml 调用 build_gao298.py，每次重跑都重新拉 jar 校类，每周日一次"
   },
   "live_all": {
     "path": "packs/live_all.m3u",
     "channels": 5299,
     "bytes": 805053,
     "desc": "全量直播汇总包：live_ok + 央视数字包 + 国内新增 + 境外新增 四表合并去重后探活得出，已按分组排序",
-    "build": "由 Actions 工作流 build_live_all.yml 调用 build_live_all.py 生成，原始四表任一变动会自动重跑",
-    "caution": "探活出口在美国，个别频道在国内可用性会有差异；客户端仍应在播放前做一次本地探测，失败自动换下一路",
-    "updated": "2026-12-12 14:32"
+    "build": "由 Actions 工作流 build_live_all.yml 调用 build_live_all.py 生成",
+    "caution": "探活出口在美国，个别频道在国内可用性会有差异；客户端仍应在播放前做一次本地探测，失败自动换下一路"
   },
   "size_kb": {
     "kid_pool.json": 957,
@@ -62,8 +69,9 @@
     "mobile-full-20261212.json": 3.3,
     "gao298.json": 104,
     "gao298-full.json": 105,
-    "gao298-raw.json": 93,
-    "gao298_stats.json": 1.3,
+    "gao298-merge.json": 113,
+    "gao298_stats.json": 1.6,
+    "sources-index.json": 2.7,
     "source_health.json": 3.4,
     "live_health_20261212.json": 1.7,
     "live_all_stats.json": 0.6,
@@ -73,16 +81,13 @@
     "packs/live_ok.m3u": 580,
     "packs/live_v5_extra.m3u": 15
   },
-  "probe_20261212": {
-    "note": "云主机（成都）实测，同一文件不同路径，仅供排查参考，不同地区结果会差很多",
-    "pages_kid_pool_full": "3.05s（首测曾 12s 超时）",
-    "raw_kid_pool_full": "0.88s",
-    "gh_proxy_kid_pool_full": "1.53s",
-    "jsdelivr_kid_pool_full": "4.22s",
+  "probe_20261213": {
+    "note": "本机（成都）实测；Pages 对旧文件有约 10 分钟 CDN 缓存，新文件即时生效，改完旧文件别立即用 Pages 验证",
     "raw_live_all": "0.86s / 805KB",
-    "raw_gao298": "107KB 可读，结构校验 297 站，残留相对路径 0",
-    "gh_proxy_pg_jar": "2.24s / 2684075字节 / md5 命中",
     "raw_pg_jar": "0.69s / 2684075字节 / md5 命中",
-    "pages_headers": "gzip 已开启，187KB 传输 / 1102KB 解压"
+    "gh_proxy_pg_jar": "2.24s / 2684075字节 / md5 命中",
+    "gh_proxy_gao298_merge": "1.03s / 115592字节",
+    "pages_gao298_merge_new_file": "4.67s / 115592字节（新文件即时生效）",
+    "pages_sources_index_after_edit": "仍为旧 2610 字节，待 CDN 缓存过期"
   }
 }
