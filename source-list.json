@@ -88,5 +88,10 @@
   "name": "自托管·直采仓 15源",
   "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json",
   "source": "cloud-20261209"
+ },
+ {
+  "name": "智库·高天298全量(路径已修复 294站)",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/gao298-merge.json",
+  "source": "self-20261213"
  }
 ]
