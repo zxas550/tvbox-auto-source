@@ -1,8 +1,8 @@
 {
- "更新时间": "2026/12/12 20:54:14",
+ "更新时间": "2026/12/13 11:33:43",
  "镜像": false,
- "可用仓": 25,
- "剔除": 2,
+ "可用仓": 26,
+ "剔除": 1,
  "明细": [
   {
    "name": "QIST 综合",
@@ -253,6 +253,16 @@
    "lives": 16,
    "source": "backup",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
+  },
+  {
+   "name": "高天 js 代理",
+   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+   "type": "单仓",
+   "sites": 298,
+   "urls": 0,
+   "lives": 2,
+   "source": "cloud-20261209",
+   "origin": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
