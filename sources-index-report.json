@@ -1,7 +1,7 @@
 {
- "更新时间": "2026/12/13 11:33:43",
+ "更新时间": "2026/12/13 11:39:43",
  "镜像": false,
- "可用仓": 26,
+ "可用仓": 27,
  "剔除": 1,
  "明细": [
   {
@@ -173,6 +173,16 @@
    "lives": 0,
    "source": "cloud-20261209",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
+  },
+  {
+   "name": "智库·高天298全量(路径已修复 294站)",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/gao298-merge.json",
+   "type": "单仓",
+   "sites": 294,
+   "urls": 0,
+   "lives": 3,
+   "source": "self-20261213",
+   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/gao298-merge.json"
   },
   {
    "name": "XYQ",
