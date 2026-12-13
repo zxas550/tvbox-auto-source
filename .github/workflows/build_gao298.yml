@@ -1,6 +1,6 @@
 name: 生成 gao298 配置
 
-# 从 gaotianliuyun/gao 拉 js.json，生成云端可加载配置（路径绝对化 + wogg.json 修正）
+# 从 gaotianliuyun/gao 拉 js.json，生成云端可加载配置（路径绝对化 + wogg.json 修正 + jar 类校验）
 on:
   push:
     paths:
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,19 +39,27 @@ jobs:
         run: |
           python - <<'PY'
           import json
-          for f in ("gao298.json", "gao298-full.json", "gao298-raw.json"):
+          exp = {"gao298.json": (250, True), "gao298-full.json": (295, True), "gao298-merge.json": (250, False)}
+          for f, (low, need_spider) in exp.items():
               d = json.load(open(f, encoding="utf-8"))
-              bad = [s["key"] for s in d["sites"] if "./" in json.dumps(s, ensure_ascii=False)]
-              print(f, "sites", len(d["sites"]), "rel_paths", len(bad), "spider", d["spider"][:40])
-              assert "sites" in d and len(d["sites"]) > 250, f
+              bad = [s["key"] for s in d["sites"] if ("./" in json.dumps(s, ensure_ascii=False))]
+              has = bool(d.get("spider"))
+              print(f, "sites", len(d["sites"]), "rel", len(bad), "spider", has, str(d.get("spider"))[:36])
+              assert len(d["sites"]) > low, f
               assert not bad, bad
+              assert has == need_spider, (f, "spider flag", has)
+          merged = json.load(open("gao298-merge.json", encoding="utf-8"))
+          miss = [s["key"] for s in merged["sites"] if (s["api"].startswith("csp_") and not s.get("jar"))]
+          print("merge: csp 站未带 jar 数量", len(miss))
+          assert not miss, miss
           PY
 
       - name: 提交产物
         run: |
           git config user.name  "tvbox-auto-bot"
           git config user.email "tvbox-auto-bot@users.noreply.github.com"
-          git add gao298.json gao298-full.json gao298-raw.json gao298_stats.json
+          git add gao298.json gao298-full.json gao298-merge.json gao298_stats.json gao298-raw.json 2>/dev/null || true
+          git add gao298.json gao298-full.json gao298-merge.json gao298_stats.json
           if git diff --staged --quiet; then
             echo "无变化，跳过提交"
           else
