@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 03:41",
+ "updated": "2026-12-13 13:01",
  "count": 171,
  "categories": [
   {
@@ -4124,6 +4124,92 @@
    "playable": false
   },
   {
+   "id": "猪猪侠之竞速小英雄",
+   "title": "猪猪侠之竞速小英雄第十一季",
+   "subtitle": "第22集",
+   "cover": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 5,
+   "eps": 101,
+   "refs": [
+    {
+     "site": "艾旦",
+     "id": "214999",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
+     "note": "第22集",
+     "ep": 101,
+     "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
+    },
+    {
+     "site": "火狐",
+     "id": "186105",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://hhmage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第22集",
+     "ep": 45,
+     "epu": "https://play.hhuus.com/play/aQWAPDqd",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "金鹰",
+     "id": "166124",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://image.jinyingimg.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第22集",
+     "ep": 45,
+     "epu": "https://hd.kuktxu.com/play/dPN6OBla",
+     "via": "IP检索"
+    },
+    {
+     "site": "光速",
+     "id": "226194",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://img.guangsuimage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第22集",
+     "ep": 45,
+     "epu": "https://v.gsuus.com/play/dNk7MzKe",
+     "via": "IP检索"
+    },
+    {
+     "site": "虎牙",
+     "id": "164267",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://image.jinyingimg.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第22集",
+     "ep": 23,
+     "epu": "https://1080p.huyall.com/play/dPN6OBla/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "艾旦",
+    "id": "214999",
+    "name": "猪猪侠之竞速小英雄第十一季",
+    "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
+    "note": "第22集",
+    "ep": 101,
+    "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP403"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "海底小纵队",
    "title": "海底小纵队第八季",
    "subtitle": "全24集",
@@ -4423,112 +4509,6 @@
    },
    "via": [
     "关键词[绘本]+class"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "猪猪侠之竞速小英雄",
-   "title": "猪猪侠之竞速小英雄第十一季",
-   "subtitle": "更新第20集",
-   "cover": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 7,
-   "eps": 93,
-   "refs": [
-    {
-     "site": "艾旦",
-     "id": "214999",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-     "note": "更新第20集",
-     "ep": 93,
-     "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    },
-    {
-     "site": "火狐",
-     "id": "186105",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://hhmage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第22集",
-     "ep": 45,
-     "epu": "https://play.hhuus.com/play/aQWAPDqd",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    },
-    {
-     "site": "金鹰",
-     "id": "166124",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://image.jinyingimg.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第22集",
-     "ep": 45,
-     "epu": "https://hd.kuktxu.com/play/dPN6OBla",
-     "via": "IP检索"
-    },
-    {
-     "site": "光速",
-     "id": "226194",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://img.guangsuimage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第22集",
-     "ep": 45,
-     "epu": "https://v.gsuus.com/play/dNk7MzKe",
-     "via": "IP检索"
-    },
-    {
-     "site": "虎牙",
-     "id": "164267",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://image.jinyingimg.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第22集",
-     "ep": 23,
-     "epu": "https://1080p.huyall.com/play/dPN6OBla/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "无尽",
-     "id": "177150",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://pic.wujintupian.com/upload/vod/20261204-1/e5f043ea8edf48eab02176a7458cf8b3.jpg",
-     "note": "更新至22集",
-     "ep": 22,
-     "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "无尽2",
-     "id": "177150",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://pic.wujintupian.com/upload/vod/20261204-1/e5f043ea8edf48eab02176a7458cf8b3.jpg",
-     "note": "更新至22集",
-     "ep": 22,
-     "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "艾旦",
-    "id": "214999",
-    "name": "猪猪侠之竞速小英雄第十一季",
-    "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-    "note": "更新第20集",
-    "ep": 93,
-    "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP403"
-   },
-   "via": [
-    "IP检索"
    ],
    "sites_ok": 0,
    "playable": false
@@ -7834,7 +7814,7 @@
      "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
      "via": "IP检索",
      "ok": false,
-     "how": "HTTP401"
+     "how": "ConnectionError"
     },
     {
      "site": "量子",
@@ -7869,7 +7849,7 @@
     "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
     "via": "IP检索",
     "ok": false,
-    "how": "HTTP401"
+    "how": "ConnectionError"
    },
    "via": [
     "IP检索"
