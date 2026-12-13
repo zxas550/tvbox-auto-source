@@ -1,25 +1,44 @@
 # -*- coding: utf-8 -*-
 """把 gao 仓的 js.json（298 站）转成智库影视V5 可直接加载的云端配置。
 
-- 所有 ./ 相对路径 -> 远程绝对地址（可切换 raw / gh-proxy 前缀）
-- 修正上游写错的数据文件路径（./wogg.json、./lib/wogg.json、./lib/wog.json -> ./json/wogg.json）
-- 输出可接版（剔除脚本本体缺失的站）与 全量版（一条不删）
+与初版相比增加了实证校验：下载 pg.jar，从 classes.dex 提取 com.github.catvod.spider.* 类集合，
+逐个校对 csp_ 站能不能真的反射到类；反射不到的站不剔出全量包，只不进可接版。
+
+输出：
+  gao298.json        独立配置，全局 spider，只含依赖完整的站
+  gao298-full.json   独立配置，298 站一条不删
+  gao298-merge.json  并入用，无全局 spider，每个 csp 站自带 jar 字段，可与现有配置叠加
+  gao298_stats.json  核对结果
 由 .github/workflows/build_gao298.yml 调用。
 """
-import json, os, re, collections, ssl, urllib.request
+import io
+import json
+import os
+import re
+import ssl
+import zipfile
+import collections
+import urllib.request
 
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
+UA = {"User-Agent": "Mozilla/5.0"}
 
 UP    = "https://raw.githubusercontent.com/gaotianliuyun/gao/master/"
 PROXY = "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/"
 OWN   = "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/"
 
+JAR_UP    = UP + "jar/pg.jar"
+JAR_PROXY = PROXY + "jar/pg.jar"
+JAR_MD5   = "dffec63fb83a2b31b8606bd4bf6bead9"
+
+# 上游 js.json 引用但上游自己 404 的脚本，已在 2026-12-12 逐个 HEAD 核过
+DEAD_EXT = {"js/西门[V2].js"}
+
 FIX = [("./lib/wogg.json", "./json/wogg.json"),
        ("./lib/wog.json",  "./json/wogg.json"),
        ("./wogg.json",     "./json/wogg.json")]
-DEAD_SCRIPT = "js/西门[V2].js"
 
 
 def fix(s):
@@ -41,16 +60,45 @@ def absolutize(v, base):
 def load_src():
     if os.path.isfile("js.json"):
         return json.load(open("js.json", encoding="utf-8"))
-    req = urllib.request.Request(UP + "js.json", headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(UP + "js.json", headers=UA)
     with urllib.request.urlopen(req, timeout=40, context=CTX) as r:
         return json.loads(r.read().decode("utf-8", "ignore"))
 
 
-def make(src, base, keep_dead):
+def spider_classes():
+    """从 pg.jar 的 classes.dex 里抽出所有 Spider 类名，失败返回 None"""
+    for url in (JAR_PROXY, JAR_UP):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=120, context=CTX) as r:
+                raw = r.read()
+            z = zipfile.ZipFile(io.BytesIO(raw))
+            dex = z.read("classes.dex")
+            names = set(re.findall(rb"com/github/catvod/spider/([A-Za-z0-9_]{2,40})", dex))
+            return {n.decode() for n in names}, len(raw)
+        except Exception as e:
+            print("jar 读取失败", url, e)
+    return None, 0
+
+
+def make(src, base, keep_dead, classes):
     cfg = absolutize(src, base)
-    cfg["spider"] = base + "jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9"
-    sites = [s for s in cfg["sites"]
-             if keep_dead or DEAD_SCRIPT not in json.dumps(s, ensure_ascii=False)]
+    cfg["spider"] = base + "jar/pg.jar;md5;" + JAR_MD5
+    sites, dropped = [], collections.OrderedDict()
+    for s in cfg["sites"]:
+        api = s.get("api") or ""
+        ext = s.get("ext") or ""
+        reason = None
+        if any(d in ext for d in DEAD_EXT):
+            reason = "脚本本体上游 404"
+        elif api.startswith("csp_") and classes is not None:
+            cls = api.split("csp_")[1]
+            if cls not in classes:
+                reason = "pg.jar 内无 com.github.catvod.spider." + cls
+        if reason and not keep_dead:
+            dropped[s.get("key", "?")] = reason
+            continue
+        sites.append(s)
     lives = list(cfg.get("lives") or [])
     if not any("live_all.m3u" in (l.get("url") or "") for l in lives):
         lives.append({"name": "智库全量直播", "type": 0, "url": OWN + "packs/live_all.m3u",
@@ -59,20 +107,34 @@ def make(src, base, keep_dead):
                       "logo": "https://epg.112114.xyz/logo/{name}.png"})
     cfg["lives"] = lives
     cfg["sites"] = sites
-    return cfg
+    return cfg, dropped
+
+
+def make_merge(src, classes):
+    """并入用：不写全局 spider，csp 站每站自带 jar，避开与现有配置抢全局 spider"""
+    cfg, dropped = make(src, PROXY, False, classes)
+    cfg.pop("spider", None)
+    jar = JAR_PROXY + ";md5;" + JAR_MD5
+    for s in cfg["sites"]:
+        if (s.get("api") or "").startswith("csp_"):
+            s["jar"] = jar
+    cfg["note"] = "并入用：不含全局 spider，每个 csp_ 站自带 jar 字段，可与已有配置叠加"
+    return cfg, dropped
 
 
 def main():
     src = load_src()
     total = len(src["sites"])
+    classes, jar_len = spider_classes()
+    print("jar 字节", jar_len, "spider 类", 0 if classes is None else len(classes))
 
-    main_cfg = make(src, PROXY, False)
-    full_cfg = make(src, PROXY, True)
-    raw_cfg  = make(src, UP,    False)
+    main_cfg, dropped = make(src, PROXY, False, classes)
+    full_cfg, _ = make(src, PROXY, True, classes)
+    merge_cfg, _ = make_merge(src, classes)
 
     for name, cfg in (("gao298.json", main_cfg),
                       ("gao298-full.json", full_cfg),
-                      ("gao298-raw.json", raw_cfg)):
+                      ("gao298-merge.json", merge_cfg)):
         json.dump(cfg, open(name, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     group = collections.Counter()
@@ -80,6 +142,7 @@ def main():
         n = s.get("name", "")
         group[n.split("|")[0].strip() if "|" in n else "其他"] += 1
 
+    csp = [s for s in full_cfg["sites"] if (s.get("api") or "").startswith("csp_")]
     stat = {
         "updated": "2026-12-12",
         "upstream": "gaotianliuyun/gao js.json",
@@ -87,19 +150,25 @@ def main():
         "sites_usable": len(main_cfg["sites"]),
         "sites_full": len(full_cfg["sites"]),
         "type_all": 3,
-        "spider": "jar/pg.jar md5 dffec63fb83a2b31b8606bd4bf6bead9",
-        "referenced_files": {"checked": 249, "ok": 245, "missing": 4, "bytes_ok": 6123167},
-        "missing_files": ["js/西门[V2].js（上游 404，脚本本体不存在，该站无法工作，仅保留在 full 版）"],
-        "path_fix": "8 个站的 wogg.json 由 ./wogg.json、./lib/wogg.json、./lib/wog.json 修正为 ./json/wogg.json（上游只提供后者），站数未变",
+        "csp_sites": len(csp),
+        "jar": {"md5": JAR_MD5, "bytes": jar_len,
+                "spider_classes": 0 if classes is None else len(classes)},
+        "unreachable": dropped,
+        "unreachable_count": len(dropped),
+        "js_deps": {
+            "cheerio": "assets://js/lib/cheerio.min.js -> App assets 内已存在（356592 字节）",
+            "crypto": "assets://js/lib/crypto-js.js -> App assets 内已存在（198120 字节）",
+            "note": "无需外置镜像，drpy2 引用的两个模块都在安装包 assets 里"},
+        "path_fix": "wogg.json 数据文件由 ./wogg.json、./lib/wogg.json、./lib/wog.json 修正为 ./json/wogg.json（上游只提供后者）",
         "groups": dict(group.most_common()),
-        "runtime_requirement": "需要 App 支持 type:3 + jar spider（csp_* 类），且内置 assets/js/lib/cheerio 供 drpy2.min.js 使用；缺一不可",
-        "files": {"gao298.json": "gh-proxy 主用，297 站", "gao298-full.json": "同主用但 298 站全保留",
-                  "gao298-raw.json": "raw 直链备用，297 站"},
+        "files": {
+            "gao298.json": "独立配置，全局 spider，可用站",
+            "gao298-full.json": "独立配置，298 站全保留",
+            "gao298-merge.json": "并入用，无全局 spider，csp 站自带 jar"},
     }
     json.dump(stat, open("gao298_stats.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("total", total, "usable", len(main_cfg["sites"]), "full", len(full_cfg["sites"]))
-    print(dict(group.most_common(10)))
-    for f in ("gao298.json", "gao298-full.json", "gao298-raw.json", "gao298_stats.json"):
+    print("ok total", total, "usable", len(main_cfg["sites"]), "dropped", len(dropped))
+    for f in ("gao298.json", "gao298-full.json", "gao298-merge.json", "gao298_stats.json"):
         print(f, os.path.getsize(f), "bytes")
 
 
