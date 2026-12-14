@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-15",
+ "note": "手机端 2026-12-14 导出清单中实测失效、未写入云端配置的条目。留档备查，不参与采集。",
+ "rejected": [
+  {
+   "name": "摸鱼(中文域名)",
+   "url": "http://我不是.摸鱼儿.com",
+   "idna": "xn--ihqu10cn4c.xn--v4q818bf34b.com",
+   "dns_a": "157.90.33.74",
+   "http": 200,
+   "verdict": "域名已停止提供配置服务，返回停放页 HTML（含广告注释 <!-- 444697100941 -->），不是 JSON",
+   "action": "不写入"
+  },
+  {
+   "name": "摸鱼(PizazzGY/TVBox api.json)",
+   "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/PizazzGY/TVBox/main/api.json",
+   "http": 404,
+   "verdict": "上游仓库 PizazzGY/TVBox 已整体不存在（GitHub API 返回 404），api.json 与仓库同亡；gh 代理、ghproxy 三个入口均拿不到",
+   "action": "不写入"
+  }
+ ]
+}
