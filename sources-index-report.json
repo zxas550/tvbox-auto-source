@@ -1,8 +1,8 @@
 {
- "更新时间": "2026/12/14 11:27:04",
+ "更新时间": "2026/12/14 21:33:50",
  "镜像": false,
- "可用仓": 27,
- "剔除": 0,
+ "可用仓": 26,
+ "剔除": 1,
  "明细": [
   {
    "name": "智库·高天298全量(路径已修复 294站)",
@@ -88,7 +88,7 @@
    "name": "凯速 fish",
    "url": "https://6800.kstore.vip/fish.json",
    "type": "单仓",
-   "sites": 99,
+   "sites": 98,
    "urls": 0,
    "lives": 1,
    "source": "iface20260818",
@@ -263,16 +263,6 @@
    "lives": 16,
    "source": "backup",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
-  },
-  {
-   "name": "高天 js 代理",
-   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "type": "单仓",
-   "sites": 298,
-   "urls": 0,
-   "lives": 2,
-   "source": "cloud-20261209",
-   "origin": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
