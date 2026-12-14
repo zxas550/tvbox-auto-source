@@ -38,7 +38,7 @@ jobs:
       - name: 校验 JSON
         run: |
           python - <<'PY'
-          import json
+          import json, re
           exp = {"gao298.json": (250, True), "gao298-full.json": (295, True), "gao298-merge.json": (250, False)}
           for f, (low, need_spider) in exp.items():
               d = json.load(open(f, encoding="utf-8"))
@@ -52,14 +52,20 @@ jobs:
           miss = [s["key"] for s in merged["sites"] if (s["api"].startswith("csp_") and not s.get("jar"))]
           print("merge: csp 站未带 jar 数量", len(miss))
           assert not miss, miss
+          # 内置 jar 热更清单：App 拿它比对，字段写错就会全线不生效
+          mf = json.load(open("jar-manifest.json", encoding="utf-8"))
+          print("manifest", mf["md5"], mf["bytes"], mf.get("spider_classes"))
+          assert re.fullmatch(r"[0-9a-f]{32}", mf["md5"]), mf["md5"]
+          assert isinstance(mf["bytes"], int) and mf["bytes"] > 1000000, mf["bytes"]
+          assert mf["url"].endswith("jar/pg.jar") and mf["raw"].endswith("jar/pg.jar"), mf
           PY
 
       - name: 提交产物
         run: |
           git config user.name  "tvbox-auto-bot"
           git config user.email "tvbox-auto-bot@users.noreply.github.com"
-          git add gao298.json gao298-full.json gao298-merge.json gao298_stats.json gao298-raw.json 2>/dev/null || true
-          git add gao298.json gao298-full.json gao298-merge.json gao298_stats.json
+          git add gao298.json gao298-full.json gao298-merge.json gao298_stats.json jar-manifest.json
+          git add gao298-raw.json 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "无变化，跳过提交"
           else
