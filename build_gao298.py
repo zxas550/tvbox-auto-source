@@ -9,6 +9,7 @@
   gao298-full.json   独立配置，298 站一条不删
   gao298-merge.json  并入用，无全局 spider，每个 csp 站自带 jar 字段，可与现有配置叠加
   gao298_stats.json  核对结果
+  jar-manifest.json  内置 jar 热更清单（App 启动时比对，不一致就下载校验后替换）
 由 .github/workflows/build_gao298.yml 调用。
 """
 import io
@@ -17,6 +18,8 @@ import os
 import re
 import ssl
 import zipfile
+import hashlib
+import datetime
 import collections
 import urllib.request
 
@@ -31,6 +34,7 @@ OWN   = "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-au
 
 JAR_UP    = UP + "jar/pg.jar"
 JAR_PROXY = PROXY + "jar/pg.jar"
+# 兜底值；每次构建会用实测到的 md5 覆盖它（上游换 jar 时不至于全线校验失败）
 JAR_MD5   = "dffec63fb83a2b31b8606bd4bf6bead9"
 
 # 上游 js.json 引用但上游自己 404 的脚本，已在 2026-12-12 逐个 HEAD 核过
@@ -66,7 +70,7 @@ def load_src():
 
 
 def spider_classes():
-    """从 pg.jar 的 classes.dex 里抽出所有 Spider 类名，失败返回 None"""
+    """从 pg.jar 的 classes.dex 里抽出所有 Spider 类名，返回 (类集合, 字节数, md5)"""
     for url in (JAR_PROXY, JAR_UP):
         try:
             req = urllib.request.Request(url, headers=UA)
@@ -75,10 +79,10 @@ def spider_classes():
             z = zipfile.ZipFile(io.BytesIO(raw))
             dex = z.read("classes.dex")
             names = set(re.findall(rb"com/github/catvod/spider/([A-Za-z0-9_]{2,40})", dex))
-            return {n.decode() for n in names}, len(raw)
+            return {n.decode() for n in names}, len(raw), hashlib.md5(raw).hexdigest()
         except Exception as e:
             print("jar 读取失败", url, e)
-    return None, 0
+    return None, 0, ""
 
 
 def make(src, base, keep_dead, classes):
@@ -123,10 +127,15 @@ def make_merge(src, classes):
 
 
 def main():
+    global JAR_MD5
     src = load_src()
     total = len(src["sites"])
-    classes, jar_len = spider_classes()
-    print("jar 字节", jar_len, "spider 类", 0 if classes is None else len(classes))
+    classes, jar_len, jar_md5 = spider_classes()
+    if jar_md5:
+        # 上游换过 pg.jar 时，写死在代码里的 md5 会让所有 csp 站下载校验失败，
+        # 所以每次构建都以实测到的为准
+        JAR_MD5 = jar_md5
+    print("jar 字节", jar_len, "md5", JAR_MD5, "spider 类", 0 if classes is None else len(classes))
 
     main_cfg, dropped = make(src, PROXY, False, classes)
     full_cfg, _ = make(src, PROXY, True, classes)
@@ -144,7 +153,7 @@ def main():
 
     csp = [s for s in full_cfg["sites"] if (s.get("api") or "").startswith("csp_")]
     stat = {
-        "updated": "2026-12-12",
+        "updated": datetime.date.today().isoformat(),
         "upstream": "gaotianliuyun/gao js.json",
         "sites_total": total,
         "sites_usable": len(main_cfg["sites"]),
@@ -164,11 +173,26 @@ def main():
         "files": {
             "gao298.json": "独立配置，全局 spider，可用站",
             "gao298-full.json": "独立配置，298 站全保留",
-            "gao298-merge.json": "并入用，无全局 spider，csp 站自带 jar"},
+            "gao298-merge.json": "并入用，无全局 spider，csp 站自带 jar",
+            "jar-manifest.json": "内置 jar 热更清单，App 每次比对 md5/bytes"},
     }
     json.dump(stat, open("gao298_stats.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    # 内置 jar 热更清单：App 启动时比 md5，不一致就下载校验后替换内置那份
+    manifest = {
+        "name": "pg.jar",
+        "md5": JAR_MD5,
+        "bytes": jar_len,
+        "url": JAR_PROXY,
+        "raw": JAR_UP,
+        "spider_classes": 0 if classes is None else len(classes),
+        "sites": len(main_cfg["sites"]),
+        "updated": datetime.date.today().isoformat(),
+        "note": "App 内置 jar 热更清单；md5/bytes 由 build_gao298.py 每次实测写入，上游换 jar 自动跟随",
+    }
+    json.dump(manifest, open("jar-manifest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("ok total", total, "usable", len(main_cfg["sites"]), "dropped", len(dropped))
-    for f in ("gao298.json", "gao298-full.json", "gao298-merge.json", "gao298_stats.json"):
+    for f in ("gao298.json", "gao298-full.json", "gao298-merge.json", "gao298_stats.json", "jar-manifest.json"):
         print(f, os.path.getsize(f), "bytes")
 
 
