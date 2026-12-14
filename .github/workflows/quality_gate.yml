@@ -1,0 +1,51 @@
+name: 源质量闸门
+
+# 每天北京时间 06:00 体检一次源质量，只出报告，不改源配置。
+# update.yml 负责「采进来的新站」，本工作流负责「留下来的站还能不能用」。
+
+on:
+  schedule:
+    - cron: '0 22 * * *'   # UTC 22:00 = 北京 06:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-quality
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 安装依赖
+        run: pip install --quiet requests
+      - name: 体检
+        run: python -u scripts/quality_gate.py
+      - name: 摘要
+        run: |
+          python - <<'PY'
+          import json
+          d = json.load(open("source_quality.json", encoding="utf-8"))
+          print("体检时间：", d["updated"])
+          print("总站数 %d | A/B/C/D = %d/%d/%d/%d | 播放实测通过 %d | 连续死站 %d" % (
+              d["total"], d["by_grade"]["A"], d["by_grade"]["B"], d["by_grade"]["C"],
+              d["by_grade"]["D"], d["play_ok"], d["dead_marked"]))
+          for g in "ABCD":
+              print("%s 级：%s" % (g, " / ".join(s["name"] for s in d["sites"] if s["grade"] == g)[:300]))
+          PY
+      - name: 提交
+        run: |
+          git config user.name  "tvbox-auto-bot"
+          git config user.email "tvbox-auto-bot@users.noreply.github.com"
+          git add source_quality.json source_quality_history.json
+          if git diff --staged --quiet; then echo "无变化"; else
+            git commit -m "chore(gate): 源质量体检 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+            for i in 1 2 3; do git push && break; git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true; sleep 5; done
+          fi
