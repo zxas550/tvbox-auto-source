@@ -11,10 +11,11 @@
     multi.json     多仓索引（TVBox 配置地址填这一个）
     multi_report.json  派生体检报告
 
-两条硬规则
+三条硬规则
   1. 成人内容域名黑名单（BLACK_HOSTS）→ 整站剔除，不进任何仓。
   2. 分类级黑名单（BAD_CAT）→ 这些分类名不会写进任何仓的 categories；
      若某站含这类分类，会在 multi_report.json 里标出来，便于人工复核。
+  3. 成人向站名（ADULT_NAME_KW）→ 不进儿童专区，但可留在全家影院。
 
 关于 categories 字段的实情
   · FongMi 系 / 部分 TVBox 内核支持站点级 "categories" 白名单，儿童专区靠它只显示动画分类。
@@ -49,15 +50,28 @@ KID_KW = ["国产动漫", "日韩动漫", "欧美动漫", "动画片", "动漫�
           "动画", "动漫", "少儿", "儿童", "亲子", "益智", "儿歌", "卡通", "有声动漫"]
 
 # 分类级黑名单：这些分类绝不进儿童专区
-BAD_CAT = ["未知"]
+# 注意：KID_KW 里有「动漫」这种宽词，会让「成人动漫/里番动漫/激情动漫」被误命中，
+# 必须在 is_bad_cat 这一层先拦掉，否则成人分类会直接写进儿童源的 categories 白名单。
+BAD_CAT = ["未知", "里番", "成人", "激情", "伦理", "情色", "色情", "无码",
+           "三级", "福利", "写真", "自拍", "偷拍", "人妻", "制服", "无删减"]
 
-# 成人内容站黑名单：整站剔除
-BLACK_HOSTS = ["w33.CC"]
+# 成人内容站黑名单：整站剔除（不进任何仓）
+BLACK_HOSTS = [
+    "w33.cc",
+    "fhapi9.com",       # 番号采集
+    "semaozy.net",      # 色猫采集
+    "souavzy.vip",      # AV 资源
+    "apidanaizi.com",   # 大奶子采集
+    "souav.com", "souav1.com", "souav2.com",
+]
+
+# 站名成人关键词：只用于「儿童专区」剔除，全家影院不受影响
+ADULT_NAME_KW = ["番号", "色猫", "色情", "成人", "伦理", "福利", "写真",
+                 "无码", "里番", "奶子", "av资源", "souav", "情色", "三级"]
 
 # 实测可播、需要保证在线的直连站（缺失时自动补回）
 PINNED = [
     ("🐎 非凡", "http://ffzy.tv/api.php/provide/vod/"),
-    ("🐴 非凡5", "http://ffzy5.tv/api.php/provide/vod/"),
     ("🦅 金鹰", "http://jinyingzy.com/provide/vod/"),
     ("🌊 天涯", "http://tyyszy.com/api.php/provide/vod"),
     ("🔍 百度", "https://api.apibdzy.com/api.php/provide/vod/"),
@@ -68,7 +82,6 @@ PINNED = [
     ("🌆 魔都2", "https://www.mdzyapi.com/api.php/provide/vod/"),
     ("🦊 火狐", "https://hhzyapi.com/api.php/provide/vod/"),
     ("⚡ 极速", "https://jszyapi.com/api.php/provide/vod/"),
-    ("🐝 量子", "https://lzizy1.com/api.php/provide/vod/"),
     ("🐂 红牛", "https://www.hongniuzy2.com/api.php/provide/vod/"),
     ("🐯 虎牙", "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8"),
 ]
@@ -92,6 +105,12 @@ def is_black_host(api):
 
 def is_bad_cat(name):
     return any(k in name for k in BAD_CAT)
+
+
+def is_adult_name(name):
+    """站名含成人关键词 → 不进儿童专区（但可留在全家影院）"""
+    n = (name or "").lower()
+    return any(k in n for k in ADULT_NAME_KW)
 
 
 def join_api(api, q):
@@ -188,7 +207,12 @@ def main():
         api, name = s["api"], str(s.get("name") or ("站点%d" % (i + 1)))
         names = cats_map.get(api) or []
         bad = [n for n in names if is_bad_cat(n)]
-        kc = kid_cats(names)
+        if is_adult_name(name):
+            # 成人向采集站不进儿童专区
+            kc = []
+            log("  %-14s 成人向站名，跳过儿童专区" % name[:14])
+        else:
+            kc = kid_cats(names)
         alls.append(site_obj(s.get("key") or ("a%02d" % (i + 1)), name, api))
         if kc:
             kids.append(site_obj(s.get("key") or ("k%02d" % (i + 1)),
