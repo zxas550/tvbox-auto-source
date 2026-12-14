@@ -1,6 +1,10 @@
 {
  "urls": [
   {
+   "name": "智库·高天298全量(路径已修复 294站)",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/gao298-merge.json"
+  },
+  {
    "name": "QIST 综合",
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
   },
@@ -73,10 +77,6 @@
    "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
   },
   {
-   "name": "智库·高天298全量(路径已修复 294站)",
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/gao298-merge.json"
-  },
-  {
    "name": "XYQ",
    "url": "https://ghfast.top/https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
   },
@@ -107,6 +107,10 @@
   {
    "name": "雷蒙(自托管修复版)",
    "url": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
+  },
+  {
+   "name": "高天 js 代理",
+   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
