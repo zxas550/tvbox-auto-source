@@ -1,38 +1,39 @@
 {
- "updated": "2026-12-13 13:01",
+ "updated": "2026-12-14 03:35",
  "total": 171,
- "ok": 25,
- "weak": 146,
+ "ok": 24,
+ "weak": 147,
  "sites": {
   "量子": {
    "ok": 0,
-   "bad": 65,
+   "bad": 68,
    "how": {
-    "HTTP404": 65
+    "HTTP404": 68
    }
   },
   "火狐": {
    "ok": 0,
    "bad": 48,
    "how": {
-    "ConnectionError": 48
-   }
-  },
-  "非凡": {
-   "ok": 0,
-   "bad": 15,
-   "how": {
-    "HTTP403": 15
+    "ConnectTimeout": 7,
+    "ReadTimeout": 9,
+    "ConnectionError": 32
    }
   },
   "艾旦": {
    "ok": 0,
    "bad": 15,
    "how": {
-    "HTTP404": 2,
     "HTTP403": 11,
-    "ConnectionError": 1,
-    "播放页无m3u8": 1
+    "HTTP404": 2,
+    "播放页无m3u8": 2
+   }
+  },
+  "非凡": {
+   "ok": 0,
+   "bad": 14,
+   "how": {
+    "HTTP403": 14
    }
   },
   "金鹰": {
@@ -47,14 +48,16 @@
    "ok": 0,
    "bad": 6,
    "how": {
-    "ConnectionError": 6
+    "ReadTimeout": 2,
+    "ConnectTimeout": 1,
+    "ConnectionError": 3
    }
   },
   "魔都": {
-   "ok": 10,
+   "ok": 9,
    "bad": 0,
    "how": {
-    "直链m3u8": 10
+    "直链m3u8": 9
    }
   },
   "创享": {
