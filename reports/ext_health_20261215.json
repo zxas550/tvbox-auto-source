@@ -1,0 +1,24 @@
+{
+ "checked_at": "2026-12-15",
+ "total": 246,
+ "alive": 244,
+ "dead": [
+  {
+   "name": "影视 | 西门[V2]",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js/西门[V2].js",
+   "err": "HTTPError"
+  },
+  {
+   "name": "夸克 | 推送",
+   "url": "http://127.0.0.1:9978/file/TV/quark.txt",
+   "err": "URLError",
+   "note": "本地回环地址，需壳内 HTTP 服务，不算死链"
+  }
+ ],
+ "uniq_files": 226,
+ "uniq_alive": 224,
+ "err": {
+  "HTTPError": 1,
+  "URLError": 1
+ }
+}
