@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 03:35",
+ "updated": "2026-12-14 13:42",
  "count": 171,
  "categories": [
   {
@@ -612,7 +612,7 @@
      "epu": "https://play.hhuus.com/play/qaQxG77e",
      "via": "IP检索",
      "ok": false,
-     "how": "ConnectTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "光速",
@@ -689,7 +689,7 @@
      "epu": "https://play.hhuus.com/play/RdGkKR7d",
      "via": "IP检索",
      "ok": false,
-     "how": "ConnectTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "虎牙",
@@ -799,7 +799,7 @@
      "epu": "https://play.hhuus.com/play/bkRoxzYa",
      "via": "IP检索",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "光速",
@@ -1055,8 +1055,8 @@
      "id": "93884",
      "name": "猪猪侠之竞速小英雄11",
      "pic": "https://www.mdzypic.com/upload/vod/20261204-1/1f6d087d99a0cf324e4be5a9150f2138.webp",
-     "note": "更新至22集",
-     "ep": 23,
+     "note": "更新至24集",
+     "ep": 25,
      "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
      "via": "IP检索",
      "ok": true,
@@ -1079,8 +1079,8 @@
      "id": "93884",
      "name": "猪猪侠之竞速小英雄11",
      "pic": "https://www.mdzypic.com/upload/vod/20261204-1/1f6d087d99a0cf324e4be5a9150f2138.webp",
-     "note": "更新至22集",
-     "ep": 23,
+     "note": "更新至24集",
+     "ep": 25,
      "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
      "via": "IP检索"
     }
@@ -1090,8 +1090,8 @@
     "id": "93884",
     "name": "猪猪侠之竞速小英雄11",
     "pic": "https://www.mdzypic.com/upload/vod/20261204-1/1f6d087d99a0cf324e4be5a9150f2138.webp",
-    "note": "更新至22集",
-    "ep": 23,
+    "note": "更新至24集",
+    "ep": 25,
     "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
     "via": "IP检索",
     "ok": true,
@@ -1395,7 +1395,7 @@
      "epu": "https://play.hhuus.com/play/YerGymka",
      "via": "IP检索",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "光速",
@@ -1669,7 +1669,7 @@
      "epu": "https://play.hhuus.com/play/dwpjXXge",
      "via": "IP检索",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "金鹰",
@@ -2338,7 +2338,7 @@
      "epu": "https://play.hhuus.com/play/1aMnlvRb",
      "via": "IP检索",
      "ok": false,
-     "how": "ConnectTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "艾旦",
@@ -3361,6 +3361,92 @@
    "playable": false
   },
   {
+   "id": "猪猪侠之竞速小英雄",
+   "title": "猪猪侠之竞速小英雄第十一季",
+   "subtitle": "更新第24集",
+   "cover": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 5,
+   "eps": 109,
+   "refs": [
+    {
+     "site": "艾旦",
+     "id": "214999",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
+     "note": "更新第24集",
+     "ep": 109,
+     "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
+    },
+    {
+     "site": "火狐",
+     "id": "186105",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://hhmage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第22集",
+     "ep": 45,
+     "epu": "https://play.hhuus.com/play/aQWAPDqd",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "金鹰",
+     "id": "166124",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://image.jinyingimg.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第22集",
+     "ep": 45,
+     "epu": "https://hd.kuktxu.com/play/dPN6OBla",
+     "via": "IP检索"
+    },
+    {
+     "site": "光速",
+     "id": "226194",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://img.guangsuimage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第22集",
+     "ep": 45,
+     "epu": "https://v.gsuus.com/play/dNk7MzKe",
+     "via": "IP检索"
+    },
+    {
+     "site": "虎牙",
+     "id": "164267",
+     "name": "猪猪侠之竞速小英雄第十一季",
+     "pic": "https://image.jinyingimg.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
+     "note": "第22集",
+     "ep": 23,
+     "epu": "https://1080p.huyall.com/play/dPN6OBla/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "艾旦",
+    "id": "214999",
+    "name": "猪猪侠之竞速小英雄第十一季",
+    "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
+    "note": "更新第24集",
+    "ep": 109,
+    "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP403"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "宝宝巴士之神奇简笔画",
    "title": "宝宝巴士之神奇简笔画",
    "subtitle": "全55集",
@@ -3473,112 +3559,6 @@
    "playable": false
   },
   {
-   "id": "猪猪侠之竞速小英雄",
-   "title": "猪猪侠之竞速小英雄第十一季",
-   "subtitle": "更新至24集",
-   "cover": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 7,
-   "eps": 103,
-   "refs": [
-    {
-     "site": "艾旦",
-     "id": "214999",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-     "note": "更新至24集",
-     "ep": 103,
-     "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    },
-    {
-     "site": "火狐",
-     "id": "186105",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://hhmage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第22集",
-     "ep": 45,
-     "epu": "https://play.hhuus.com/play/aQWAPDqd",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectTimeout"
-    },
-    {
-     "site": "金鹰",
-     "id": "166124",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://image.jinyingimg.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第22集",
-     "ep": 45,
-     "epu": "https://hd.kuktxu.com/play/dPN6OBla",
-     "via": "IP检索"
-    },
-    {
-     "site": "光速",
-     "id": "226194",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://img.guangsuimage.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第22集",
-     "ep": 45,
-     "epu": "https://v.gsuus.com/play/dNk7MzKe",
-     "via": "IP检索"
-    },
-    {
-     "site": "无尽",
-     "id": "177150",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://pic.wujintupian.com/upload/vod/20261204-1/e5f043ea8edf48eab02176a7458cf8b3.jpg",
-     "note": "更新至24集",
-     "ep": 24,
-     "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "无尽2",
-     "id": "177150",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://pic.wujintupian.com/upload/vod/20261204-1/e5f043ea8edf48eab02176a7458cf8b3.jpg",
-     "note": "更新至24集",
-     "ep": 24,
-     "epu": "https://v8.ppqrrs.com/wjv8/202612/04/tBRWiz0pfp92/video/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "虎牙",
-     "id": "164267",
-     "name": "猪猪侠之竞速小英雄第十一季",
-     "pic": "https://image.jinyingimg.com/cover/64fb1f4ef22ee4a5071a63c9bddb1e2a.jpg",
-     "note": "第22集",
-     "ep": 23,
-     "epu": "https://1080p.huyall.com/play/dPN6OBla/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "艾旦",
-    "id": "214999",
-    "name": "猪猪侠之竞速小英雄第十一季",
-    "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-    "note": "更新至24集",
-    "ep": 103,
-    "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP403"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "萌鸡小队",
    "title": "萌鸡小队",
    "subtitle": "第52集",
@@ -3602,7 +3582,7 @@
      "epu": "https://v.gsuus.com/play/9avlp0Vd",
      "via": "IP检索",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "火狐",
@@ -3614,7 +3594,7 @@
      "epu": "https://play.hhuus.com/play/9b6p45ne",
      "via": "芒果官方",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "金鹰",
@@ -3647,7 +3627,7 @@
     "epu": "https://v.gsuus.com/play/9avlp0Vd",
     "via": "IP检索",
     "ok": false,
-    "how": "ReadTimeout"
+    "how": "ConnectionError"
    },
    "via": [
     "IP检索",
@@ -4285,7 +4265,7 @@
      "epu": "https://play.hhuus.com/play/BeXRjGkb",
      "via": "芒果官方",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "光速",
@@ -4297,7 +4277,7 @@
      "epu": "https://v.gsuus.com/play/zbq9PlDb",
      "via": "IP检索",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "量子",
@@ -4330,7 +4310,7 @@
     "epu": "https://play.hhuus.com/play/BeXRjGkb",
     "via": "芒果官方",
     "ok": false,
-    "how": "ReadTimeout"
+    "how": "ConnectionError"
    },
    "via": [
     "IP检索",
@@ -4374,7 +4354,7 @@
      "epu": "https://play.hhuus.com/play/egJ278jd",
      "via": "IP检索",
      "ok": false,
-     "how": "ConnectTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "金鹰",
@@ -4460,7 +4440,7 @@
      "epu": "https://play.hhuus.com/play/eVOP3z9a",
      "via": "IP检索",
      "ok": false,
-     "how": "ConnectTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "金鹰",
@@ -5510,7 +5490,7 @@
      "epu": "https://play.hhuus.com/play/Xe07Wx3d",
      "via": "芒果官方",
      "ok": false,
-     "how": "ConnectTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "非凡",
@@ -5686,7 +5666,7 @@
      "epu": "https://play.hhuus.com/play/Pdy1r7wd",
      "via": "芒果官方",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "火狐",
@@ -5751,7 +5731,7 @@
     "epu": "https://play.hhuus.com/play/Pdy1r7wd",
     "via": "芒果官方",
     "ok": false,
-    "how": "ReadTimeout"
+    "how": "ConnectionError"
    },
    "via": [
     "IP检索",
@@ -6712,7 +6692,7 @@
      "epu": "https://play.hhuus.com/play/e7310Rye",
      "via": "IP检索",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "金鹰",
@@ -6787,7 +6767,7 @@
      "epu": "https://v.gsuus.com/play/Qe1D8njd",
      "via": "IP检索",
      "ok": false,
-     "how": "ConnectTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "火狐",
@@ -6799,7 +6779,7 @@
      "epu": "https://play.hhuus.com/play/Rb4JXWke",
      "via": "IP检索",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "金鹰",
@@ -6832,7 +6812,7 @@
     "epu": "https://v.gsuus.com/play/Qe1D8njd",
     "via": "IP检索",
     "ok": false,
-    "how": "ConnectTimeout"
+    "how": "ConnectionError"
    },
    "via": [
     "IP检索"
@@ -7877,7 +7857,7 @@
      "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
      "via": "IP检索",
      "ok": false,
-     "how": "播放页无m3u8"
+     "how": "HTTP401"
     },
     {
      "site": "量子",
@@ -7912,7 +7892,7 @@
     "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
     "via": "IP检索",
     "ok": false,
-    "how": "播放页无m3u8"
+    "how": "HTTP401"
    },
    "via": [
     "IP检索"
@@ -9125,7 +9105,7 @@
      "epu": "https://play.hhuus.com/play/bo2vY4ja/index.m3u8",
      "via": "芒果官方",
      "ok": false,
-     "how": "ReadTimeout"
+     "how": "ConnectionError"
     },
     {
      "site": "非凡",
@@ -9200,7 +9180,7 @@
     "epu": "https://play.hhuus.com/play/bo2vY4ja/index.m3u8",
     "via": "芒果官方",
     "ok": false,
-    "how": "ReadTimeout"
+    "how": "ConnectionError"
    },
    "via": [
     "IP检索",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 03:35",
+ "updated": "2026-12-14 13:42",
  "total": 171,
  "ok": 24,
  "weak": 147,
@@ -15,18 +15,7 @@
    "ok": 0,
    "bad": 48,
    "how": {
-    "ConnectTimeout": 7,
-    "ReadTimeout": 9,
-    "ConnectionError": 32
-   }
-  },
-  "艾旦": {
-   "ok": 0,
-   "bad": 15,
-   "how": {
-    "HTTP403": 11,
-    "HTTP404": 2,
-    "播放页无m3u8": 2
+    "ConnectionError": 48
    }
   },
   "非凡": {
@@ -34,6 +23,16 @@
    "bad": 14,
    "how": {
     "HTTP403": 14
+   }
+  },
+  "艾旦": {
+   "ok": 0,
+   "bad": 15,
+   "how": {
+    "HTTP404": 2,
+    "HTTP403": 11,
+    "HTTP401": 1,
+    "播放页无m3u8": 1
    }
   },
   "金鹰": {
@@ -48,9 +47,7 @@
    "ok": 0,
    "bad": 6,
    "how": {
-    "ReadTimeout": 2,
-    "ConnectTimeout": 1,
-    "ConnectionError": 3
+    "ConnectionError": 6
    }
   },
   "魔都": {
