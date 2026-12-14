@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "upstream": "gaotianliuyun/gao js.json",
  "sites_total": 298,
  "sites_usable": 294,
@@ -58,6 +58,7 @@
  "files": {
   "gao298.json": "独立配置，全局 spider，可用站",
   "gao298-full.json": "独立配置，298 站全保留",
-  "gao298-merge.json": "并入用，无全局 spider，csp 站自带 jar"
+  "gao298-merge.json": "并入用，无全局 spider，csp 站自带 jar",
+  "jar-manifest.json": "内置 jar 热更清单，App 每次比对 md5/bytes"
  }
 }
