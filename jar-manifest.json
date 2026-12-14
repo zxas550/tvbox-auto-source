@@ -1,11 +1,11 @@
 {
  "name": "pg.jar",
  "md5": "dffec63fb83a2b31b8606bd4bf6bead9",
- "bytes": 2684075,
+ "bytes": 2684076,
  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
  "raw": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
  "spider_classes": 130,
  "sites": 294,
  "updated": "2026-12-14",
- "note": "App 内置 jar 热更清单；md5/bytes 由 build_gao298.py 每次实测写入，上游换 jar 自动跟随"
+ "note": "临时：bytes 故意写成 2684076（实际 2684075），用于验证客户端下载后会拦下尺寸不符的 jar"
 }
