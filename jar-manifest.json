@@ -1,11 +1,11 @@
 {
  "name": "pg.jar",
- "md5": "41c87635d7592069884a5dafa12acabe",
- "bytes": 266777,
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
- "raw": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
+ "md5": "dffec63fb83a2b31b8606bd4bf6bead9",
+ "bytes": 2684075,
+ "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
+ "raw": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
  "spider_classes": 130,
  "sites": 294,
  "updated": "2026-12-14",
- "note": "临时：用 custom_spider.jar 验证客户端热更换成功路径，验证后立即改回 pg.jar"
+ "note": "App 启动/手动刷新时比对本地内置 pg.jar；网格不一致或字节数不对就下载新版覆盖，拿不到就继续用包内那份"
 }
