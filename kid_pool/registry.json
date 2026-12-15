@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 03:35",
+ "updated": "2026-12-15 13:23",
  "sources": [],
  "sites": [
   {
@@ -104,13 +104,13 @@
   "groups": []
  },
  "pool": {
-  "count": 171,
+  "count": 178,
   "categories": [
    {
     "key": "动画片",
     "name": "动画片",
-    "count": 39,
-    "ok": 8
+    "count": 44,
+    "ok": 7
    },
    {
     "key": "英语启蒙",
@@ -128,18 +128,18 @@
     "key": "益智启蒙",
     "name": "益智启蒙",
     "count": 65,
-    "ok": 10
+    "ok": 8
    },
    {
     "key": "车车世界",
     "name": "车车世界",
-    "count": 13,
+    "count": 14,
     "ok": 2
    },
    {
     "key": "动物",
     "name": "动物",
-    "count": 13,
+    "count": 14,
     "ok": 4
    },
    {
