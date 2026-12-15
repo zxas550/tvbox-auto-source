@@ -410,7 +410,418 @@
      "dead": false
     }
    }
+  },
+  {
+   "time": "2026-12-15 23:03",
+   "env": "CI runner 出口（非国内真机网络，仅作相对参考）",
+   "sites": {
+    "https://api.guangsuapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://hhzyapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "http://jinyingzy.com/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.hongniuzy2.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.mdzyapi.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://lzizy1.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://155api.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://caiji.moduapi.cc/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.xinlangapi.com/xinlangapi.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.ddapi.cc/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.lovedan.net/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://subocaiji.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://zhangqun19.serv00.net/cctv.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://apilj.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://lbapi9.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://dadiapi.com/apple_m3u8.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://bfzyapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "http://154.219.117.232:9981/jacloudapi.php/provide/vod": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.zuidapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://jyzyapi.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "http://ffzy.tv/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://cj.lziapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://xkykmovie.com/api/maccms": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://cj.lziapi.com/api.php/provide/vod/at/xml/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://api.juliang.live/api/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://apiyutu.com/api.php/provide/vod/": {
+     "grade": "B",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.wujinapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://ikunzyapi.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.wujinapi.net/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.apibdzy.com/api.php/provide/vod": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://suoniapi.com/api.php/provide/vod/at/xml/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://suoniapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://naixxzy.com/api.php/provide/vod/": {
+     "grade": "B",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://m3u8.apiyhzy.com/api.php/provide/vod/": {
+     "grade": "B",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "http://caiji.dyttzyapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.yyzy-tv.vip/inc/apijson.php": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.ukuapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://jszyapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.wujinapi.me/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.apibdzy.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://cj.ffzyapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.heiapi.cc/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://360zy.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.jingpinx.com/api.php/provide/vod/": {
+     "grade": "B",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://slapibf.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://aosikazy.com/api.php/provide/vod/": {
+     "grade": "B",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "http://www.afasu.com/api/xml.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://api.huosuapi.cc/api.php/provide/vod/": {
+     "grade": "B",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.msnii.com/api/xml.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://jkunzyapi.com/api.php/provide/vod/": {
+     "grade": "B",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.pgxdy.com/api/xml.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://www.kxgav.com/api/xml.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://91md.me/api.php/provide/vod/": {
+     "grade": "B",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://api.kuaifan.tv/api.php/provide/vod": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://www.xrbsp.com/api/xml.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "http://tyyszy.com/api.php/provide/vod": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.gdlsp.com/api/xml.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://api.yikanapi.com/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://caiji.naichaapi.com/inc/api.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://shayuapi.com/api.php/provide/vod/": {
+     "grade": "A",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://www.888dav.com/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://api.sexnguon.com/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://apittzy.com/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://mgzyz1.com/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://haiwaikan.com/api.php/provide/vod": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://caiji.dbzy5.com/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://leshiapi.com/api.php/provide/vod": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://api.maozyapi.com/inc/apijson_vod.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://api.wwzy.tv/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://523zyw.me/inc/apijson_vod.php": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://json02.heimuer.xyz/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://api.apilyzy.com/api.php/provide/vod/at/xml/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "https://mtzy.me/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "http://lbapiby.com/api.php/provide/vod/at/xml": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "http://sdzyapi.com/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://pg.fenwe078.cf/api.php/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    },
+    "http://ffzy5.tv/api.php/provide/vod/": {
+     "grade": "C",
+     "dead_streak": 0,
+     "dead": false
+    },
+    "https://ys.cxkjg.cn/api/provide/vod/": {
+     "grade": "D",
+     "dead_streak": 2,
+     "dead": false
+    }
+   }
   }
  ],
- "updated": "2026-12-14 23:07"
+ "updated": "2026-12-15 23:03"
 }
