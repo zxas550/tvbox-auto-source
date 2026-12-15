@@ -1,8 +1,8 @@
 {
- "更新时间": "2026/12/15 11:27:38",
+ "更新时间": "2026/12/15 21:17:27",
  "镜像": false,
- "可用仓": 26,
- "剔除": 1,
+ "可用仓": 25,
+ "剔除": 2,
  "明细": [
   {
    "name": "智库·高天298全量(路径已修复 294站)",
@@ -98,9 +98,9 @@
    "name": "宝盒接口",
    "url": "https://宝盒接口.top",
    "type": "单仓",
-   "sites": 77,
+   "sites": 70,
    "urls": 0,
-   "lives": 5,
+   "lives": 1,
    "source": "iface20260818",
    "origin": "https://宝盒接口.top"
   },
@@ -253,16 +253,6 @@
    "lives": 16,
    "source": "backup",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
-  },
-  {
-   "name": "高天 js 代理",
-   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "type": "单仓",
-   "sites": 298,
-   "urls": 0,
-   "lives": 2,
-   "source": "cloud-20261209",
-   "origin": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
