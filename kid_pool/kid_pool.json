@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16 12:42",
- "count": 168,
+ "updated": "2026-12-17 02:42",
+ "count": 171,
  "categories": [
   {
    "key": "动画片",
    "name": "动画片",
    "count": 39,
-   "ok": 7
+   "ok": 8
   },
   {
    "key": "英语启蒙",
@@ -24,7 +24,7 @@
    "key": "益智启蒙",
    "name": "益智启蒙",
    "count": 65,
-   "ok": 10
+   "ok": 9
   },
   {
    "key": "车车世界",
@@ -37,6 +37,12 @@
    "name": "动物",
    "count": 13,
    "ok": 4
+  },
+  {
+   "key": "恐龙",
+   "name": "恐龙",
+   "count": 5,
+   "ok": 0
   },
   {
    "key": "动画电影",
@@ -72,7 +78,7 @@
    "key": "安全课堂",
    "name": "安全课堂",
    "count": 3,
-   "ok": 1
+   "ok": 0
   }
  ],
  "items": [
@@ -759,6 +765,72 @@
    "playable": true
   },
   {
+   "id": "超级飞侠之奇芯宝藏2",
+   "title": "超级飞侠之奇芯宝藏2",
+   "subtitle": "更新第20集",
+   "cover": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 3,
+   "eps": 115,
+   "refs": [
+    {
+     "site": "魔都",
+     "id": "91676",
+     "name": "超级飞侠之奇芯宝藏2",
+     "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
+     "note": "全20集",
+     "ep": 21,
+     "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
+     "via": "IP检索",
+     "ok": true,
+     "how": "直链m3u8"
+    },
+    {
+     "site": "艾旦",
+     "id": "209710",
+     "name": "超级飞侠之奇芯宝藏2",
+     "pic": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
+     "note": "更新第20集",
+     "ep": 115,
+     "epu": "https://v7.ppqrrs.com/wjv7/202610/23/0mfKMjmSQT97/video/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
+    },
+    {
+     "site": "魔都2",
+     "id": "91676",
+     "name": "超级飞侠之奇芯宝藏2",
+     "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
+     "note": "全20集",
+     "ep": 21,
+     "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "魔都",
+    "id": "91676",
+    "name": "超级飞侠之奇芯宝藏2",
+    "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
+    "note": "全20集",
+    "ep": 21,
+    "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
+    "via": "IP检索",
+    "ok": true,
+    "how": "直链m3u8"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 1,
+   "playable": true
+  },
+  {
    "id": "熊出没之神奇宝物",
    "title": "熊出没之神奇宝物第二季",
    "subtitle": "第52集已完结",
@@ -1197,51 +1269,6 @@
     "note": "全26集",
     "ep": 26,
     "epu": "https://mujizybf08.com/videos/202606/22/6a3949227075ef9d4cf59f9a/5a3220/index.m3u8",
-    "via": "芒果官方",
-    "ok": true,
-    "how": "直链m3u8"
-   },
-   "via": [
-    "芒果官方"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "皮皮鲁安全特工队",
-   "title": "皮皮鲁安全特工队 第二季",
-   "subtitle": "全26集",
-   "cover": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
-   "tags": [
-    "益智启蒙",
-    "安全课堂"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 1,
-   "eps": 26,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "135457",
-     "name": "皮皮鲁安全特工队 第二季",
-     "pic": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
-     "note": "全26集",
-     "ep": 26,
-     "epu": "https://hn.bfvvs.com/play/penxoX5b/index.m3u8",
-     "via": "芒果官方",
-     "ok": true,
-     "how": "直链m3u8"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "135457",
-    "name": "皮皮鲁安全特工队 第二季",
-    "pic": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
-    "note": "全26集",
-    "ep": 26,
-    "epu": "https://hn.bfvvs.com/play/penxoX5b/index.m3u8",
     "via": "芒果官方",
     "ok": true,
     "how": "直链m3u8"
@@ -1946,7 +1973,7 @@
    ],
    "lang": "zh",
    "age": "3-8",
-   "sites": 3,
+   "sites": 2,
    "eps": 358,
    "refs": [
     {
@@ -1962,18 +1989,6 @@
      "how": "HTTP404"
     },
     {
-     "site": "量子",
-     "id": "159084",
-     "name": "熊出没之神奇宝物2",
-     "pic": "https://p.lzp261211.com/upload/vod/20261001-1/6dcb35960cf69f79d179c88b7be129ea.webp",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.lzcdn31.com/share/e58478453181d060df81288ac2012452",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
      "site": "非凡",
      "id": "99587",
      "name": "熊出没之神奇宝物2",
@@ -1981,7 +1996,9 @@
      "note": "已完结",
      "ep": 103,
      "epu": "https://vip.ffzy-plays.com/share/adb2cd57d12c840f15e2c9bca0215ed3",
-     "via": "IP检索"
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
     }
    ],
    "best": {
@@ -3312,27 +3329,15 @@
    "id": "喜羊羊与灰太狼之破界山海诀",
    "title": "喜羊羊与灰太狼之破界山海诀",
    "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20260710-1/5afd15901210b51e8799c3131e376e9a.webp",
+   "cover": "https://web.feifeiacc.vip/upload/vod/20260710-1/9d1ab75905b218cd7b49cd581c53c3fe.jpg",
    "tags": [
     "动画片"
    ],
    "lang": "zh",
    "age": "3-8",
-   "sites": 2,
+   "sites": 1,
    "eps": 119,
    "refs": [
-    {
-     "site": "量子",
-     "id": "145230",
-     "name": "喜羊羊与灰太狼之破界山海诀",
-     "pic": "https://p.lzp261211.com/upload/vod/20260710-1/5afd15901210b51e8799c3131e376e9a.webp",
-     "note": "已完结",
-     "ep": 119,
-     "epu": "https://v.lzcdn31.com/share/451ae86722d26a608c2e174b2b2773f1",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
     {
      "site": "非凡",
      "id": "98592",
@@ -3347,89 +3352,13 @@
     }
    ],
    "best": {
-    "site": "量子",
-    "id": "145230",
+    "site": "非凡",
+    "id": "98592",
     "name": "喜羊羊与灰太狼之破界山海诀",
-    "pic": "https://p.lzp261211.com/upload/vod/20260710-1/5afd15901210b51e8799c3131e376e9a.webp",
+    "pic": "https://web.feifeiacc.vip/upload/vod/20260710-1/9d1ab75905b218cd7b49cd581c53c3fe.jpg",
     "note": "已完结",
     "ep": 119,
-    "epu": "https://v.lzcdn31.com/share/451ae86722d26a608c2e174b2b2773f1",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "超级飞侠之奇芯宝藏2",
-   "title": "超级飞侠之奇芯宝藏2",
-   "subtitle": "更新第20集",
-   "cover": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 4,
-   "eps": 115,
-   "refs": [
-    {
-     "site": "艾旦",
-     "id": "209710",
-     "name": "超级飞侠之奇芯宝藏2",
-     "pic": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
-     "note": "更新第20集",
-     "ep": 115,
-     "epu": "https://v7.ppqrrs.com/wjv7/202610/23/0mfKMjmSQT97/video/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    },
-    {
-     "site": "量子",
-     "id": "163337",
-     "name": "超级飞侠之奇芯宝藏2",
-     "pic": "https://p.lzp261211.com/upload/vod/20261024-1/4481b2773151ecef1199e3da196e97a2.webp",
-     "note": "已完结",
-     "ep": 39,
-     "epu": "https://v.lzcdn31.com/share/602992b005a0329f3a6d05e27475a79f",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "魔都",
-     "id": "91676",
-     "name": "超级飞侠之奇芯宝藏2",
-     "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
-     "note": "全20集",
-     "ep": 21,
-     "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "魔都2",
-     "id": "91676",
-     "name": "超级飞侠之奇芯宝藏2",
-     "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
-     "note": "全20集",
-     "ep": 21,
-     "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "艾旦",
-    "id": "209710",
-    "name": "超级飞侠之奇芯宝藏2",
-    "pic": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
-    "note": "更新第20集",
-    "ep": 115,
-    "epu": "https://v7.ppqrrs.com/wjv7/202610/23/0mfKMjmSQT97/video/index.m3u8",
+    "epu": "https://vip.ffzy-plays.com/share/c7b86021bc60e4fa90a836c2005c4247",
     "via": "IP检索",
     "ok": false,
     "how": "HTTP403"
@@ -4143,6 +4072,94 @@
    },
    "via": [
     "关键词[少儿]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "恐龙宝贝之失落的文明",
+   "title": "恐龙宝贝之失落的文明",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
+   "tags": [
+    "恐龙"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 103,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "87443",
+     "name": "恐龙宝贝之失落的文明",
+     "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/76033d11df25bb5c050fea077e1b02b6",
+     "via": "关键词[恐龙]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "87443",
+    "name": "恐龙宝贝之失落的文明",
+    "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
+    "note": "已完结",
+    "ep": 103,
+    "epu": "https://v.cdnlz19.com/share/76033d11df25bb5c050fea077e1b02b6",
+    "via": "关键词[恐龙]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[恐龙]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "恐龙宝贝之龙神勇士3",
+   "title": "恐龙宝贝之龙神勇士3",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20240131-1/0600835bb83ec33b67592d75d0e19d06.jpg",
+   "tags": [
+    "恐龙"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 103,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "81921",
+     "name": "恐龙宝贝之龙神勇士3",
+     "pic": "https://p.lzp261211.com/upload/vod/20240131-1/0600835bb83ec33b67592d75d0e19d06.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.cdnlz17.com/share/2abc24fbddeb5ccc6b22d37b4a331500",
+     "via": "关键词[恐龙]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "81921",
+    "name": "恐龙宝贝之龙神勇士3",
+    "pic": "https://p.lzp261211.com/upload/vod/20240131-1/0600835bb83ec33b67592d75d0e19d06.jpg",
+    "note": "已完结",
+    "ep": 103,
+    "epu": "https://v.cdnlz17.com/share/2abc24fbddeb5ccc6b22d37b4a331500",
+    "via": "关键词[恐龙]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[恐龙]+class"
    ],
    "sites_ok": 0,
    "playable": false
@@ -5796,16 +5813,6 @@
      "via": "芒果官方",
      "ok": false,
      "how": "HTTP404"
-    },
-    {
-     "site": "量子",
-     "id": "150634",
-     "name": "小猪佩奇第十二季国语",
-     "pic": "https://p.lzp261211.com/upload/vod/20260807-1/71f0ae9cabe81e7070d0ceb3aa6937cf.webp",
-     "note": "已完结",
-     "ep": 51,
-     "epu": "https://v.lzcdn31.com/share/5f0ad4db43d8723d18169b2e4817a160",
-     "via": "IP检索"
     }
    ],
    "best": {
@@ -5821,7 +5828,6 @@
     "how": "HTTP404"
    },
    "via": [
-    "IP检索",
     "芒果官方"
    ],
    "sites_ok": 0,
@@ -7807,6 +7813,51 @@
    "playable": false
   },
   {
+   "id": "皮皮鲁安全特工队",
+   "title": "皮皮鲁安全特工队 第二季",
+   "subtitle": "全26集",
+   "cover": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
+   "tags": [
+    "益智启蒙",
+    "安全课堂"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 1,
+   "eps": 26,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "135457",
+     "name": "皮皮鲁安全特工队 第二季",
+     "pic": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
+     "note": "全26集",
+     "ep": 26,
+     "epu": "https://hn.bfvvs.com/play/penxoX5b/index.m3u8",
+     "via": "芒果官方",
+     "ok": false,
+     "how": "ReadTimeout"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "135457",
+    "name": "皮皮鲁安全特工队 第二季",
+    "pic": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
+    "note": "全26集",
+    "ep": 26,
+    "epu": "https://hn.bfvvs.com/play/penxoX5b/index.m3u8",
+    "via": "芒果官方",
+    "ok": false,
+    "how": "ReadTimeout"
+   },
+   "via": [
+    "芒果官方"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "daveandavanurseryrhymesandkidssongsseason1歌曲",
    "title": "Dave and Ava Nursery Rhymes and Kids Songs Season 1 歌曲第一季",
    "subtitle": "",
@@ -8908,16 +8959,6 @@
      "how": "HTTP404"
     },
     {
-     "site": "量子",
-     "id": "156936",
-     "name": "汪汪队立大功大电影3：勇闯恐龙岛",
-     "pic": "https://p.lzp261211.com/upload/vod/20260911-1/cf8b776c8b302505d19b36ed64c8b683.webp",
-     "note": "HD",
-     "ep": 1,
-     "epu": "https://v.lfthirtytwo.com/20260911/10417_839f4ac3/index.m3u8",
-     "via": "IP检索"
-    },
-    {
      "site": "非凡",
      "id": "98983",
      "name": "汪汪队立大功大电影3：勇闯恐龙岛",
@@ -9456,6 +9497,50 @@
    },
    "via": [
     "关键词[童话]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "小恐龙的漫画宇宙",
+   "title": "小恐龙的漫画宇宙",
+   "subtitle": "HD",
+   "cover": "https://p.lzp261211.com/upload/vod/20251013-1/5fc6882452d97bfd0060d9d04d295d2e.jpg",
+   "tags": [
+    "恐龙"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 1,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "113284",
+     "name": "小恐龙的漫画宇宙",
+     "pic": "https://p.lzp261211.com/upload/vod/20251013-1/5fc6882452d97bfd0060d9d04d295d2e.jpg",
+     "note": "HD",
+     "ep": 1,
+     "epu": "https://v.lzcdn27.com/20251013/1765_ea1cd7ab/index.m3u8",
+     "via": "关键词[恐龙]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "113284",
+    "name": "小恐龙的漫画宇宙",
+    "pic": "https://p.lzp261211.com/upload/vod/20251013-1/5fc6882452d97bfd0060d9d04d295d2e.jpg",
+    "note": "HD",
+    "ep": 1,
+    "epu": "https://v.lzcdn27.com/20251013/1765_ea1cd7ab/index.m3u8",
+    "via": "关键词[恐龙]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[恐龙]+class"
    ],
    "sites_ok": 0,
    "playable": false
