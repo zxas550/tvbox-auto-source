@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 02:42",
- "count": 171,
+ "updated": "2026-12-17 12:37",
+ "count": 168,
  "categories": [
   {
    "key": "动画片",
@@ -24,7 +24,7 @@
    "key": "益智启蒙",
    "name": "益智启蒙",
    "count": 65,
-   "ok": 9
+   "ok": 10
   },
   {
    "key": "车车世界",
@@ -37,12 +37,6 @@
    "name": "动物",
    "count": 13,
    "ok": 4
-  },
-  {
-   "key": "恐龙",
-   "name": "恐龙",
-   "count": 5,
-   "ok": 0
   },
   {
    "key": "动画电影",
@@ -78,7 +72,7 @@
    "key": "安全课堂",
    "name": "安全课堂",
    "count": 3,
-   "ok": 0
+   "ok": 1
   }
  ],
  "items": [
@@ -1269,6 +1263,51 @@
     "note": "全26集",
     "ep": 26,
     "epu": "https://mujizybf08.com/videos/202606/22/6a3949227075ef9d4cf59f9a/5a3220/index.m3u8",
+    "via": "芒果官方",
+    "ok": true,
+    "how": "直链m3u8"
+   },
+   "via": [
+    "芒果官方"
+   ],
+   "sites_ok": 1,
+   "playable": true
+  },
+  {
+   "id": "皮皮鲁安全特工队",
+   "title": "皮皮鲁安全特工队 第二季",
+   "subtitle": "全26集",
+   "cover": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
+   "tags": [
+    "益智启蒙",
+    "安全课堂"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 1,
+   "eps": 26,
+   "refs": [
+    {
+     "site": "创享",
+     "id": "135457",
+     "name": "皮皮鲁安全特工队 第二季",
+     "pic": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
+     "note": "全26集",
+     "ep": 26,
+     "epu": "https://hn.bfvvs.com/play/penxoX5b/index.m3u8",
+     "via": "芒果官方",
+     "ok": true,
+     "how": "直链m3u8"
+    }
+   ],
+   "best": {
+    "site": "创享",
+    "id": "135457",
+    "name": "皮皮鲁安全特工队 第二季",
+    "pic": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
+    "note": "全26集",
+    "ep": 26,
+    "epu": "https://hn.bfvvs.com/play/penxoX5b/index.m3u8",
     "via": "芒果官方",
     "ok": true,
     "how": "直链m3u8"
@@ -2873,36 +2912,36 @@
   },
   {
    "id": "雪王来了",
-   "title": "雪王来了！",
-   "subtitle": "更新至第37集",
-   "cover": "https://ddmf.net/upload/vod/20260821-1/70eee9cc75d42e8b4f3188b30bf0955a.jpg",
+   "title": "雪王来了",
+   "subtitle": "更新第38集",
+   "cover": "https://ddmf.net/upload/vod/20260821-1/5a170cb436adef21fa9c26d5c58d5892.png",
    "tags": [
     "动画片"
    ],
    "lang": "zh",
    "age": "3-8",
    "sites": 6,
-   "eps": 144,
+   "eps": 149,
    "refs": [
     {
      "site": "艾旦",
-     "id": "201487",
-     "name": "雪王来了！",
-     "pic": "https://ddmf.net/upload/vod/20260821-1/70eee9cc75d42e8b4f3188b30bf0955a.jpg",
-     "note": "更新至第37集",
-     "ep": 144,
-     "epu": "https://v.lzcdn31.com/20260821/10289_f453e790/index.m3u8",
+     "id": "201470",
+     "name": "雪王来了",
+     "pic": "https://ddmf.net/upload/vod/20260821-1/5a170cb436adef21fa9c26d5c58d5892.png",
+     "note": "更新第38集",
+     "ep": 149,
+     "epu": "https://v3.ppqrrs.com/wjv3/202608/21/zdvH2t6KY597/video/index.m3u8",
      "via": "IP检索",
      "ok": false,
-     "how": "HTTP404"
+     "how": "HTTP403"
     },
     {
      "site": "量子",
      "id": "153232",
      "name": "雪王来了！",
      "pic": "https://p.lzp261211.com/upload/vod/20260821-1/cf48810c6c966b5d4718f776af840559.jpg",
-     "note": "更新至第37集",
-     "ep": 73,
+     "note": "更新至第38集",
+     "ep": 75,
      "epu": "https://v.lzcdn31.com/share/85dca1d270f7f9aef00c9d372f114482",
      "via": "IP检索",
      "ok": false,
@@ -2913,8 +2952,8 @@
      "id": "176381",
      "name": "雪王来了！",
      "pic": "https://hhmage.com/cover/feabaad0fa2e8df89c5180532cb7ff35.jpg",
-     "note": "第36集",
-     "ep": 71,
+     "note": "第38集",
+     "ep": 75,
      "epu": "https://play.hhuus.com/play/dR61BAqd",
      "via": "IP检索"
     },
@@ -2923,8 +2962,8 @@
      "id": "156416",
      "name": "雪王来了！",
      "pic": "https://image.jinyingimg.com/cover/feabaad0fa2e8df89c5180532cb7ff35.jpg",
-     "note": "第36集",
-     "ep": 71,
+     "note": "第38集",
+     "ep": 75,
      "epu": "https://hd.kuktxu.com/play/aQW7Lzld",
      "via": "IP检索"
     },
@@ -2933,8 +2972,8 @@
      "id": "216461",
      "name": "雪王来了！",
      "pic": "https://img.guangsuimage.com/cover/feabaad0fa2e8df89c5180532cb7ff35.jpg",
-     "note": "第36集",
-     "ep": 71,
+     "note": "第38集",
+     "ep": 75,
      "epu": "https://v.gsuus.com/play/aOY89xpd",
      "via": "IP检索"
     },
@@ -2942,24 +2981,24 @@
      "site": "虎牙",
      "id": "154567",
      "name": "雪王来了！",
-     "pic": "https://image.huyajs.com/cover/feabaad0fa2e8df89c5180532cb7ff35.jpg",
-     "note": "第36集",
-     "ep": 36,
+     "pic": "https://image.jinyingimg.com/cover/feabaad0fa2e8df89c5180532cb7ff35.jpg",
+     "note": "第38集",
+     "ep": 38,
      "epu": "https://1080p.huyall.com/play/aQW7Lzld/index.m3u8",
      "via": "IP检索"
     }
    ],
    "best": {
     "site": "艾旦",
-    "id": "201487",
-    "name": "雪王来了！",
-    "pic": "https://ddmf.net/upload/vod/20260821-1/70eee9cc75d42e8b4f3188b30bf0955a.jpg",
-    "note": "更新至第37集",
-    "ep": 144,
-    "epu": "https://v.lzcdn31.com/20260821/10289_f453e790/index.m3u8",
+    "id": "201470",
+    "name": "雪王来了",
+    "pic": "https://ddmf.net/upload/vod/20260821-1/5a170cb436adef21fa9c26d5c58d5892.png",
+    "note": "更新第38集",
+    "ep": 149,
+    "epu": "https://v3.ppqrrs.com/wjv3/202608/21/zdvH2t6KY597/video/index.m3u8",
     "via": "IP检索",
     "ok": false,
-    "how": "HTTP404"
+    "how": "HTTP403"
    },
    "via": [
     "IP检索"
@@ -3242,7 +3281,7 @@
   {
    "id": "猪猪侠之竞速小英雄",
    "title": "猪猪侠之竞速小英雄第十一季",
-   "subtitle": "更新第26集",
+   "subtitle": "第26集已完结",
    "cover": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
    "tags": [
     "动画片"
@@ -3257,7 +3296,7 @@
      "id": "214999",
      "name": "猪猪侠之竞速小英雄第十一季",
      "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-     "note": "更新第26集",
+     "note": "第26集已完结",
      "ep": 121,
      "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
      "via": "IP检索",
@@ -3312,7 +3351,7 @@
     "id": "214999",
     "name": "猪猪侠之竞速小英雄第十一季",
     "pic": "https://ddmf.net/upload/vod/20261204-1/c85556b2754eab74ea15f19c8cdfdfce.jpg",
-    "note": "更新第26集",
+    "note": "第26集已完结",
     "ep": 121,
     "epu": "https://v15.yaaabc.com/yyv15/202612/04/mhKZ6F4CLH23/video/index.m3u8",
     "via": "IP检索",
@@ -4072,94 +4111,6 @@
    },
    "via": [
     "关键词[少儿]+class"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "恐龙宝贝之失落的文明",
-   "title": "恐龙宝贝之失落的文明",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
-   "tags": [
-    "恐龙"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 103,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "87443",
-     "name": "恐龙宝贝之失落的文明",
-     "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/76033d11df25bb5c050fea077e1b02b6",
-     "via": "关键词[恐龙]+class",
-     "ok": false,
-     "how": "HTTP404"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "87443",
-    "name": "恐龙宝贝之失落的文明",
-    "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
-    "note": "已完结",
-    "ep": 103,
-    "epu": "https://v.cdnlz19.com/share/76033d11df25bb5c050fea077e1b02b6",
-    "via": "关键词[恐龙]+class",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "关键词[恐龙]+class"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "恐龙宝贝之龙神勇士3",
-   "title": "恐龙宝贝之龙神勇士3",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20240131-1/0600835bb83ec33b67592d75d0e19d06.jpg",
-   "tags": [
-    "恐龙"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 103,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "81921",
-     "name": "恐龙宝贝之龙神勇士3",
-     "pic": "https://p.lzp261211.com/upload/vod/20240131-1/0600835bb83ec33b67592d75d0e19d06.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.cdnlz17.com/share/2abc24fbddeb5ccc6b22d37b4a331500",
-     "via": "关键词[恐龙]+class",
-     "ok": false,
-     "how": "HTTP404"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "81921",
-    "name": "恐龙宝贝之龙神勇士3",
-    "pic": "https://p.lzp261211.com/upload/vod/20240131-1/0600835bb83ec33b67592d75d0e19d06.jpg",
-    "note": "已完结",
-    "ep": 103,
-    "epu": "https://v.cdnlz17.com/share/2abc24fbddeb5ccc6b22d37b4a331500",
-    "via": "关键词[恐龙]+class",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "关键词[恐龙]+class"
    ],
    "sites_ok": 0,
    "playable": false
@@ -7813,51 +7764,6 @@
    "playable": false
   },
   {
-   "id": "皮皮鲁安全特工队",
-   "title": "皮皮鲁安全特工队 第二季",
-   "subtitle": "全26集",
-   "cover": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
-   "tags": [
-    "益智启蒙",
-    "安全课堂"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 1,
-   "eps": 26,
-   "refs": [
-    {
-     "site": "创享",
-     "id": "135457",
-     "name": "皮皮鲁安全特工队 第二季",
-     "pic": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
-     "note": "全26集",
-     "ep": 26,
-     "epu": "https://hn.bfvvs.com/play/penxoX5b/index.m3u8",
-     "via": "芒果官方",
-     "ok": false,
-     "how": "ReadTimeout"
-    }
-   ],
-   "best": {
-    "site": "创享",
-    "id": "135457",
-    "name": "皮皮鲁安全特工队 第二季",
-    "pic": "https://3img.hitv.com/preview/sp_images/2021/01/28/20210128104543791.jpg",
-    "note": "全26集",
-    "ep": 26,
-    "epu": "https://hn.bfvvs.com/play/penxoX5b/index.m3u8",
-    "via": "芒果官方",
-    "ok": false,
-    "how": "ReadTimeout"
-   },
-   "via": [
-    "芒果官方"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "daveandavanurseryrhymesandkidssongsseason1歌曲",
    "title": "Dave and Ava Nursery Rhymes and Kids Songs Season 1 歌曲第一季",
    "subtitle": "",
@@ -9497,50 +9403,6 @@
    },
    "via": [
     "关键词[童话]+class"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "小恐龙的漫画宇宙",
-   "title": "小恐龙的漫画宇宙",
-   "subtitle": "HD",
-   "cover": "https://p.lzp261211.com/upload/vod/20251013-1/5fc6882452d97bfd0060d9d04d295d2e.jpg",
-   "tags": [
-    "恐龙"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 1,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "113284",
-     "name": "小恐龙的漫画宇宙",
-     "pic": "https://p.lzp261211.com/upload/vod/20251013-1/5fc6882452d97bfd0060d9d04d295d2e.jpg",
-     "note": "HD",
-     "ep": 1,
-     "epu": "https://v.lzcdn27.com/20251013/1765_ea1cd7ab/index.m3u8",
-     "via": "关键词[恐龙]+class",
-     "ok": false,
-     "how": "HTTP404"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "113284",
-    "name": "小恐龙的漫画宇宙",
-    "pic": "https://p.lzp261211.com/upload/vod/20251013-1/5fc6882452d97bfd0060d9d04d295d2e.jpg",
-    "note": "HD",
-    "ep": 1,
-    "epu": "https://v.lzcdn27.com/20251013/1765_ea1cd7ab/index.m3u8",
-    "via": "关键词[恐龙]+class",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "关键词[恐龙]+class"
    ],
    "sites_ok": 0,
    "playable": false
