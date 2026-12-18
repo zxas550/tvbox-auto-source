@@ -1,5 +1,5 @@
 {
- "更新时间": "2026/12/17 20:30:28",
+ "更新时间": "2026/12/18 10:33:29",
  "镜像": false,
  "可用仓": 26,
  "剔除": 1,
@@ -18,7 +18,7 @@
    "name": "QIST 综合",
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
    "type": "单仓",
-   "sites": 152,
+   "sites": 153,
    "urls": 0,
    "lives": 5,
    "source": "public",
