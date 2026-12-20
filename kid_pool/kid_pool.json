@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19 12:33",
+ "updated": "2026-12-20 02:36",
  "count": 168,
  "categories": [
   {
    "key": "动画片",
    "name": "动画片",
    "count": 39,
-   "ok": 8
+   "ok": 7
   },
   {
    "key": "英语启蒙",
@@ -751,72 +751,6 @@
     "via": "IP检索",
     "ok": true,
     "how": "播放页解析"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "超级飞侠之奇芯宝藏2",
-   "title": "超级飞侠之奇芯宝藏2",
-   "subtitle": "更新第20集",
-   "cover": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 3,
-   "eps": 115,
-   "refs": [
-    {
-     "site": "魔都",
-     "id": "91676",
-     "name": "超级飞侠之奇芯宝藏2",
-     "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
-     "note": "全20集",
-     "ep": 21,
-     "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
-     "via": "IP检索",
-     "ok": true,
-     "how": "直链m3u8"
-    },
-    {
-     "site": "艾旦",
-     "id": "209710",
-     "name": "超级飞侠之奇芯宝藏2",
-     "pic": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
-     "note": "更新第20集",
-     "ep": 115,
-     "epu": "https://v7.ppqrrs.com/wjv7/202610/23/0mfKMjmSQT97/video/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    },
-    {
-     "site": "魔都2",
-     "id": "91676",
-     "name": "超级飞侠之奇芯宝藏2",
-     "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
-     "note": "全20集",
-     "ep": 21,
-     "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "魔都",
-    "id": "91676",
-    "name": "超级飞侠之奇芯宝藏2",
-    "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
-    "note": "全20集",
-    "ep": 21,
-    "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
-    "via": "IP检索",
-    "ok": true,
-    "how": "直链m3u8"
    },
    "via": [
     "IP检索"
@@ -2012,7 +1946,7 @@
    ],
    "lang": "zh",
    "age": "3-8",
-   "sites": 2,
+   "sites": 3,
    "eps": 358,
    "refs": [
     {
@@ -2028,6 +1962,18 @@
      "how": "HTTP404"
     },
     {
+     "site": "量子",
+     "id": "159084",
+     "name": "熊出没之神奇宝物2",
+     "pic": "https://p.lzp261211.com/upload/vod/20261001-1/6dcb35960cf69f79d179c88b7be129ea.webp",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.lzcdn31.com/share/e58478453181d060df81288ac2012452",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
      "site": "非凡",
      "id": "99587",
      "name": "熊出没之神奇宝物2",
@@ -2035,9 +1981,7 @@
      "note": "已完结",
      "ep": 103,
      "epu": "https://vip.ffzy-plays.com/share/adb2cd57d12c840f15e2c9bca0215ed3",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
+     "via": "IP检索"
     }
    ],
    "best": {
@@ -2512,7 +2456,7 @@
    "lang": "zh",
    "age": "3-8",
    "sites": 1,
-   "eps": 200,
+   "eps": 201,
    "refs": [
     {
      "site": "艾旦",
@@ -2520,7 +2464,7 @@
      "name": "提欧奥特曼",
      "pic": "https://ddmf.net/upload/vod/20260704-1/afc2615c2b968b10ffdbb8f87598cd41.jpg",
      "note": "第22集",
-     "ep": 200,
+     "ep": 201,
      "epu": "https://v10.ppqrrs.com/wjv10/202607/15/qtFQ8ppM7B94/video/index.m3u8",
      "via": "IP检索",
      "ok": false,
@@ -2533,7 +2477,7 @@
     "name": "提欧奥特曼",
     "pic": "https://ddmf.net/upload/vod/20260704-1/afc2615c2b968b10ffdbb8f87598cd41.jpg",
     "note": "第22集",
-    "ep": 200,
+    "ep": 201,
     "epu": "https://v10.ppqrrs.com/wjv10/202607/15/qtFQ8ppM7B94/video/index.m3u8",
     "via": "IP检索",
     "ok": false,
@@ -3413,6 +3357,82 @@
     "via": "IP检索",
     "ok": false,
     "how": "HTTP404"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "超级飞侠之奇芯宝藏2",
+   "title": "超级飞侠之奇芯宝藏2",
+   "subtitle": "更新第20集",
+   "cover": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 4,
+   "eps": 115,
+   "refs": [
+    {
+     "site": "艾旦",
+     "id": "209710",
+     "name": "超级飞侠之奇芯宝藏2",
+     "pic": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
+     "note": "更新第20集",
+     "ep": 115,
+     "epu": "https://v7.ppqrrs.com/wjv7/202610/23/0mfKMjmSQT97/video/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
+    },
+    {
+     "site": "量子",
+     "id": "163337",
+     "name": "超级飞侠之奇芯宝藏2",
+     "pic": "https://p.lzp261211.com/upload/vod/20261024-1/4481b2773151ecef1199e3da196e97a2.webp",
+     "note": "已完结",
+     "ep": 39,
+     "epu": "https://v.lzcdn31.com/share/602992b005a0329f3a6d05e27475a79f",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "魔都",
+     "id": "91676",
+     "name": "超级飞侠之奇芯宝藏2",
+     "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
+     "note": "全20集",
+     "ep": 21,
+     "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "魔都2",
+     "id": "91676",
+     "name": "超级飞侠之奇芯宝藏2",
+     "pic": "https://www.mdzypic.com/upload/vod/20261023-1/85673972d632f5d6a9d0c0a1d21575ec.png",
+     "note": "全20集",
+     "ep": 21,
+     "epu": "https://play.modujx17.com/20261023/UwAZlQX2/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "艾旦",
+    "id": "209710",
+    "name": "超级飞侠之奇芯宝藏2",
+    "pic": "https://ddmf.net/upload/vod/20261023-1/cd0e37581111ce90c8309b9026f06292.jpg",
+    "note": "更新第20集",
+    "ep": 115,
+    "epu": "https://v7.ppqrrs.com/wjv7/202610/23/0mfKMjmSQT97/video/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP403"
    },
    "via": [
     "IP检索"
@@ -5776,6 +5796,16 @@
      "via": "芒果官方",
      "ok": false,
      "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "150634",
+     "name": "小猪佩奇第十二季国语",
+     "pic": "https://p.lzp261211.com/upload/vod/20260807-1/71f0ae9cabe81e7070d0ceb3aa6937cf.webp",
+     "note": "已完结",
+     "ep": 51,
+     "epu": "https://v.lzcdn31.com/share/5f0ad4db43d8723d18169b2e4817a160",
+     "via": "IP检索"
     }
    ],
    "best": {
@@ -5791,6 +5821,7 @@
     "how": "HTTP404"
    },
    "via": [
+    "IP检索",
     "芒果官方"
    ],
    "sites_ok": 0,
@@ -8875,6 +8906,16 @@
      "via": "芒果官方",
      "ok": false,
      "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "156936",
+     "name": "汪汪队立大功大电影3：勇闯恐龙岛",
+     "pic": "https://p.lzp261211.com/upload/vod/20260911-1/cf8b776c8b302505d19b36ed64c8b683.webp",
+     "note": "HD",
+     "ep": 1,
+     "epu": "https://v.lfthirtytwo.com/20260911/10417_839f4ac3/index.m3u8",
+     "via": "IP检索"
     },
     {
      "site": "非凡",
