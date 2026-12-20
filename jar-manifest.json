@@ -6,6 +6,6 @@
  "raw": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
  "spider_classes": 130,
  "sites": 294,
- "updated": "2026-12-14",
- "note": "App 启动/手动刷新时比对本地内置 pg.jar；网格不一致或字节数不对就下载新版覆盖，拿不到就继续用包内那份"
+ "updated": "2026-12-20",
+ "note": "App 内置 jar 热更清单；md5/bytes 由 build_gao298.py 每次实测写入，上游换 jar 自动跟随"
 }
