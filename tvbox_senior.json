@@ -1,5 +1,5 @@
 {
- "update_time": "2026-12-19 18:33:38",
+ "update_time": "2026-12-20 04:35:23",
  "wallpaper": "",
  "sites": [
   {
@@ -48,10 +48,10 @@
    "filter": 1
   },
   {
-   "key": "滴滴",
-   "name": "滴滴 | 采集",
+   "key": "玉兔",
+   "name": "玉兔 | 采集",
    "type": 1,
-   "api": "https://api.ddapi.cc/api.php/provide/vod/",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -66,10 +66,19 @@
    "filter": 1
   },
   {
-   "key": "森林专场",
-   "name": "森林 | 采集",
+   "key": "嘿嘿场",
+   "name": "嘿嘿 | 采集",
    "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/",
+   "api": "https://api.heiapi.cc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "滴滴",
+   "name": "滴滴 | 采集",
+   "type": 1,
+   "api": "https://api.ddapi.cc/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -84,37 +93,10 @@
    "filter": 1
   },
   {
-   "key": "玉兔",
-   "name": "玉兔 | 采集",
-   "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "乐播",
-   "name": "乐播 | 采集",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "麻豆视频",
    "name": "麻豆 | 采集",
    "type": 1,
    "api": "https://91md.me/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "嘿嘿场",
-   "name": "嘿嘿 | 采集",
-   "type": 1,
-   "api": "https://api.heiapi.cc/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -129,10 +111,10 @@
    "filter": 1
   },
   {
-   "key": "红牛",
-   "name": "红牛 | 采集",
+   "key": "乐播",
+   "name": "乐播 | 采集",
    "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "api": "https://lbapi9.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -147,10 +129,10 @@
    "filter": 1
   },
   {
-   "key": "cctv",
-   "name": "CCTV",
+   "key": "红牛",
+   "name": "红牛 | 采集",
    "type": 1,
-   "api": "https://zhangqun19.serv00.net/cctv.php",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -165,19 +147,19 @@
    "filter": 1
   },
   {
-   "key": "辣椒",
-   "name": "辣椒 | 采集",
+   "key": "森林专场",
+   "name": "森林 | 采集",
    "type": 1,
-   "api": "https://apilj.com/api.php/provide/vod/",
+   "api": "https://slapibf.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "美少女",
-   "name": "少女 | 采集",
-   "type": 0,
-   "api": "https://www.msnii.com/api/xml.php",
+   "key": "辣椒",
+   "name": "辣椒 | 采集",
+   "type": 1,
+   "api": "https://apilj.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -194,6 +176,15 @@
   {
    "key": "美少女",
    "name": "美少女",
+   "type": 0,
+   "api": "https://www.msnii.com/api/xml.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "美少女",
+   "name": "少女 | 采集",
    "type": 0,
    "api": "https://www.msnii.com/api/xml.php",
    "searchable": 1,
@@ -228,15 +219,6 @@
    "filter": 1
   },
   {
-   "key": "艾旦",
-   "name": "艾旦 | 采集",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "速播",
    "name": "速播 | 采集",
    "type": 1,
@@ -265,9 +247,9 @@
   },
   {
    "key": "量子",
-   "name": "量子 | 采集",
+   "name": "影视 • 量子[直连]",
    "type": 1,
-   "api": "https://lzzyapi.com/api.php/provide/vod/",
+   "api": "https://cj.lziapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -283,27 +265,18 @@
   },
   {
    "key": "量子",
-   "name": "量子┃采集",
-   "type": 0,
-   "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
+   "name": "量子 | 采集",
+   "type": 1,
+   "api": "https://lzzyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
    "key": "量子",
-   "name": "影视 • 量子[直连]",
-   "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "巨量",
-   "name": "巨量 | 采集",
-   "type": 1,
-   "api": "https://api.juliang.live/api/provide/vod/",
+   "name": "量子┃采集",
+   "type": 0,
+   "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -313,6 +286,15 @@
    "name": "如意 | 采集",
    "type": 1,
    "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "巨量",
+   "name": "巨量 | 采集",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -345,10 +327,10 @@
    "filter": 1
   },
   {
-   "key": "非凡",
-   "name": "影视 • 非凡[直连]",
+   "key": "最大",
+   "name": "最大 | 采集",
    "type": 1,
-   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -363,28 +345,10 @@
    "filter": 1
   },
   {
-   "key": "ikun",
-   "name": "ikun | 采集",
+   "key": "索尼",
+   "name": "索尼 | 采集 ",
    "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "无尽",
-   "name": "无尽 | 采集",
-   "type": 1,
-   "api": "https://api.wujinapi.me/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "IK",
-   "name": "IK",
-   "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+   "api": "https://suoniapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -399,28 +363,19 @@
    "filter": 1
   },
   {
+   "key": "无尽",
+   "name": "无尽 | 采集",
+   "type": 1,
+   "api": "https://api.wujinapi.me/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "极速",
    "name": "极速 | 采集",
    "type": 1,
    "api": "https://jszyapicj.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "电影天堂",
-   "name": "天堂 | 采集",
-   "type": 1,
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "索尼",
-   "name": "影视 • 索尼[直连]",
-   "type": 0,
-   "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -435,10 +390,28 @@
    "filter": 1
   },
   {
-   "key": "索尼",
-   "name": "索尼 | 采集 ",
+   "key": "IK",
+   "name": "IK",
    "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "ikun",
+   "name": "ikun | 采集",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "索尼",
+   "name": "影视 • 索尼[直连]",
+   "type": 0,
+   "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -453,10 +426,10 @@
    "filter": 1
   },
   {
-   "key": "最大",
-   "name": "最大 | 采集",
+   "key": "电影天堂",
+   "name": "天堂 | 采集",
    "type": 1,
-   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -471,28 +444,28 @@
    "filter": 1
   },
   {
-   "key": "大奶子",
-   "name": "大奶子 | 采集",
-   "type": 1,
-   "api": "https://apidanaizi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "非凡",
-   "name": "非凡",
-   "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "樱花",
    "name": "樱花 | 采集",
    "type": 1,
    "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "豪华",
+   "name": "豪华 | 采集",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "大奶子",
+   "name": "大奶子 | 采集",
+   "type": 1,
+   "api": "https://apidanaizi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -507,10 +480,19 @@
    "filter": 1
   },
   {
-   "key": "豪华",
-   "name": "豪华 | 采集",
+   "key": "非凡",
+   "name": "影视 • 非凡[直连]",
    "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "非凡",
+   "name": "非凡",
+   "type": 1,
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -534,28 +516,19 @@
    "filter": 1
   },
   {
-   "key": "精品资源站",
-   "name": "精品 | 采集",
-   "type": 1,
-   "api": "https://www.jingpinx.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "奶香香",
-   "name": "奶香 | 采集",
-   "type": 1,
-   "api": "https://naixxzy.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "非凡",
    "name": "非凡 | 采集",
    "type": 1,
    "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "精品资源站",
+   "name": "精品 | 采集",
+   "type": 1,
+   "api": "https://www.jingpinx.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -570,64 +543,10 @@
    "filter": 1
   },
   {
-   "key": "黄AV资源站",
-   "name": "AV | 采集",
-   "type": 0,
-   "api": "https://www.pgxdy.com/api/xml.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "souav",
-   "name": "souav | 采集",
+   "key": "奶香香",
+   "name": "奶香 | 采集",
    "type": 1,
-   "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "AV资源",
-   "name": "AV | 采集",
-   "type": 1,
-   "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "旺旺",
-   "name": "旺旺 | 采集",
-   "type": 1,
-   "api": "https://api.wwzy.tv/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "小湿妹",
-   "name": "湿妹 | 采集",
-   "type": 0,
-   "api": "http://www.afasu.com/api/xml.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "白嫖",
-   "name": "白嫖 | 采集",
-   "type": 0,
-   "api": "https://www.kxgav.com/api/xml.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "香奶儿资源站",
-   "name": "香奶 | 采集",
-   "type": 0,
-   "api": "https://www.gdlsp.com/api/xml.php",
+   "api": "https://naixxzy.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -642,6 +561,51 @@
    "filter": 1
   },
   {
+   "key": "白嫖",
+   "name": "白嫖 | 采集",
+   "type": 0,
+   "api": "https://www.kxgav.com/api/xml.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "AV资源",
+   "name": "AV | 采集",
+   "type": 1,
+   "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "souav",
+   "name": "souav | 采集",
+   "type": 1,
+   "api": "https://api.souavzy.vip/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "香奶儿资源站",
+   "name": "香奶 | 采集",
+   "type": 0,
+   "api": "https://www.gdlsp.com/api/xml.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "旺旺",
+   "name": "旺旺 | 采集",
+   "type": 1,
+   "api": "https://api.wwzy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "zp066",
    "name": "花椒 | 采集",
    "type": 0,
@@ -651,19 +615,37 @@
    "filter": 1
   },
   {
-   "key": "快帆",
-   "name": "快帆┃采集",
-   "type": 1,
-   "api": "https://api.kuaifan.tv/api.php/provide/vod",
+   "key": "小湿妹",
+   "name": "湿妹 | 采集",
+   "type": 0,
+   "api": "http://www.afasu.com/api/xml.php",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
   },
   {
-   "key": "易看",
-   "name": "易看 | 采集",
+   "key": "芒果专场",
+   "name": "芒果 | 采集",
    "type": 1,
-   "api": "https://api.yikanapi.com/api.php/provide/vod/",
+   "api": "https://mgzyz1.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "黄AV资源站",
+   "name": "AV | 采集",
+   "type": 0,
+   "api": "https://www.pgxdy.com/api/xml.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "艾旦",
+   "name": "艾旦 | 采集",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -678,10 +660,10 @@
    "filter": 1
   },
   {
-   "key": "松视开通3",
-   "name": "松视3 | 采集",
+   "key": "易看",
+   "name": "易看 | 采集",
    "type": 1,
-   "api": "https://api.sexnguon.com/api.php/provide/vod/",
+   "api": "https://api.yikanapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -696,10 +678,46 @@
    "filter": 1
   },
   {
+   "key": "探探",
+   "name": "探探 | 采集",
+   "type": 1,
+   "api": "https://apittzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "haiwaikan",
+   "name": "海外看┃采集",
+   "type": 1,
+   "api": "https://haiwaikan.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "松视开通3",
+   "name": "松视3 | 采集",
+   "type": 1,
+   "api": "https://api.sexnguon.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
    "key": "*抖阴视频",
    "name": "*抖阴 | 采集",
    "type": 1,
    "api": "https://www.888dav.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "快帆",
+   "name": "快帆┃采集",
+   "type": 1,
+   "api": "https://api.kuaifan.tv/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -723,55 +741,10 @@
    "filter": 1
   },
   {
-   "key": "haiwaikan",
-   "name": "海外看┃采集",
-   "type": 1,
-   "api": "https://haiwaikan.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "探探",
-   "name": "探探 | 采集",
-   "type": 1,
-   "api": "https://apittzy.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
    "key": "奥斯卡",
    "name": "奥斯卡 | 采集",
    "type": 1,
    "api": "https://aosikazy.com/apiphp/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "523专场",
-   "name": "523 | 采集",
-   "type": 1,
-   "api": "https://523zyw.me/inc/apijson_vod.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "四个圈",
-   "name": "四圈 | 采集",
-   "type": 1,
-   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1
-  },
-  {
-   "key": "AIvin",
-   "name": "AIvin | 采集",
-   "type": 0,
-   "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -786,10 +759,28 @@
    "filter": 1
   },
   {
-   "key": "芒果专场",
-   "name": "芒果 | 采集",
+   "key": "523专场",
+   "name": "523 | 采集",
    "type": 1,
-   "api": "https://mgzyz1.com/api.php/provide/vod/",
+   "api": "https://523zyw.me/inc/apijson_vod.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "AIvin",
+   "name": "AIvin | 采集",
+   "type": 0,
+   "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "四个圈",
+   "name": "四圈 | 采集",
+   "type": 1,
+   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -799,6 +790,15 @@
    "name": "创享 | 采集",
    "type": 1,
    "api": "https://ys.cxkjg.cn/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1
+  },
+  {
+   "key": "cctv",
+   "name": "CCTV",
+   "type": 1,
+   "api": "https://zhangqun19.serv00.net/cctv.php",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1
@@ -846,17 +846,17 @@
    "logo": "https://epg.112114.xyz/logo/{name}.png"
   },
   {
-   "name": "主用直播5",
+   "name": "主用直播6",
    "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt",
+   "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
    "playerType": 1,
    "epg": "http://ep1.tmuyun.com/?ch={name}&date={date}",
    "logo": "https://epg.112114.xyz/logo/{name}.png"
   },
   {
-   "name": "主用直播6",
+   "name": "主用直播5",
    "type": 0,
-   "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt",
+   "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt",
    "playerType": 1,
    "epg": "http://ep1.tmuyun.com/?ch={name}&date={date}",
    "logo": "https://epg.112114.xyz/logo/{name}.png"
