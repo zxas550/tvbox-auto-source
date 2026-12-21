@@ -1,8 +1,8 @@
 {
- "更新时间": "2026/12/21 10:46:08",
+ "更新时间": "2026/12/21 20:42:31",
  "镜像": false,
- "可用仓": 26,
- "剔除": 1,
+ "可用仓": 23,
+ "剔除": 4,
  "明细": [
   {
    "name": "智库·高天298全量(路径已修复 294站)",
@@ -63,16 +63,6 @@
    "lives": 0,
    "source": "public",
    "origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json"
-  },
-  {
-   "name": "FongMi 官方",
-   "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
-   "type": "单仓",
-   "sites": 2,
-   "urls": 0,
-   "lives": 1,
-   "source": "public",
-   "origin": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json"
   },
   {
    "name": "王二小",
@@ -185,16 +175,6 @@
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
   },
   {
-   "name": "小马",
-   "url": "https://szyyds.cn/tv/x.json",
-   "type": "单仓",
-   "sites": 62,
-   "urls": 0,
-   "lives": 10,
-   "source": "backup",
-   "origin": "https://szyyds.cn/tv/x.json"
-  },
-  {
    "name": "动漫专区",
    "url": "https://www.yingm.cc/dm/dm.json",
    "type": "单仓",
@@ -253,16 +233,6 @@
    "lives": 16,
    "source": "backup",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
-  },
-  {
-   "name": "高天 js 代理",
-   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "type": "单仓",
-   "sites": 298,
-   "urls": 0,
-   "lives": 2,
-   "source": "cloud-20261209",
-   "origin": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
