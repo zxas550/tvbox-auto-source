@@ -227,14 +227,6 @@ http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
 http://stream11.jlntv.cn/shuangyang/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="吉木萨尔综合" group-title="地方",吉木萨尔综合
 http://218.31.201.189:9000/api/material/local/mnt/shiping1/prog_index.m3u8
-#EXTINF:-1 tvg-name="哈尔滨娱乐 线路2" group-title="地方",哈尔滨娱乐 线路2
-https://stream.hrbtv.net/ylpd/sd/live.m3u8
-#EXTINF:-1 tvg-name="哈尔滨影" group-title="地方",哈尔滨影
-http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-name="哈尔滨都市咨询" group-title="地方",哈尔滨都市咨询
-http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild
-#EXTINF:-1 tvg-name="哈尔滨都市资讯" group-title="地方",哈尔滨都市资讯
-https://stream.hrbtv.net/zxpd/sd/live.m3u8
 #EXTINF:-1 tvg-name="唯心電視" group-title="地方",唯心電視
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-name="四川科教" group-title="地方",四川科教
