@@ -1,0 +1,24 @@
+name: gen-ios-m3u
+on:
+  schedule:
+    - cron: "20 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: generate m3u
+        run: python scripts/gen_m3u.py
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add packs/pianku_ios.m3u
+          git diff --cached --quiet || git commit -m "chore(ios): refresh playable m3u"
+          git push
