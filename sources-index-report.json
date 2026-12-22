@@ -1,8 +1,8 @@
 {
- "更新时间": "2026/12/22 10:41:48",
+ "更新时间": "2026/12/22 20:37:56",
  "镜像": false,
- "可用仓": 25,
- "剔除": 2,
+ "可用仓": 22,
+ "剔除": 5,
  "明细": [
   {
    "name": "智库·高天298全量(路径已修复 294站)",
@@ -18,7 +18,7 @@
    "name": "QIST 综合",
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
    "type": "单仓",
-   "sites": 153,
+   "sites": 152,
    "urls": 0,
    "lives": 5,
    "source": "public",
@@ -85,20 +85,10 @@
    "origin": "https://6800.kstore.vip/fish.json"
   },
   {
-   "name": "宝盒接口",
-   "url": "https://宝盒接口.top",
-   "type": "单仓",
-   "sites": 70,
-   "urls": 0,
-   "lives": 1,
-   "source": "iface20260818",
-   "origin": "https://宝盒接口.top"
-  },
-  {
    "name": "枫斗",
    "url": "http://枫斗.top/tv",
    "type": "单仓",
-   "sites": 198,
+   "sites": 199,
    "urls": 0,
    "lives": 3,
    "source": "iface20260818",
@@ -140,7 +130,7 @@
    "type": "单仓",
    "sites": 160,
    "urls": 0,
-   "lives": 24,
+   "lives": 25,
    "source": "cloud-20261209",
    "origin": "https://raw.githubusercontent.com/TVboxorg/Tvbox/main/dist/official.json"
   },
@@ -205,16 +195,6 @@
    "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
   },
   {
-   "name": "茄子",
-   "url": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json",
-   "type": "单仓",
-   "sites": 33,
-   "urls": 0,
-   "lives": 3,
-   "source": "backup",
-   "origin": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json"
-  },
-  {
    "name": "L佬",
    "url": "https://android.lushunming.qzz.io/json/index.json",
    "type": "单仓",
@@ -243,16 +223,6 @@
    "lives": 16,
    "source": "backup",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
-  },
-  {
-   "name": "高天 js 代理",
-   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-   "type": "单仓",
-   "sites": 298,
-   "urls": 0,
-   "lives": 2,
-   "source": "cloud-20261209",
-   "origin": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
