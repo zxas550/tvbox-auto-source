@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# trigger: 2026-12-23 16:39 CST — 排序版首次运行（写入 kid_pool/ 路径）
 """
 儿童池源排序：只调顺序，不删源、不补源。
 
