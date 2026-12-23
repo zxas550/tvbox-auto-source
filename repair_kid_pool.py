@@ -1,25 +1,31 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# trigger: 2026-12-23 16:39 CST — 排序版首次运行（写入 kid_pool/ 路径）
-"""
-儿童池源排序：只调顺序，不删源、不补源。
+# trigger: 2026-12-23 17:50 CST — 境内优先排序（福建移动盒子实测反馈后调整）
+"""儿童池源排序：只调顺序，不删源、不补源。
 
-2026-12-23 实测纠正：
-  成都电信网络下，池内 2551 条播放地址 2491 条可播（97%），
-  其中「无尽」178/179（99%）、「魔都」801/811（98%）。
-  此前在云主机上测到「无尽 0/484」是云主机出口 IP 被 CDN 边缘拒绝
-  （503 upstream connect error），不是站点没资源。因此不做剔除、不做补源。
+2026-12-23 实测（云主机 + 本机）：
+  · 池内 2551 条播放地址，按域名解析后的 IP 归属统计：
+      美国 1078 条(42%)、德国 380(14%)、英属维尔京 265(10%)、荷兰 65(2%)，
+      中国大陆仅 754 条(29%)，且全部落在山东联通 119.167.237.35。
+  · 境内：金鹰、红牛、虎牙（hd.kuktxu.com，山东联通）
+    境外：魔都(38.145.x 美国)、火狐/光速(185.170.x 美国)、
+          量子(德/荷/BVI)、无尽(216.180.x BVI)、非凡(德)、创享(混杂)
+  · 电视盒子装在福建移动宽带，国际出口质量差，境外汇聚 CDN 大量拉不动，
+    表现就是点进去一直转圈。因此把境内三站排到最前，境外降级为备选。
+  · 另注：火狐/光速/量子 的 epu 是播放器网页壳不是 m3u8，App 侧由
+    PlayResolver 抽真地址，抽不到的会转圈——已在客户端处理。
 
-排序依据：电信网络实测可播率。App 实际拉取路径为 kid_pool/kid_pool_tv.json。
+App 实际拉取路径：kid_pool/kid_pool_tv.json
 """
 import json, os, time, collections
 
 POOL = "kid_pool/kid_pool_tv.json"
 
+# 境内（山东联通）优先；境外仅作备选
 QUALITY = {
-    "金鹰": 100, "红牛": 100, "光速": 100, "虎牙": 100, "非凡": 100,
-    "无尽": 99, "魔都": 98, "火狐": 98, "量子": 96, "艾旦": 83,
-    "创享": 55, "魔都2": 50,
+    "金鹰": 100, "红牛": 100, "虎牙": 100,
+    "量子": 60, "魔都": 55, "火狐": 50, "光速": 50,
+    "无尽": 45, "艾旦": 40, "创享": 35, "非凡": 30, "魔都2": 25,
 }
 
 def main():
@@ -43,9 +49,9 @@ def main():
     open("kid_pool/kid_pool_tv.json", "w", encoding="utf-8").write(out)
 
     c = collections.Counter((it.get("refs") or [{}])[0].get("site") for it in items)
-    good = sum(v for k, v in c.items() if QUALITY.get(k, 50) >= 90)
+    good = sum(v for k, v in c.items() if QUALITY.get(k, 50) >= 100)
     print(f"[out] {len(items)} 部 {len(out.encode())} 字节")
-    print(f"[stat] 首源高可播 {good}/{len(items)} ({good*100//max(1,len(items))}%) {dict(c.most_common())}")
+    print(f"[stat] 首源为境内站 {good}/{len(items)} ({good*100//max(1,len(items))}%) {dict(c.most_common())}")
     return 0
 
 if __name__ == "__main__":
