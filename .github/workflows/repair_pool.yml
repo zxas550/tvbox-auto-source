@@ -6,7 +6,7 @@ on:
     paths:
       - 'repair_kid_pool.py'
   schedule:
-    - cron: '30 13 * * *'   # 北京时间 21:30，避开 kid_pool 的 10:00 / 20:00
+    - cron: '30 13 * * *'   # 北京时间 21:30
 
 permissions:
   contents: write
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   repair:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -26,19 +26,19 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 修复儿童池点播源
+      - name: 池子源排序（不删不补）
         shell: bash
         run: |
           set -o pipefail
           python repair_kid_pool.py 2>&1 | tee repair.log
 
-      - name: 提交修复后的池子
+      - name: 提交提交
         shell: bash
         run: |
           git config user.name  "kid-pool-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add kid_pool_tv.json out/kid_pool_tv.json 2>/dev/null || git add kid_pool_tv.json
-          git commit -m "kid_pool_tv 源修复 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')" || echo "无变化"
+          git add kid_pool/kid_pool_tv.json
+          git commit -m "kid_pool/kid_pool_tv 按可播性排序 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')" || echo "无变化"
           git pull --rebase --autostash
           git push
 
@@ -46,5 +46,5 @@ jobs:
         if: always()
         shell: bash
         run: |
-          echo "### 儿童池源修复" >> $GITHUB_STEP_SUMMARY
-          tail -25 repair.log >> $GITHUB_STEP_SUMMARY || true
+          echo "### 儿童池排序" >> $GITHUB_STEP_SUMMARY
+          tail -10 repair.log >> $GITHUB_STEP_SUMMARY || true
