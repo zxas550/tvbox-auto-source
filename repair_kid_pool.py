@@ -1,32 +1,135 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# trigger: 2026-12-23 17:50 CST — 境内优先排序（福建移动盒子实测反馈后调整）
-"""儿童池源排序：只调顺序，不删源、不补源。
-
-2026-12-23 实测（云主机 + 本机）：
-  · 池内 2551 条播放地址，按域名解析后的 IP 归属统计：
-      美国 1078 条(42%)、德国 380(14%)、英属维尔京 265(10%)、荷兰 65(2%)，
-      中国大陆仅 754 条(29%)，且全部落在山东联通 119.167.237.35。
-  · 境内：金鹰、红牛、虎牙（hd.kuktxu.com，山东联通）
-    境外：魔都(38.145.x 美国)、火狐/光速(185.170.x 美国)、
-          量子(德/荷/BVI)、无尽(216.180.x BVI)、非凡(德)、创享(混杂)
-  · 电视盒子装在福建移动宽带，国际出口质量差，境外汇聚 CDN 大量拉不动，
-    表现就是点进去一直转圈。因此把境内三站排到最前，境外降级为备选。
-  · 另注：火狐/光速/量子 的 epu 是播放器网页壳不是 m3u8，App 侧由
-    PlayResolver 抽真地址，抽不到的会转圈——已在客户端处理。
-
-App 实际拉取路径：kid_pool/kid_pool_tv.json
 """
-import json, os, time, collections
+儿童池维护：境内源优先排序 + 境内站自动补源（不删源）。
+
+2026-12-23 实测依据：
+  · 池内 2551 条播放地址，按播放域名解析 IP 归属：
+      美国 1078(42%)、德国 380(14%)、BVI 265(10%)、荷兰 65(2%)，
+      中国大陆 754(29%)，全部落在山东联通 119.167.237.35。
+  · 20 个采集站逐一核实「播放域名」归属后，真正境内的只有：
+      金鹰(k8, jinyingzy.com)   → hd.kuktxu.com
+      金鹰新(k13, jyzyapi.com)  → hd.kuktxu.com
+      红牛(k14, hongniuzy2.com) → hn.bfvvs.com
+    虎牙 1080p.huyall.com 实测为美国 CNServer，不算境内。
+    速播/最大/爆点/天堂/非凡TV/量子/魔都/无尽 播放域名全在境外。
+  · 盒子装在福建移动宽带，国际出口差，境外源大量转圈 → 境内源优先，
+    并给缺境内源的片按片名补金鹰/金鹰新/红牛。
+"""
+import base64, collections, gzip, json, os, re, threading, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 POOL = "kid_pool/kid_pool_tv.json"
+PATCH = "kid_pool/refill_patch.b64"
+UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 9)"}
 
-# 境内（山东联通）优先；境外仅作备选
+DOMESTIC = {"金鹰", "金鹰新", "红牛", "虎牙"}
 QUALITY = {
-    "金鹰": 100, "红牛": 100, "虎牙": 100,
+    "金鹰": 100, "金鹰新": 100, "红牛": 100, "虎牙": 95,
     "量子": 60, "魔都": 55, "火狐": 50, "光速": 50,
     "无尽": 45, "艾旦": 40, "创享": 35, "非凡": 30, "魔都2": 25,
 }
+APIS = {
+    "金鹰": "https://jinyingzy.com/api.php/provide/vod/",
+    "金鹰新": "https://jyzyapi.com/api.php/provide/vod/",
+    "红牛": "https://www.hongniuzy2.com/api.php/provide/vod/",
+}
+
+
+def norm(s):
+    s = (s or "").strip()
+    s = re.sub(r"[（(][^）)]*[）)]", "", s)
+    s = re.sub(r"第[\d一二三四五六七八九十]+[季部集]", "", s)
+    s = re.sub(r"(Season|SEASON)\s*\d+", "", s)
+    return re.sub(r"\s+", "", s).lower()
+
+
+def search(site, title):
+    try:
+        u = APIS[site] + "?ac=videolist&wd=" + urllib.parse.quote(title)
+        r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=12)
+        return json.loads(r.read().decode("utf-8", "ignore")).get("list") or []
+    except Exception:
+        return []
+
+
+def build_ref(site, vod, title):
+    pu = vod.get("vod_play_url") or ""
+    first = None
+    eps = 0
+    for part in pu.split("#"):
+        if "$" in part:
+            _n, url = part.split("$", 1)
+            eps += 1
+            if first is None and url.startswith("http"):
+                first = url
+    if not first:
+        return None
+    return {"site": site, "id": str(vod.get("vod_id")), "name": vod.get("vod_name") or title,
+            "pic": vod.get("vod_pic") or "", "note": vod.get("vod_remarks") or "",
+            "ep": eps, "epu": first}
+
+
+def load_patch():
+    if not os.path.exists(PATCH):
+        return {}
+    try:
+        raw = gzip.decompress(base64.b64decode(open(PATCH, "rb").read().replace(b"\n", b"").strip()))
+        return json.loads(raw.decode("utf-8"))
+    except Exception as e:
+        print("[patch] 读取失败", e)
+        return {}
+
+
+def refill(items, limit_minutes=12):
+    lock = threading.Lock()
+    stat = collections.Counter()
+    todo = [it for it in items
+            if not ({r.get("site") for r in (it.get("refs") or [])} & DOMESTIC)]
+    print(f"[refill] 缺境内源 {len(todo)} 部")
+    started = time.time()
+
+    def work(it):
+        if time.time() - started > limit_minutes * 60:
+            return
+        t = it.get("title") or ""
+        nt = norm(t)
+        if not nt:
+            return
+        added = 0
+        for site in ("金鹰", "金鹰新", "红牛"):
+            lst = search(site, t)
+            best = None
+            for v in lst:
+                if norm(v.get("vod_name")) == nt:
+                    best = v
+                    break
+            if best is None:
+                for v in lst:
+                    vn = norm(v.get("vod_name"))
+                    if vn and (nt in vn or vn in nt) and abs(len(vn) - len(nt)) <= 2:
+                        best = v
+                        break
+            if best:
+                ref = build_ref(site, best, t)
+                if ref:
+                    with lock:
+                        have = {(r.get("site"), str(r.get("id"))) for r in it.get("refs") or []}
+                        if (ref["site"], ref["id"]) not in have:
+                            it["refs"] = (it.get("refs") or []) + [ref]
+                            it["sites"] = len(it["refs"])
+                            added += 1
+        if added:
+            with lock:
+                stat["补到部数"] += 1
+                stat["新增源"] += added
+
+    with ThreadPoolExecutor(max_workers=10) as ex:
+        list(ex.map(work, todo))
+    left = len([it for it in items
+                if not ({r.get("site") for r in (it.get("refs") or [])} & DOMESTIC)])
+    print(f"[refill] {dict(stat)} 剩余无境内源 {left} 部")
+
 
 def main():
     p = POOL if os.path.exists(POOL) else "kid_pool_tv.json"
@@ -35,7 +138,28 @@ def main():
         return 0
     d = json.load(open(p, encoding="utf-8"))
     items = d.get("items") or []
-    print(f"[in] {p}  {len(items)} 部  updated={d.get('updated')}")
+    print(f"[in] {p} {len(items)} 部 updated={d.get('updated')}")
+
+    patch = load_patch()
+    merged = 0
+    for it in items:
+        add = patch.get(it.get("title"))
+        if not add:
+            continue
+        have = {(r.get("site"), str(r.get("id"))) for r in it.get("refs") or []}
+        for r in add:
+            k = (r.get("site"), str(r.get("id")))
+            if k not in have:
+                it["refs"] = (it.get("refs") or []) + [r]
+                have.add(k)
+                merged += 1
+    if merged:
+        print(f"[patch] 合并补丁 {merged} 条")
+        for it in items:
+            it["sites"] = len(it.get("refs") or [])
+
+    if os.environ.get("REFILL", "1") == "1":
+        refill(items)
 
     for it in items:
         refs = it.get("refs") or []
@@ -46,13 +170,14 @@ def main():
     d["updated"] = time.strftime("%Y-%m-%d %H:%M")
     out = json.dumps(d, ensure_ascii=False, separators=(",", ":"))
     os.makedirs("kid_pool", exist_ok=True)
-    open("kid_pool/kid_pool_tv.json", "w", encoding="utf-8").write(out)
+    open(POOL, "w", encoding="utf-8").write(out)
 
     c = collections.Counter((it.get("refs") or [{}])[0].get("site") for it in items)
-    good = sum(v for k, v in c.items() if QUALITY.get(k, 50) >= 100)
+    dom = sum(1 for it in items if {r.get("site") for r in it.get("refs") or []} & DOMESTIC)
     print(f"[out] {len(items)} 部 {len(out.encode())} 字节")
-    print(f"[stat] 首源为境内站 {good}/{len(items)} ({good*100//max(1,len(items))}%) {dict(c.most_common())}")
+    print(f"[stat] 有境内源 {dom}/{len(items)} ({dom*100//max(1,len(items))}%) 首源 {dict(c.most_common())}")
     return 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())
