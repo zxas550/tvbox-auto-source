@@ -7,15 +7,18 @@
   · 池内 2551 条播放地址，按播放域名 DoH 解析后 IP 归属：
       美国 1078(42%)、德国 380(14%)、BVI 265(10%)、荷兰 65(2%)，
       中国大陆 754(29%)，全部落在山东联通 119.167.237.35。
-  · 逐个核实「播放域名」归属后，真正境内的只有：
+  · 逐个核实「播放域名」归属后，真正境内的补源站只有：
       金鹰(k8, jinyingzy.com)    → hd.kuktxu.com（山东联通）
-      金鹰新(k13, jyzyapi.com)   → hd.kuktxu.com（同片库）
+      金鹰新(k13, jyzyapi.com)   → hd.kuktxu.com（同片库，补源 0）
       红牛(k14, hongniuzy2.com)  → hn.bfvvs.com（山东联通）
-      360新(360zyzz.com)         → vod1.maowushi.com（四川电信 220.167.107.x，仅部分片源）
+      红牛C(k29, hongniuzy3.com) → hn.bfvvs.com（山东联通，实测 0.089s 最快）
+      360新(k20, 360zyzz.com)    → vod1.maowushi.com（四川电信，仅部分片源）
     虎牙 1080p.huyall.com 实测为美国 CNServer，不算境内；
     速播/最大/爆点/天堂/非凡TV/量子/魔都/无尽 播放域名全在境外。
   · 盒子装在福建移动宽带，国际出口差，境外源大量转圈 → 境内源优先，
     并给缺境内源的片按片名补境内站。
+  · 手机版另有 9 个站能搜到儿童内容（暴风B/最大B/速播B/大象/优酷/非凡C/豪华/量子C/红牛C），
+    已全部并入 App 站点表 k21-k29；但除红牛C 外播放域名都在境外，不参与境内补源。
 """
 import base64, collections, gzip, json, os, re, threading, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -24,20 +27,20 @@ POOL = "kid_pool/kid_pool_tv.json"
 PATCH = "kid_pool/refill_patch.b64"
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 9)"}
 
-DOMESTIC = {"金鹰", "金鹰新", "红牛", "360新", "虎牙"}
+DOMESTIC = {"金鹰", "金鹰新", "红牛", "红牛C", "360新", "虎牙"}
 QUALITY = {
-    "金鹰": 100, "金鹰新": 100, "红牛": 100, "360新": 100, "虎牙": 95,
+    "金鹰": 100, "金鹰新": 100, "红牛": 100, "红牛C": 100, "360新": 100, "虎牙": 95,
     "量子": 60, "魔都": 55, "火狐": 50, "光速": 50,
     "无尽": 45, "艾旦": 40, "创享": 35, "非凡": 30, "魔都2": 25,
 }
 APIS = {
     "金鹰": "https://jinyingzy.com/api.php/provide/vod/",
-    "金鹰新": "https://jyzyapi.com/api.php/provide/vod/",
     "红牛": "https://www.hongniuzy2.com/api.php/provide/vod/",
+    "红牛C": "https://www.hongniuzy3.com/api.php/provide/vod/",
     "360新": "https://360zyzz.com/api.php/provide/vod/",
 }
-# 360 新站只有 maowushi 这个播放域名在境内，其余域名在境外，只收它
-ONLY_HOST = {"360新": "maowushi"}
+# 只收指定播放域名的地址：360 新站只有 maowushi 在境内；红牛C 只要 bfvvs（境内）
+ONLY_HOST = {"360新": "maowushi", "红牛C": "bfvvs"}
 
 
 def norm(s):
@@ -106,7 +109,7 @@ def refill(items, limit_minutes=15):
         if not nt:
             return
         added = 0
-        for site in ("金鹰", "金鹰新", "红牛", "360新"):
+        for site in ("金鹰", "红牛", "红牛C", "360新"):
             lst = search(site, t)
             if not lst:
                 continue
