@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# trigger: 2026-12-23 16:31 CST — 首次重排儿童池
 """
 儿童池源修复：按实测可播性重排 + 死站剔除 + 缺源补齐。
 输入/输出：仓库根目录 kid_pool_tv.json（App 实际拉取的文件）。
