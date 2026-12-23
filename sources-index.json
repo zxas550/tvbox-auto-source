@@ -33,6 +33,10 @@
    "url": "https://6800.kstore.vip/fish.json"
   },
   {
+   "name": "宝盒接口",
+   "url": "https://宝盒接口.top"
+  },
+  {
    "name": "枫斗",
    "url": "http://枫斗.top/tv"
   },
@@ -65,16 +69,16 @@
    "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
   },
   {
-   "name": "小马",
-   "url": "https://szyyds.cn/tv/x.json"
-  },
-  {
    "name": "动漫专区",
    "url": "https://www.yingm.cc/dm/dm.json"
   },
   {
    "name": "宝盒",
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json"
+  },
+  {
+   "name": "茄子",
+   "url": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json"
   },
   {
    "name": "L佬",
@@ -87,6 +91,10 @@
   {
    "name": "雷蒙(自托管修复版)",
    "url": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
+  },
+  {
+   "name": "高天 js 代理",
+   "url": "https://ghproxy.net/raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
   }
  ]
 }
