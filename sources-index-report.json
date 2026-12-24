@@ -1,8 +1,8 @@
 {
- "更新时间": "2026/12/24 10:39:53",
+ "更新时间": "2026/12/24 20:37:15",
  "镜像": false,
- "可用仓": 25,
- "剔除": 2,
+ "可用仓": 24,
+ "剔除": 3,
  "明细": [
   {
    "name": "智库·高天298全量(路径已修复 294站)",
@@ -18,7 +18,7 @@
    "name": "QIST 综合",
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
    "type": "单仓",
-   "sites": 152,
+   "sites": 154,
    "urls": 0,
    "lives": 5,
    "source": "public",
@@ -43,16 +43,6 @@
    "lives": 16,
    "source": "public",
    "origin": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
-  },
-  {
-   "name": "DXAWI",
-   "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
-   "type": "单仓",
-   "sites": 48,
-   "urls": 0,
-   "lives": 4,
-   "source": "public",
-   "origin": "https://raw.githubusercontent.com/dxawi/0/main/0.json"
   },
   {
    "name": "高天 0827",
@@ -140,7 +130,7 @@
    "type": "单仓",
    "sites": 160,
    "urls": 0,
-   "lives": 24,
+   "lives": 25,
    "source": "cloud-20261209",
    "origin": "https://raw.githubusercontent.com/TVboxorg/Tvbox/main/dist/official.json"
   },
