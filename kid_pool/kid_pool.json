@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24 02:47",
- "count": 173,
+ "updated": "2026-12-24 12:44",
+ "count": 171,
  "categories": [
   {
    "key": "动画片",
    "name": "动画片",
-   "count": 40,
-   "ok": 13
+   "count": 38,
+   "ok": 7
   },
   {
    "key": "英语启蒙",
@@ -24,7 +24,7 @@
    "key": "益智启蒙",
    "name": "益智启蒙",
    "count": 65,
-   "ok": 12
+   "ok": 10
   },
   {
    "key": "车车世界",
@@ -42,7 +42,7 @@
    "key": "恐龙",
    "name": "恐龙",
    "count": 5,
-   "ok": 1
+   "ok": 0
   },
   {
    "key": "动画电影",
@@ -66,7 +66,7 @@
    "key": "国学诗词",
    "name": "国学诗词",
    "count": 4,
-   "ok": 1
+   "ok": 0
   },
   {
    "key": "数学启蒙",
@@ -82,175 +82,6 @@
   }
  ],
  "items": [
-  {
-   "id": "超级宝贝jojo",
-   "title": "超级宝贝JOJO",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20240320-1/c34d54f1fe4d820d347cdfae027b7cc0.jpg",
-   "tags": [
-    "益智启蒙"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 7,
-   "eps": 207,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "85221",
-     "name": "超级宝贝JOJO第一季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/c34d54f1fe4d820d347cdfae027b7cc0.jpg",
-     "note": "已完结",
-     "ep": 207,
-     "epu": "https://v.cdnlz19.com/share/2ec189dffa38b370a90ab64599937111",
-     "via": "关键词[启蒙]+class",
-     "ok": true,
-     "how": "播放页解析"
-    },
-    {
-     "site": "量子",
-     "id": "85221",
-     "name": "超级宝贝JOJO第一季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/c34d54f1fe4d820d347cdfae027b7cc0.jpg",
-     "note": "已完结",
-     "ep": 207,
-     "epu": "https://v.cdnlz19.com/share/2ec189dffa38b370a90ab64599937111",
-     "via": "关键词[亲子]+class",
-     "ok": true,
-     "how": "播放页解析"
-    },
-    {
-     "site": "火狐",
-     "id": "72065",
-     "name": "超级宝贝JOJO 第一季",
-     "pic": "https://hhmage.com/cover/b2a962c7aa41fe6c579776d7d1b79af1.jpg",
-     "note": "第104集完结",
-     "ep": 207,
-     "epu": "https://play.hhuus.com/play/1aMnlvRb",
-     "via": "IP检索"
-    },
-    {
-     "site": "艾旦",
-     "id": "81285",
-     "name": "超级宝贝JOJO",
-     "pic": "https://ddmf.net//upload/vod/20240102-1/d8ab3aa3a35723b17d7197a47d9b914d.jpg",
-     "note": "104集全",
-     "ep": 207,
-     "epu": "https://yzzy.play-cdn19.com/20240101/11934_e507dcbf/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "金鹰",
-     "id": "50969",
-     "name": "超级宝贝JOJO 第一季",
-     "pic": "https://image.jinyingimg.com/cover/b2a962c7aa41fe6c579776d7d1b79af1.jpg",
-     "note": "第104集完结",
-     "ep": 207,
-     "epu": "https://hd.kuktxu.com/play/wdLmkrje",
-     "via": "IP检索"
-    },
-    {
-     "site": "虎牙",
-     "id": "48862",
-     "name": "超级宝贝JOJO 第一季",
-     "pic": "https://image.huyajs.com/cover/b2a962c7aa41fe6c579776d7d1b79af1.jpg",
-     "note": "第104集完结",
-     "ep": 104,
-     "epu": "https://1080p.huyall.com/play/wdLmkrje/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "量子",
-     "id": "85222",
-     "name": "超级宝贝JOJO第二季",
-     "pic": "https://1img.hitv.com/preview/internettv/sp_images/ott/2019/8/16/dongman/331145/20190816095055439-new.jpg",
-     "note": "全104集",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "85222",
-     "name": "超级宝贝JOJO第二季",
-     "pic": "https://3img.hitv.com/preview/sp_images/2021/01/21/20210121134125532.jpg",
-     "note": "全52集",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "85222",
-     "name": "超级宝贝JOJO第二季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/a5a6db4b421d48e3cacce39decbc4cee.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
-     "via": "关键词[启蒙]+class"
-    },
-    {
-     "site": "量子",
-     "id": "85222",
-     "name": "超级宝贝JOJO第二季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/a5a6db4b421d48e3cacce39decbc4cee.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
-     "via": "关键词[亲子]+class"
-    },
-    {
-     "site": "量子",
-     "id": "85222",
-     "name": "超级宝贝JOJO第二季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/a5a6db4b421d48e3cacce39decbc4cee.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
-     "via": "IP检索"
-    },
-    {
-     "site": "非凡",
-     "id": "45021",
-     "name": "超级宝贝JOJO第二季",
-     "pic": "https://web.feifeiacc.vip/upload/vod/20230321-1/cb07ab50ea82e3e54629b8b6d8a25ab2.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://vip.ffzy-online1.com/share/b5ab90fa9773176f49e9e5c51fbfac9f",
-     "via": "IP检索"
-    },
-    {
-     "site": "光速",
-     "id": "174823",
-     "name": "超级宝贝JOJO 第二季",
-     "pic": "https://img.guangsuimage.com/cover/721bc4c80edbce69921f70cb2d1920f1.jpg",
-     "note": "第52集",
-     "ep": 103,
-     "epu": "https://v.gsuus.com/play/mbk5EQ6e",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "85221",
-    "name": "超级宝贝JOJO第一季",
-    "pic": "https://p.lzp261211.com/upload/vod/20240320-1/c34d54f1fe4d820d347cdfae027b7cc0.jpg",
-    "note": "已完结",
-    "ep": 207,
-    "epu": "https://v.cdnlz19.com/share/2ec189dffa38b370a90ab64599937111",
-    "via": "关键词[启蒙]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "IP检索",
-    "关键词[亲子]+class",
-    "关键词[启蒙]+class",
-    "芒果官方"
-   ],
-   "sites_ok": 2,
-   "playable": true
-  },
   {
    "id": "汪汪队立大功",
    "title": "汪汪队立大功 第一季",
@@ -823,94 +654,6 @@
    "playable": true
   },
   {
-   "id": "小宋当家",
-   "title": "小宋当家",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20231211-1/1a6527752b155bb8499b6cd0fc78299b.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 199,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "78075",
-     "name": "小宋当家",
-     "pic": "https://p.lzp261211.com/upload/vod/20231211-1/1a6527752b155bb8499b6cd0fc78299b.jpg",
-     "note": "已完结",
-     "ep": 199,
-     "epu": "https://v.cdnlz19.com/share/dfb84a11f431c62436cfb760e30a34fe",
-     "via": "关键词[识字]+class",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "78075",
-    "name": "小宋当家",
-    "pic": "https://p.lzp261211.com/upload/vod/20231211-1/1a6527752b155bb8499b6cd0fc78299b.jpg",
-    "note": "已完结",
-    "ep": 199,
-    "epu": "https://v.cdnlz19.com/share/dfb84a11f431c62436cfb760e30a34fe",
-    "via": "关键词[识字]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "关键词[识字]+class"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "虹猫蓝兔快乐识字",
-   "title": "虹猫蓝兔快乐识字",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20240423-1/feb73bfa5a3fb755586a7cd6dbf8ce0c.jpg",
-   "tags": [
-    "国学诗词"
-   ],
-   "lang": "zh",
-   "age": "4-8",
-   "sites": 1,
-   "eps": 159,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "87439",
-     "name": "虹猫蓝兔快乐识字",
-     "pic": "https://p.lzp261211.com/upload/vod/20240423-1/feb73bfa5a3fb755586a7cd6dbf8ce0c.jpg",
-     "note": "已完结",
-     "ep": 159,
-     "epu": "https://v.cdnlz19.com/share/813c26fc0c3bf64573a10eafb3f8e5ee",
-     "via": "关键词[识字]+class",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "87439",
-    "name": "虹猫蓝兔快乐识字",
-    "pic": "https://p.lzp261211.com/upload/vod/20240423-1/feb73bfa5a3fb755586a7cd6dbf8ce0c.jpg",
-    "note": "已完结",
-    "ep": 159,
-    "epu": "https://v.cdnlz19.com/share/813c26fc0c3bf64573a10eafb3f8e5ee",
-    "via": "关键词[识字]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "关键词[识字]+class"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
    "id": "贝乐虎英文儿歌",
    "title": "贝乐虎英文儿歌",
    "subtitle": "第72集完结",
@@ -973,50 +716,6 @@
    },
    "via": [
     "IP检索"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "虹猫蓝兔乐翻天",
-   "title": "虹猫蓝兔乐翻天",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20240423-1/2c1d6eb81d55223f1db9fd8c6fabb9d5.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 129,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "87440",
-     "name": "虹猫蓝兔乐翻天",
-     "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2c1d6eb81d55223f1db9fd8c6fabb9d5.jpg",
-     "note": "已完结",
-     "ep": 129,
-     "epu": "https://v.cdnlz19.com/share/9f82b195b129c873424298c3285a2dc7",
-     "via": "关键词[益智]+class",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "87440",
-    "name": "虹猫蓝兔乐翻天",
-    "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2c1d6eb81d55223f1db9fd8c6fabb9d5.jpg",
-    "note": "已完结",
-    "ep": 129,
-    "epu": "https://v.cdnlz19.com/share/9f82b195b129c873424298c3285a2dc7",
-    "via": "关键词[益智]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "关键词[益智]+class"
    ],
    "sites_ok": 1,
    "playable": true
@@ -1162,207 +861,67 @@
    "playable": true
   },
   {
-   "id": "宝贝赳赳",
-   "title": "宝贝赳赳第五季",
-   "subtitle": "全52集",
-   "cover": "https://2img.hitv.com/preview/sp_images/2022/12/13/202212131548458301610.jpg",
+   "id": "瑞奇宝宝",
+   "title": "瑞奇宝宝第三季",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
    "tags": [
     "益智启蒙"
    ],
    "lang": "zh",
    "age": "3-6",
-   "sites": 1,
+   "sites": 3,
    "eps": 103,
    "refs": [
     {
-     "site": "量子",
-     "id": "85223",
-     "name": "宝贝赳赳第三季",
-     "pic": "https://0img.hitv.com/preview/sp_images/2021/08/16/202108161506400407426.jpg",
-     "note": "全52集",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/f029b6966e347f598bde7d37a5f655b3",
-     "via": "芒果官方",
+     "site": "魔都",
+     "id": "7617",
+     "name": "瑞奇宝宝第四季",
+     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
+     "note": "52集全",
+     "ep": 52,
+     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
+     "via": "IP检索",
      "ok": true,
-     "how": "播放页解析"
+     "how": "直链m3u8"
     },
     {
      "site": "量子",
-     "id": "81448",
-     "name": "宝贝赳赳第五季",
-     "pic": "https://2img.hitv.com/preview/sp_images/2022/12/13/202212131548458301610.jpg",
-     "note": "全52集",
+     "id": "30649",
+     "name": "瑞奇宝宝第三季",
+     "pic": "https://p.lzp261211.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+     "note": "已完结",
      "ep": 103,
-     "epu": "https://v.cdnlz17.com/share/fa6a0925d911185338b0acc93c66dc92",
-     "via": "芒果官方",
+     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
+     "via": "IP检索",
      "ok": false,
      "how": "HTTP404"
     },
     {
-     "site": "量子",
-     "id": "81448",
-     "name": "宝贝赳赳第五季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240125-1/de7d0362a010a0398cbac2541104f7af.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.cdnlz17.com/share/fa6a0925d911185338b0acc93c66dc92",
-     "via": "关键词[启蒙]+class"
-    },
-    {
-     "site": "量子",
-     "id": "81448",
-     "name": "宝贝赳赳第五季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240125-1/de7d0362a010a0398cbac2541104f7af.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.cdnlz17.com/share/fa6a0925d911185338b0acc93c66dc92",
-     "via": "关键词[亲子]+class"
-    },
-    {
-     "site": "量子",
-     "id": "85224",
-     "name": "宝贝赳赳第四季",
-     "pic": "https://1img.hitv.com/preview/sp_images/2022/06/28/202206281624260252237.jpg",
-     "note": "全30集",
-     "ep": 59,
-     "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "85224",
-     "name": "宝贝赳赳第四季",
-     "pic": "https://3img.hitv.com/preview/sp_images/2025/11/27/202511271532479848542.jpg",
-     "note": "全16集",
-     "ep": 59,
-     "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
-     "via": "芒果官方"
-    },
-    {
-     "site": "量子",
-     "id": "85224",
-     "name": "宝贝赳赳第四季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/95011cfd7f7de164ca39e64c2f767eea.jpg",
-     "note": "已完结",
-     "ep": 59,
-     "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
-     "via": "关键词[启蒙]+class"
-    },
-    {
-     "site": "量子",
-     "id": "85224",
-     "name": "宝贝赳赳第四季",
-     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/95011cfd7f7de164ca39e64c2f767eea.jpg",
-     "note": "已完结",
-     "ep": 59,
-     "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
-     "via": "关键词[亲子]+class"
+     "site": "魔都2",
+     "id": "7617",
+     "name": "瑞奇宝宝第四季",
+     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
+     "note": "52集全",
+     "ep": 52,
+     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
+     "via": "IP检索"
     }
    ],
    "best": {
-    "site": "量子",
-    "id": "85223",
-    "name": "宝贝赳赳第三季",
-    "pic": "https://0img.hitv.com/preview/sp_images/2021/08/16/202108161506400407426.jpg",
-    "note": "全52集",
-    "ep": 103,
-    "epu": "https://v.cdnlz19.com/share/f029b6966e347f598bde7d37a5f655b3",
-    "via": "芒果官方",
+    "site": "魔都",
+    "id": "7617",
+    "name": "瑞奇宝宝第四季",
+    "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
+    "note": "52集全",
+    "ep": 52,
+    "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
+    "via": "IP检索",
     "ok": true,
-    "how": "播放页解析"
+    "how": "直链m3u8"
    },
    "via": [
-    "关键词[亲子]+class",
-    "关键词[启蒙]+class",
-    "芒果官方"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "汉字侠神奇汉字星球",
-   "title": "汉字侠·神奇汉字星球",
-   "subtitle": "全52集",
-   "cover": "https://3img.hitv.com/preview/sp_images/2021/03/05/20210305124537407.jpg",
-   "tags": [
-    "益智启蒙"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 1,
-   "eps": 103,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "85721",
-     "name": "汉字侠·神奇汉字星球",
-     "pic": "https://3img.hitv.com/preview/sp_images/2021/03/05/20210305124537407.jpg",
-     "note": "全52集",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/4184dfd001b86c06f7f048b37a1aef50",
-     "via": "芒果官方",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "85721",
-    "name": "汉字侠·神奇汉字星球",
-    "pic": "https://3img.hitv.com/preview/sp_images/2021/03/05/20210305124537407.jpg",
-    "note": "全52集",
-    "ep": 103,
-    "epu": "https://v.cdnlz19.com/share/4184dfd001b86c06f7f048b37a1aef50",
-    "via": "芒果官方",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "芒果官方"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "恐龙宝贝之失落的文明",
-   "title": "恐龙宝贝之失落的文明",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
-   "tags": [
-    "恐龙"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 103,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "87443",
-     "name": "恐龙宝贝之失落的文明",
-     "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://v.cdnlz19.com/share/76033d11df25bb5c050fea077e1b02b6",
-     "via": "关键词[恐龙]+class",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "87443",
-    "name": "恐龙宝贝之失落的文明",
-    "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
-    "note": "已完结",
-    "ep": 103,
-    "epu": "https://v.cdnlz19.com/share/76033d11df25bb5c050fea077e1b02b6",
-    "via": "关键词[恐龙]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "关键词[恐龙]+class"
+    "IP检索"
    ],
    "sites_ok": 1,
    "playable": true
@@ -1540,138 +1099,6 @@
    },
    "via": [
     "IP检索"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "驴友阿凡提",
-   "title": "驴友阿凡提",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20240225-1/15ab8b41196154f4caa537022b534c48.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 51,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "83796",
-     "name": "驴友阿凡提",
-     "pic": "https://p.lzp261211.com/upload/vod/20240225-1/15ab8b41196154f4caa537022b534c48.jpg",
-     "note": "已完结",
-     "ep": 51,
-     "epu": "https://v.cdnlz19.com/share/dbe2ec22cee2bf4699ca1c0629805450",
-     "via": "关键词[少儿]+class",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "83796",
-    "name": "驴友阿凡提",
-    "pic": "https://p.lzp261211.com/upload/vod/20240225-1/15ab8b41196154f4caa537022b534c48.jpg",
-    "note": "已完结",
-    "ep": 51,
-    "epu": "https://v.cdnlz19.com/share/dbe2ec22cee2bf4699ca1c0629805450",
-    "via": "关键词[少儿]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "关键词[少儿]+class"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "喜羊羊与灰太狼之羊羊趣冒险",
-   "title": "喜羊羊与灰太狼之羊羊趣冒险",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20231004-1/eb5ba4ca1a18305ca752c901224b3b5b.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 51,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "72784",
-     "name": "喜羊羊与灰太狼之羊羊趣冒险",
-     "pic": "https://p.lzp261211.com/upload/vod/20231004-1/eb5ba4ca1a18305ca752c901224b3b5b.jpg",
-     "note": "已完结",
-     "ep": 51,
-     "epu": "https://v.cdnlz19.com/share/fface8385abbf94b4593a0ed53a0c70f",
-     "via": "关键词[益智]+class",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "72784",
-    "name": "喜羊羊与灰太狼之羊羊趣冒险",
-    "pic": "https://p.lzp261211.com/upload/vod/20231004-1/eb5ba4ca1a18305ca752c901224b3b5b.jpg",
-    "note": "已完结",
-    "ep": 51,
-    "epu": "https://v.cdnlz19.com/share/fface8385abbf94b4593a0ed53a0c70f",
-    "via": "关键词[益智]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "关键词[益智]+class"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "阿优之神奇幻镜",
-   "title": "阿优之神奇幻镜",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20240530-1/b4f087b5c999f5992960f2e720316561.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 51,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "89395",
-     "name": "阿优之神奇幻镜",
-     "pic": "https://p.lzp261211.com/upload/vod/20240530-1/b4f087b5c999f5992960f2e720316561.jpg",
-     "note": "已完结",
-     "ep": 51,
-     "epu": "https://v.cdnlz19.com/share/bdbd71e61c60aeef26e59efc4eeb3b92",
-     "via": "关键词[拼音]+class",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "89395",
-    "name": "阿优之神奇幻镜",
-    "pic": "https://p.lzp261211.com/upload/vod/20240530-1/b4f087b5c999f5992960f2e720316561.jpg",
-    "note": "已完结",
-    "ep": 51,
-    "epu": "https://v.cdnlz19.com/share/bdbd71e61c60aeef26e59efc4eeb3b92",
-    "via": "关键词[拼音]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "关键词[拼音]+class"
    ],
    "sites_ok": 1,
    "playable": true
@@ -2005,50 +1432,6 @@
    },
    "via": [
     "IP检索"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
-   "id": "蜡笔小新呼唤传说跳吧朋友",
-   "title": "蜡笔小新：呼唤传说！跳吧！朋友！",
-   "subtitle": "HD",
-   "cover": "https://p.lzp261211.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 3,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "37451",
-     "name": "蜡笔小新：呼唤传说！跳吧！朋友！",
-     "pic": "https://p.lzp261211.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
-     "note": "HD",
-     "ep": 3,
-     "epu": "https://vip1.lz-cdn7.com/share/8f87878fd33e07ea418c37fa7ac69b73",
-     "via": "关键词[幼儿]+class",
-     "ok": true,
-     "how": "播放页解析"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "37451",
-    "name": "蜡笔小新：呼唤传说！跳吧！朋友！",
-    "pic": "https://p.lzp261211.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
-    "note": "HD",
-    "ep": 3,
-    "epu": "https://vip1.lz-cdn7.com/share/8f87878fd33e07ea418c37fa7ac69b73",
-    "via": "关键词[幼儿]+class",
-    "ok": true,
-    "how": "播放页解析"
-   },
-   "via": [
-    "关键词[幼儿]+class"
    ],
    "sites_ok": 1,
    "playable": true
@@ -2809,16 +2192,6 @@
      "note": "已完结",
      "ep": 311,
      "epu": "https://vip1.lz-cdn.com/share/1efe3f93c5946a59edbdb0444bc4a463",
-     "via": "关键词[幼儿]+class"
-    },
-    {
-     "site": "量子",
-     "id": "39269",
-     "name": "百变校巴全集",
-     "pic": "https://p.lzp261211.com/upload/vod/20221113-1/94affe936a211349a1c1e4799f6993af.jpg",
-     "note": "已完结",
-     "ep": 311,
-     "epu": "https://vip1.lz-cdn.com/share/1efe3f93c5946a59edbdb0444bc4a463",
      "via": "IP检索"
     }
    ],
@@ -2836,7 +2209,6 @@
    },
    "via": [
     "IP检索",
-    "关键词[幼儿]+class",
     "芒果官方"
    ],
    "sites_ok": 0,
@@ -2927,6 +2299,154 @@
    },
    "via": [
     "关键词[少儿]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "超级宝贝jojo",
+   "title": "超级宝贝JOJO",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20240320-1/c34d54f1fe4d820d347cdfae027b7cc0.jpg",
+   "tags": [
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 7,
+   "eps": 207,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "85221",
+     "name": "超级宝贝JOJO第一季",
+     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/c34d54f1fe4d820d347cdfae027b7cc0.jpg",
+     "note": "已完结",
+     "ep": 207,
+     "epu": "https://v.cdnlz19.com/share/2ec189dffa38b370a90ab64599937111",
+     "via": "关键词[启蒙]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "火狐",
+     "id": "72065",
+     "name": "超级宝贝JOJO 第一季",
+     "pic": "https://hhmage.com/cover/b2a962c7aa41fe6c579776d7d1b79af1.jpg",
+     "note": "第104集完结",
+     "ep": 207,
+     "epu": "https://play.hhuus.com/play/1aMnlvRb",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "艾旦",
+     "id": "81285",
+     "name": "超级宝贝JOJO",
+     "pic": "https://ddmf.net//upload/vod/20240102-1/d8ab3aa3a35723b17d7197a47d9b914d.jpg",
+     "note": "104集全",
+     "ep": 207,
+     "epu": "https://yzzy.play-cdn19.com/20240101/11934_e507dcbf/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "金鹰",
+     "id": "50969",
+     "name": "超级宝贝JOJO 第一季",
+     "pic": "https://image.jinyingimg.com/cover/b2a962c7aa41fe6c579776d7d1b79af1.jpg",
+     "note": "第104集完结",
+     "ep": 207,
+     "epu": "https://hd.kuktxu.com/play/wdLmkrje",
+     "via": "IP检索"
+    },
+    {
+     "site": "虎牙",
+     "id": "48862",
+     "name": "超级宝贝JOJO 第一季",
+     "pic": "https://image.huyajs.com/cover/b2a962c7aa41fe6c579776d7d1b79af1.jpg",
+     "note": "第104集完结",
+     "ep": 104,
+     "epu": "https://1080p.huyall.com/play/wdLmkrje/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "量子",
+     "id": "85222",
+     "name": "超级宝贝JOJO第二季",
+     "pic": "https://1img.hitv.com/preview/internettv/sp_images/ott/2019/8/16/dongman/331145/20190816095055439-new.jpg",
+     "note": "全104集",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "85222",
+     "name": "超级宝贝JOJO第二季",
+     "pic": "https://3img.hitv.com/preview/sp_images/2021/01/21/20210121134125532.jpg",
+     "note": "全52集",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "85222",
+     "name": "超级宝贝JOJO第二季",
+     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/a5a6db4b421d48e3cacce39decbc4cee.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
+     "via": "关键词[启蒙]+class"
+    },
+    {
+     "site": "量子",
+     "id": "85222",
+     "name": "超级宝贝JOJO第二季",
+     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/a5a6db4b421d48e3cacce39decbc4cee.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/a37f7e73b30fe57804f10fcde7d5d54b",
+     "via": "IP检索"
+    },
+    {
+     "site": "非凡",
+     "id": "45021",
+     "name": "超级宝贝JOJO第二季",
+     "pic": "https://web.feifeiacc.vip/upload/vod/20230321-1/cb07ab50ea82e3e54629b8b6d8a25ab2.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://vip.ffzy-online1.com/share/b5ab90fa9773176f49e9e5c51fbfac9f",
+     "via": "IP检索"
+    },
+    {
+     "site": "光速",
+     "id": "174823",
+     "name": "超级宝贝JOJO 第二季",
+     "pic": "https://img.guangsuimage.com/cover/721bc4c80edbce69921f70cb2d1920f1.jpg",
+     "note": "第52集",
+     "ep": 103,
+     "epu": "https://v.gsuus.com/play/mbk5EQ6e",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "85221",
+    "name": "超级宝贝JOJO第一季",
+    "pic": "https://p.lzp261211.com/upload/vod/20240320-1/c34d54f1fe4d820d347cdfae027b7cc0.jpg",
+    "note": "已完结",
+    "ep": 207,
+    "epu": "https://v.cdnlz19.com/share/2ec189dffa38b370a90ab64599937111",
+    "via": "关键词[启蒙]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "IP检索",
+    "关键词[启蒙]+class",
+    "芒果官方"
    ],
    "sites_ok": 0,
    "playable": false
@@ -3121,6 +2641,50 @@
    "playable": false
   },
   {
+   "id": "小宋当家",
+   "title": "小宋当家",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20231211-1/1a6527752b155bb8499b6cd0fc78299b.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 199,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "78075",
+     "name": "小宋当家",
+     "pic": "https://p.lzp261211.com/upload/vod/20231211-1/1a6527752b155bb8499b6cd0fc78299b.jpg",
+     "note": "已完结",
+     "ep": 199,
+     "epu": "https://v.cdnlz19.com/share/dfb84a11f431c62436cfb760e30a34fe",
+     "via": "关键词[识字]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "78075",
+    "name": "小宋当家",
+    "pic": "https://p.lzp261211.com/upload/vod/20231211-1/1a6527752b155bb8499b6cd0fc78299b.jpg",
+    "note": "已完结",
+    "ep": 199,
+    "epu": "https://v.cdnlz19.com/share/dfb84a11f431c62436cfb760e30a34fe",
+    "via": "关键词[识字]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[识字]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "jojo英语启蒙",
    "title": "JoJo英语启蒙",
    "subtitle": "更新至100集",
@@ -3209,10 +2773,54 @@
    "playable": false
   },
   {
+   "id": "虹猫蓝兔快乐识字",
+   "title": "虹猫蓝兔快乐识字",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20240423-1/feb73bfa5a3fb755586a7cd6dbf8ce0c.jpg",
+   "tags": [
+    "国学诗词"
+   ],
+   "lang": "zh",
+   "age": "4-8",
+   "sites": 1,
+   "eps": 159,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "87439",
+     "name": "虹猫蓝兔快乐识字",
+     "pic": "https://p.lzp261211.com/upload/vod/20240423-1/feb73bfa5a3fb755586a7cd6dbf8ce0c.jpg",
+     "note": "已完结",
+     "ep": 159,
+     "epu": "https://v.cdnlz19.com/share/813c26fc0c3bf64573a10eafb3f8e5ee",
+     "via": "关键词[识字]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "87439",
+    "name": "虹猫蓝兔快乐识字",
+    "pic": "https://p.lzp261211.com/upload/vod/20240423-1/feb73bfa5a3fb755586a7cd6dbf8ce0c.jpg",
+    "note": "已完结",
+    "ep": 159,
+    "epu": "https://v.cdnlz19.com/share/813c26fc0c3bf64573a10eafb3f8e5ee",
+    "via": "关键词[识字]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[识字]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "雪王来了",
-   "title": "雪王来了",
-   "subtitle": "更新第40集",
-   "cover": "https://ddmf.net/upload/vod/20260821-1/5a170cb436adef21fa9c26d5c58d5892.png",
+   "title": "雪王来了！",
+   "subtitle": "已完结",
+   "cover": "https://ddmf.net/upload/vod/20260821-1/70eee9cc75d42e8b4f3188b30bf0955a.jpg",
    "tags": [
     "动画片"
    ],
@@ -3223,22 +2831,22 @@
    "refs": [
     {
      "site": "艾旦",
-     "id": "201470",
-     "name": "雪王来了",
-     "pic": "https://ddmf.net/upload/vod/20260821-1/5a170cb436adef21fa9c26d5c58d5892.png",
-     "note": "更新第40集",
+     "id": "201487",
+     "name": "雪王来了！",
+     "pic": "https://ddmf.net/upload/vod/20260821-1/70eee9cc75d42e8b4f3188b30bf0955a.jpg",
+     "note": "已完结",
      "ep": 157,
-     "epu": "https://v3.ppqrrs.com/wjv3/202608/21/zdvH2t6KY597/video/index.m3u8",
+     "epu": "https://v.lzcdn31.com/20260821/10289_f453e790/index.m3u8",
      "via": "IP检索",
      "ok": false,
-     "how": "HTTP403"
+     "how": "HTTP404"
     },
     {
      "site": "量子",
      "id": "153232",
      "name": "雪王来了！",
      "pic": "https://p.lzp261211.com/upload/vod/20260821-1/cf48810c6c966b5d4718f776af840559.jpg",
-     "note": "更新至第40集",
+     "note": "已完结",
      "ep": 79,
      "epu": "https://v.lzcdn31.com/share/85dca1d270f7f9aef00c9d372f114482",
      "via": "IP检索",
@@ -3288,15 +2896,15 @@
    ],
    "best": {
     "site": "艾旦",
-    "id": "201470",
-    "name": "雪王来了",
-    "pic": "https://ddmf.net/upload/vod/20260821-1/5a170cb436adef21fa9c26d5c58d5892.png",
-    "note": "更新第40集",
+    "id": "201487",
+    "name": "雪王来了！",
+    "pic": "https://ddmf.net/upload/vod/20260821-1/70eee9cc75d42e8b4f3188b30bf0955a.jpg",
+    "note": "已完结",
     "ep": 157,
-    "epu": "https://v3.ppqrrs.com/wjv3/202608/21/zdvH2t6KY597/video/index.m3u8",
+    "epu": "https://v.lzcdn31.com/20260821/10289_f453e790/index.m3u8",
     "via": "IP检索",
     "ok": false,
-    "how": "HTTP403"
+    "how": "HTTP404"
    },
    "via": [
     "IP检索"
@@ -3391,6 +2999,50 @@
    },
    "via": [
     "儿童儿歌分类"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "虹猫蓝兔乐翻天",
+   "title": "虹猫蓝兔乐翻天",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20240423-1/2c1d6eb81d55223f1db9fd8c6fabb9d5.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 129,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "87440",
+     "name": "虹猫蓝兔乐翻天",
+     "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2c1d6eb81d55223f1db9fd8c6fabb9d5.jpg",
+     "note": "已完结",
+     "ep": 129,
+     "epu": "https://v.cdnlz19.com/share/9f82b195b129c873424298c3285a2dc7",
+     "via": "关键词[益智]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "87440",
+    "name": "虹猫蓝兔乐翻天",
+    "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2c1d6eb81d55223f1db9fd8c6fabb9d5.jpg",
+    "note": "已完结",
+    "ep": 129,
+    "epu": "https://v.cdnlz19.com/share/9f82b195b129c873424298c3285a2dc7",
+    "via": "关键词[益智]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[益智]+class"
    ],
    "sites_ok": 0,
    "playable": false
@@ -3909,93 +3561,6 @@
    "playable": false
   },
   {
-   "id": "瑞奇宝宝",
-   "title": "瑞奇宝宝第三季",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-   "tags": [
-    "益智启蒙"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 3,
-   "eps": 103,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "30649",
-     "name": "瑞奇宝宝第三季",
-     "pic": "https://p.lzp261211.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
-     "via": "关键词[早教]+class",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "量子",
-     "id": "30648",
-     "name": "瑞奇宝宝第二季",
-     "pic": "https://p.lzp261211.com/upload/vod/20220815-1/e3b2fe81d06eab9eed40720015f76bee.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://vip1.lz-cdn5.com/share/8ec5b0349f854db2ef01107469dc85e6",
-     "via": "关键词[早教]+class",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "量子",
-     "id": "30649",
-     "name": "瑞奇宝宝第三季",
-     "pic": "https://p.lzp261211.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
-     "via": "IP检索"
-    },
-    {
-     "site": "魔都",
-     "id": "7617",
-     "name": "瑞奇宝宝第四季",
-     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
-     "note": "52集全",
-     "ep": 52,
-     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "魔都2",
-     "id": "7617",
-     "name": "瑞奇宝宝第四季",
-     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
-     "note": "52集全",
-     "ep": 52,
-     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "30649",
-    "name": "瑞奇宝宝第三季",
-    "pic": "https://p.lzp261211.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-    "note": "已完结",
-    "ep": 103,
-    "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
-    "via": "关键词[早教]+class",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "IP检索",
-    "关键词[早教]+class"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "小猪佩奇",
    "title": "小猪佩奇第九季",
    "subtitle": "全52集",
@@ -4073,16 +3638,6 @@
      "via": "芒果官方"
     },
     {
-     "site": "量子",
-     "id": "38438",
-     "name": "小猪佩奇第九季",
-     "pic": "https://p.lzp261211.com/upload/vod/20221103-1/95c4bcea6040d94a017ad0de8874e49c.jpg",
-     "note": "更新至第49集",
-     "ep": 97,
-     "epu": "https://vip.lz-cdn14.com/share/61d584107d2d965b4bc26d8c9958b518",
-     "via": "关键词[佩奇]+class"
-    },
-    {
      "site": "创享",
      "id": "290011",
      "name": "小猪佩奇 第一季",
@@ -4156,7 +3711,103 @@
     "how": "HTTP404"
    },
    "via": [
-    "关键词[佩奇]+class",
+    "芒果官方"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "宝贝赳赳",
+   "title": "宝贝赳赳第五季",
+   "subtitle": "全52集",
+   "cover": "https://2img.hitv.com/preview/sp_images/2022/12/13/202212131548458301610.jpg",
+   "tags": [
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 1,
+   "eps": 103,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "81448",
+     "name": "宝贝赳赳第五季",
+     "pic": "https://2img.hitv.com/preview/sp_images/2022/12/13/202212131548458301610.jpg",
+     "note": "全52集",
+     "ep": 103,
+     "epu": "https://v.cdnlz17.com/share/fa6a0925d911185338b0acc93c66dc92",
+     "via": "芒果官方",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "85223",
+     "name": "宝贝赳赳第三季",
+     "pic": "https://0img.hitv.com/preview/sp_images/2021/08/16/202108161506400407426.jpg",
+     "note": "全52集",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/f029b6966e347f598bde7d37a5f655b3",
+     "via": "芒果官方",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "81448",
+     "name": "宝贝赳赳第五季",
+     "pic": "https://p.lzp261211.com/upload/vod/20240125-1/de7d0362a010a0398cbac2541104f7af.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.cdnlz17.com/share/fa6a0925d911185338b0acc93c66dc92",
+     "via": "关键词[启蒙]+class"
+    },
+    {
+     "site": "量子",
+     "id": "85224",
+     "name": "宝贝赳赳第四季",
+     "pic": "https://1img.hitv.com/preview/sp_images/2022/06/28/202206281624260252237.jpg",
+     "note": "全30集",
+     "ep": 59,
+     "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "85224",
+     "name": "宝贝赳赳第四季",
+     "pic": "https://3img.hitv.com/preview/sp_images/2025/11/27/202511271532479848542.jpg",
+     "note": "全16集",
+     "ep": 59,
+     "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
+     "via": "芒果官方"
+    },
+    {
+     "site": "量子",
+     "id": "85224",
+     "name": "宝贝赳赳第四季",
+     "pic": "https://p.lzp261211.com/upload/vod/20240320-1/95011cfd7f7de164ca39e64c2f767eea.jpg",
+     "note": "已完结",
+     "ep": 59,
+     "epu": "https://v.cdnlz19.com/share/005f441a9cc1899a77591ccf67fd8cf7",
+     "via": "关键词[启蒙]+class"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "81448",
+    "name": "宝贝赳赳第五季",
+    "pic": "https://2img.hitv.com/preview/sp_images/2022/12/13/202212131548458301610.jpg",
+    "note": "全52集",
+    "ep": 103,
+    "epu": "https://v.cdnlz17.com/share/fa6a0925d911185338b0acc93c66dc92",
+    "via": "芒果官方",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[启蒙]+class",
     "芒果官方"
    ],
    "sites_ok": 0,
@@ -4339,6 +3990,50 @@
    "playable": false
   },
   {
+   "id": "汉字侠神奇汉字星球",
+   "title": "汉字侠·神奇汉字星球",
+   "subtitle": "全52集",
+   "cover": "https://3img.hitv.com/preview/sp_images/2021/03/05/20210305124537407.jpg",
+   "tags": [
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 1,
+   "eps": 103,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "85721",
+     "name": "汉字侠·神奇汉字星球",
+     "pic": "https://3img.hitv.com/preview/sp_images/2021/03/05/20210305124537407.jpg",
+     "note": "全52集",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/4184dfd001b86c06f7f048b37a1aef50",
+     "via": "芒果官方",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "85721",
+    "name": "汉字侠·神奇汉字星球",
+    "pic": "https://3img.hitv.com/preview/sp_images/2021/03/05/20210305124537407.jpg",
+    "note": "全52集",
+    "ep": 103,
+    "epu": "https://v.cdnlz19.com/share/4184dfd001b86c06f7f048b37a1aef50",
+    "via": "芒果官方",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "芒果官方"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "幸福小镇",
    "title": "幸福小镇",
    "subtitle": "已完结",
@@ -4378,6 +4073,50 @@
    },
    "via": [
     "关键词[少儿]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "恐龙宝贝之失落的文明",
+   "title": "恐龙宝贝之失落的文明",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
+   "tags": [
+    "恐龙"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 103,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "87443",
+     "name": "恐龙宝贝之失落的文明",
+     "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://v.cdnlz19.com/share/76033d11df25bb5c050fea077e1b02b6",
+     "via": "关键词[恐龙]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "87443",
+    "name": "恐龙宝贝之失落的文明",
+    "pic": "https://p.lzp261211.com/upload/vod/20240423-1/2fe98a16913b09896a78a6acaa718045.jpg",
+    "note": "已完结",
+    "ep": 103,
+    "epu": "https://v.cdnlz19.com/share/76033d11df25bb5c050fea077e1b02b6",
+    "via": "关键词[恐龙]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[恐龙]+class"
    ],
    "sites_ok": 0,
    "playable": false
@@ -5177,103 +4916,6 @@
    },
    "via": [
     "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "米奇妙妙屋",
-   "title": "米奇妙妙屋第四季",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261211.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
-   "tags": [
-    "动物"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 3,
-   "eps": 77,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "42481",
-     "name": "米奇妙妙屋第二季",
-     "pic": "https://p.lzp261211.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
-     "note": "已完结",
-     "ep": 77,
-     "epu": "https://vip1.lz-cdn6.com/share/bfe50086ca73fad392f894e58eb2bf4b",
-     "via": "关键词[早教]+class",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "量子",
-     "id": "42482",
-     "name": "米奇妙妙屋第三季",
-     "pic": "https://p.lzp261211.com/upload/vod/20221207-1/a1e77ee50bf96e3e4c79e61c64e18930.jpg",
-     "note": "已完结",
-     "ep": 69,
-     "epu": "https://vip1.lz-cdn6.com/share/63d37ad90673f036d66e310f2b5cc768",
-     "via": "关键词[早教]+class",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "量子",
-     "id": "42483",
-     "name": "米奇妙妙屋第四季",
-     "pic": "https://p.lzp261211.com/upload/vod/20221207-1/6b2137502a947dd1743bd6930b4aeb57.jpg",
-     "note": "已完结",
-     "ep": 43,
-     "epu": "https://vip1.lz-cdn6.com/share/a050de22d78530d3428d02b553dceb7a",
-     "via": "关键词[早教]+class"
-    },
-    {
-     "site": "艾旦",
-     "id": "5248",
-     "name": "米奇妙妙屋 第一季",
-     "pic": "https://ddmf.net//upload/vod/20211002-6/8a4f845716d2256743c5cddc8c7acbfc.jpg",
-     "note": "26集全",
-     "ep": 26,
-     "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "量子",
-     "id": "42484",
-     "name": "米奇妙妙屋第五季",
-     "pic": "https://p.lzp261211.com/upload/vod/20221207-1/ad26a25913688aca98a9112b0becebcf.jpg",
-     "note": "已完结",
-     "ep": 19,
-     "epu": "https://vip1.lz-cdn6.com/share/4308acc8c96ae3e22252c9700fb1e2ee",
-     "via": "IP检索"
-    },
-    {
-     "site": "非凡",
-     "id": "54006",
-     "name": "米奇妙妙屋第五季",
-     "pic": "https://web.feifeiacc.vip/upload/vod/20230522-1/9a683792851324a87ecc3a4800d0dab5.jpg",
-     "note": "已完结",
-     "ep": 19,
-     "epu": "https://vod.feifei-online.com/share/e04a9a2d51029f73f5c3b7a085de91ee",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "42481",
-    "name": "米奇妙妙屋第二季",
-    "pic": "https://p.lzp261211.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
-    "note": "已完结",
-    "ep": 77,
-    "epu": "https://vip1.lz-cdn6.com/share/bfe50086ca73fad392f894e58eb2bf4b",
-    "via": "关键词[早教]+class",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "IP检索",
-    "关键词[早教]+class"
    ],
    "sites_ok": 0,
    "playable": false
@@ -6172,16 +5814,6 @@
      "via": "芒果官方",
      "ok": false,
      "how": "HTTP404"
-    },
-    {
-     "site": "量子",
-     "id": "150634",
-     "name": "小猪佩奇第十二季国语",
-     "pic": "https://p.lzp261211.com/upload/vod/20260807-1/71f0ae9cabe81e7070d0ceb3aa6937cf.webp",
-     "note": "已完结",
-     "ep": 51,
-     "epu": "https://v.lzcdn31.com/share/5f0ad4db43d8723d18169b2e4817a160",
-     "via": "IP检索"
     }
    ],
    "best": {
@@ -6197,7 +5829,6 @@
     "how": "HTTP404"
    },
    "via": [
-    "IP检索",
     "芒果官方"
    ],
    "sites_ok": 0,
@@ -6448,6 +6079,50 @@
    "playable": false
   },
   {
+   "id": "驴友阿凡提",
+   "title": "驴友阿凡提",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20240225-1/15ab8b41196154f4caa537022b534c48.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 51,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "83796",
+     "name": "驴友阿凡提",
+     "pic": "https://p.lzp261211.com/upload/vod/20240225-1/15ab8b41196154f4caa537022b534c48.jpg",
+     "note": "已完结",
+     "ep": 51,
+     "epu": "https://v.cdnlz19.com/share/dbe2ec22cee2bf4699ca1c0629805450",
+     "via": "关键词[少儿]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "83796",
+    "name": "驴友阿凡提",
+    "pic": "https://p.lzp261211.com/upload/vod/20240225-1/15ab8b41196154f4caa537022b534c48.jpg",
+    "note": "已完结",
+    "ep": 51,
+    "epu": "https://v.cdnlz19.com/share/dbe2ec22cee2bf4699ca1c0629805450",
+    "via": "关键词[少儿]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[少儿]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "故事奶奶2",
    "title": "故事奶奶2",
    "subtitle": "已完结",
@@ -6487,6 +6162,94 @@
    },
    "via": [
     "关键词[少儿]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "喜羊羊与灰太狼之羊羊趣冒险",
+   "title": "喜羊羊与灰太狼之羊羊趣冒险",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20231004-1/eb5ba4ca1a18305ca752c901224b3b5b.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 51,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "72784",
+     "name": "喜羊羊与灰太狼之羊羊趣冒险",
+     "pic": "https://p.lzp261211.com/upload/vod/20231004-1/eb5ba4ca1a18305ca752c901224b3b5b.jpg",
+     "note": "已完结",
+     "ep": 51,
+     "epu": "https://v.cdnlz19.com/share/fface8385abbf94b4593a0ed53a0c70f",
+     "via": "关键词[益智]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "72784",
+    "name": "喜羊羊与灰太狼之羊羊趣冒险",
+    "pic": "https://p.lzp261211.com/upload/vod/20231004-1/eb5ba4ca1a18305ca752c901224b3b5b.jpg",
+    "note": "已完结",
+    "ep": 51,
+    "epu": "https://v.cdnlz19.com/share/fface8385abbf94b4593a0ed53a0c70f",
+    "via": "关键词[益智]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[益智]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "阿优之神奇幻镜",
+   "title": "阿优之神奇幻镜",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261211.com/upload/vod/20240530-1/b4f087b5c999f5992960f2e720316561.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 51,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "89395",
+     "name": "阿优之神奇幻镜",
+     "pic": "https://p.lzp261211.com/upload/vod/20240530-1/b4f087b5c999f5992960f2e720316561.jpg",
+     "note": "已完结",
+     "ep": 51,
+     "epu": "https://v.cdnlz19.com/share/bdbd71e61c60aeef26e59efc4eeb3b92",
+     "via": "关键词[拼音]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "89395",
+    "name": "阿优之神奇幻镜",
+    "pic": "https://p.lzp261211.com/upload/vod/20240530-1/b4f087b5c999f5992960f2e720316561.jpg",
+    "note": "已完结",
+    "ep": 51,
+    "epu": "https://v.cdnlz19.com/share/bdbd71e61c60aeef26e59efc4eeb3b92",
+    "via": "关键词[拼音]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[拼音]+class"
    ],
    "sites_ok": 0,
    "playable": false
@@ -7291,8 +7054,8 @@
      "id": "216976",
      "name": "超级飞侠21之动物守护任务（上）",
      "pic": "https://ddmf.net/upload/vod/20261221-1/caf6d20b56f71d7c1a87ec7a0c28f1bc.jpg",
-     "note": "更新至第16集",
-     "ep": 31,
+     "note": "更新至第18集",
+     "ep": 35,
      "epu": "https://svip.yzzy33-play.vip/20261221/24525_68be68a4/index.m3u8",
      "via": "IP检索",
      "ok": false,
@@ -7303,8 +7066,8 @@
      "id": "94634",
      "name": "超级飞侠21之动物守护任务（上）",
      "pic": "https://www.mdzypic.com/upload/vod/20261221-1/b40c34bbeb9a1fbdf1acd3e510c3db8b.webp",
-     "note": "更新至16集",
-     "ep": 17,
+     "note": "更新至18集",
+     "ep": 19,
      "epu": "https://play.modujx17.com/20261221/PyKmqMbn/index.m3u8",
      "via": "IP检索"
     },
@@ -7313,8 +7076,8 @@
      "id": "94634",
      "name": "超级飞侠21之动物守护任务（上）",
      "pic": "https://www.mdzypic.com/upload/vod/20261221-1/b40c34bbeb9a1fbdf1acd3e510c3db8b.webp",
-     "note": "更新至16集",
-     "ep": 17,
+     "note": "更新至18集",
+     "ep": 19,
      "epu": "https://play.modujx17.com/20261221/PyKmqMbn/index.m3u8",
      "via": "IP检索"
     }
@@ -8061,6 +7824,72 @@
    "playable": false
   },
   {
+   "id": "米奇妙妙屋",
+   "title": "米奇妙妙屋第五季",
+   "subtitle": "26集全",
+   "cover": "https://ddmf.net//upload/vod/20211002-6/8a4f845716d2256743c5cddc8c7acbfc.jpg",
+   "tags": [
+    "动物"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 3,
+   "eps": 26,
+   "refs": [
+    {
+     "site": "艾旦",
+     "id": "5248",
+     "name": "米奇妙妙屋 第一季",
+     "pic": "https://ddmf.net//upload/vod/20211002-6/8a4f845716d2256743c5cddc8c7acbfc.jpg",
+     "note": "26集全",
+     "ep": 26,
+     "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP401"
+    },
+    {
+     "site": "量子",
+     "id": "42484",
+     "name": "米奇妙妙屋第五季",
+     "pic": "https://p.lzp261211.com/upload/vod/20221207-1/ad26a25913688aca98a9112b0becebcf.jpg",
+     "note": "已完结",
+     "ep": 19,
+     "epu": "https://vip1.lz-cdn6.com/share/4308acc8c96ae3e22252c9700fb1e2ee",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "非凡",
+     "id": "54006",
+     "name": "米奇妙妙屋第五季",
+     "pic": "https://web.feifeiacc.vip/upload/vod/20230522-1/9a683792851324a87ecc3a4800d0dab5.jpg",
+     "note": "已完结",
+     "ep": 19,
+     "epu": "https://vod.feifei-online.com/share/e04a9a2d51029f73f5c3b7a085de91ee",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "艾旦",
+    "id": "5248",
+    "name": "米奇妙妙屋 第一季",
+    "pic": "https://ddmf.net//upload/vod/20211002-6/8a4f845716d2256743c5cddc8c7acbfc.jpg",
+    "note": "26集全",
+    "ep": 26,
+    "epu": "https://vod2.kczybf.com/20221129/MKINr81Z/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP401"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "daveandavanurseryrhymesandkidssongsseason1歌曲",
    "title": "Dave and Ava Nursery Rhymes and Kids Songs Season 1 歌曲第一季",
    "subtitle": "",
@@ -8172,7 +8001,7 @@
      "epu": "https://cdn.yzzyvip-32.com/20260422/33062_99ba0936/index.m3u8",
      "via": "IP检索",
      "ok": false,
-     "how": "ConnectionError"
+     "how": "播放页无m3u8"
     }
    ],
    "best": {
@@ -8185,7 +8014,7 @@
     "epu": "https://cdn.yzzyvip-32.com/20260422/33062_99ba0936/index.m3u8",
     "via": "IP检索",
     "ok": false,
-    "how": "ConnectionError"
+    "how": "播放页无m3u8"
    },
    "via": [
     "IP检索"
@@ -9162,16 +8991,6 @@
      "how": "HTTP404"
     },
     {
-     "site": "量子",
-     "id": "156936",
-     "name": "汪汪队立大功大电影3：勇闯恐龙岛",
-     "pic": "https://p.lzp261211.com/upload/vod/20260911-1/cf8b776c8b302505d19b36ed64c8b683.webp",
-     "note": "HD",
-     "ep": 1,
-     "epu": "https://v.lfthirtytwo.com/20260911/10417_839f4ac3/index.m3u8",
-     "via": "IP检索"
-    },
-    {
      "site": "非凡",
      "id": "98983",
      "name": "汪汪队立大功大电影3：勇闯恐龙岛",
@@ -9754,50 +9573,6 @@
    },
    "via": [
     "关键词[恐龙]+class"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "爸爸去哪儿2",
-   "title": "爸爸去哪儿2",
-   "subtitle": "HD",
-   "cover": "https://p.lzp261211.com/upload/vod/20220428-1/9b4180f0e3b0ab71d20dfa9c154564de.jpg",
-   "tags": [
-    "动画片"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 1,
-   "eps": 1,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "11804",
-     "name": "爸爸去哪儿2",
-     "pic": "https://p.lzp261211.com/upload/vod/20220428-1/9b4180f0e3b0ab71d20dfa9c154564de.jpg",
-     "note": "HD",
-     "ep": 1,
-     "epu": "https://vip1.lz-cdn1.com/20220428/3559_47433e5e/index.m3u8",
-     "via": "关键词[亲子]+class",
-     "ok": false,
-     "how": "HTTP404"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "11804",
-    "name": "爸爸去哪儿2",
-    "pic": "https://p.lzp261211.com/upload/vod/20220428-1/9b4180f0e3b0ab71d20dfa9c154564de.jpg",
-    "note": "HD",
-    "ep": 1,
-    "epu": "https://vip1.lz-cdn1.com/20220428/3559_47433e5e/index.m3u8",
-    "via": "关键词[亲子]+class",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "关键词[亲子]+class"
    ],
    "sites_ok": 0,
    "playable": false
