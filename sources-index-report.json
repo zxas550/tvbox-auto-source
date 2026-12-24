@@ -1,5 +1,5 @@
 {
- "更新时间": "2026/12/23 20:36:33",
+ "更新时间": "2026/12/24 10:39:53",
  "镜像": false,
  "可用仓": 25,
  "剔除": 2,
@@ -68,7 +68,7 @@
    "name": "王二小",
    "url": "https://9280.kstore.vip/newwex.json",
    "type": "单仓",
-   "sites": 98,
+   "sites": 99,
    "urls": 0,
    "lives": 2,
    "source": "iface20260818",
@@ -128,7 +128,7 @@
    "name": "牛虎聚合 196站",
    "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
    "type": "单仓",
-   "sites": 197,
+   "sites": 198,
    "urls": 0,
    "lives": 14,
    "source": "cloud-20261209",
@@ -140,7 +140,7 @@
    "type": "单仓",
    "sites": 160,
    "urls": 0,
-   "lives": 25,
+   "lives": 24,
    "source": "cloud-20261209",
    "origin": "https://raw.githubusercontent.com/TVboxorg/Tvbox/main/dist/official.json"
   },
