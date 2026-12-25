@@ -1,5 +1,5 @@
 {
- "更新时间": "2026/12/24 20:37:15",
+ "更新时间": "2026/12/25 10:39:26",
  "镜像": false,
  "可用仓": 24,
  "剔除": 3,
@@ -130,7 +130,7 @@
    "type": "单仓",
    "sites": 160,
    "urls": 0,
-   "lives": 25,
+   "lives": 24,
    "source": "cloud-20261209",
    "origin": "https://raw.githubusercontent.com/TVboxorg/Tvbox/main/dist/official.json"
   },
