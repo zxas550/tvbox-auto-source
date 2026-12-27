@@ -1,8 +1,8 @@
 {
- "生成时间": "2026-12-26 18:36:52",
+ "生成时间": "2026-12-27 04:45:35",
  "输入": "tvbox_full.json",
  "直连站": 85,
- "儿童专区站数": 51,
+ "儿童专区站数": 52,
  "全家影院站数": 85,
  "剔除成人域名": [
   "http://fhapi9.com/api.php/provide/vod/",
@@ -54,15 +54,17 @@
    ]
   },
   {
-   "name": "155 | 采集",
-   "api": "https://155api.com/api.php/provide/vod/",
+   "name": "新浪 | 采集",
+   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
    "bad_cats": [
-    "无码专区",
-    "制服诱惑",
-    "三级伦理",
-    "国产自拍",
-    "熟女人妻",
-    "欧美无码"
+    "伦理片"
+   ]
+  },
+  {
+   "name": "光速 | 采集",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "bad_cats": [
+    "伦理片"
    ]
   },
   {
@@ -82,6 +84,30 @@
     "西方伦理",
     "美女写真",
     "成人动漫"
+   ]
+  },
+  {
+   "name": "155 | 采集",
+   "api": "https://155api.com/api.php/provide/vod/",
+   "bad_cats": [
+    "无码专区",
+    "制服诱惑",
+    "三级伦理",
+    "国产自拍",
+    "熟女人妻",
+    "欧美无码"
+   ]
+  },
+  {
+   "name": "玉兔 | 采集",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "bad_cats": [
+    "日本无码",
+    "性感人妻",
+    "欧美情色",
+    "三级伦理",
+    "自拍偷拍",
+    "国产人妻"
    ]
   },
   {
@@ -123,18 +149,6 @@
    ]
   },
   {
-   "name": "玉兔 | 采集",
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "bad_cats": [
-    "日本无码",
-    "性感人妻",
-    "欧美情色",
-    "三级伦理",
-    "自拍偷拍",
-    "国产人妻"
-   ]
-  },
-  {
    "name": "乐播 | 采集",
    "api": "https://lbapi9.com/api.php/provide/vod/",
    "bad_cats": [
@@ -149,13 +163,6 @@
    ]
   },
   {
-   "name": "红牛 | 采集",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
    "name": "麻豆 | 采集",
    "api": "https://91md.me/api.php/provide/vod/",
    "bad_cats": [
@@ -163,13 +170,10 @@
    ]
   },
   {
-   "name": "辣椒 | 采集",
-   "api": "https://apilj.com/api.php/provide/vod/",
+   "name": "速播 | 采集",
+   "api": "https://subocj.com/api.php/provide/vod/",
    "bad_cats": [
-    "国产自拍",
-    "日韩无码",
-    "三级自慰",
-    "激情口交"
+    "伦理片"
    ]
   },
   {
@@ -177,6 +181,13 @@
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
    "bad_cats": [
     "里番动漫",
+    "伦理片"
+   ]
+  },
+  {
+   "name": "红牛 | 采集",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "bad_cats": [
     "伦理片"
    ]
   },
@@ -189,6 +200,16 @@
     "伦理影片",
     "制服诱惑",
     "自拍偷拍"
+   ]
+  },
+  {
+   "name": "辣椒 | 采集",
+   "api": "https://apilj.com/api.php/provide/vod/",
+   "bad_cats": [
+    "国产自拍",
+    "日韩无码",
+    "三级自慰",
+    "激情口交"
    ]
   },
   {
@@ -205,43 +226,21 @@
    ]
   },
   {
-   "name": "光速 | 采集",
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "name": "艾旦 | 采集",
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
    "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
-   "name": "新浪 | 采集",
-   "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/",
-   "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
-   "name": "速播 | 采集",
-   "api": "https://subocj.com/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理片"
+    "福利视频",
+    "三级伦理",
+    "福利图片",
+    "港台三级",
+    "韩国伦理",
+    "西方伦理",
+    "日本伦理"
    ]
   },
   {
    "name": "量子",
    "api": "https://cj.lziapi.com/api.php/provide/vod",
-   "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
-   "name": "量子 | 采集",
-   "api": "https://lzzyapi.com/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
-   "name": "量子┃采集",
-   "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
    "bad_cats": [
     "伦理片"
    ]
@@ -262,15 +261,24 @@
    ]
   },
   {
-   "name": "索尼 | 采集 ",
-   "api": "https://suoniapi.com/api.php/provide/vod/",
+   "name": "量子 | 采集",
+   "api": "https://lzzyapi.com/api.php/provide/vod/",
    "bad_cats": [
-    "伦理",
-    "港台三级",
-    "韩国伦理",
-    "西方伦理",
-    "日本伦理",
-    "写真热舞"
+    "伦理片"
+   ]
+  },
+  {
+   "name": "量子┃采集",
+   "api": "https://cj.lziapi.com/api.php/provide/vod/at/xml/",
+   "bad_cats": [
+    "伦理片"
+   ]
+  },
+  {
+   "name": "影视 • 极速[直连]",
+   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+   "bad_cats": [
+    "伦理片"
    ]
   },
   {
@@ -293,10 +301,29 @@
    ]
   },
   {
-   "name": "影视 • 极速[直连]",
-   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+   "name": "影视 • 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "bad_cats": [
+    "伦理"
+   ]
+  },
+  {
+   "name": "影视 • 非凡[直连]",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
    "bad_cats": [
     "伦理片"
+   ]
+  },
+  {
+   "name": "索尼 | 采集 ",
+   "api": "https://suoniapi.com/api.php/provide/vod/",
+   "bad_cats": [
+    "伦理",
+    "港台三级",
+    "韩国伦理",
+    "西方伦理",
+    "日本伦理",
+    "写真热舞"
    ]
   },
   {
@@ -307,71 +334,8 @@
    ]
   },
   {
-   "name": "影视 • 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "bad_cats": [
-    "伦理"
-   ]
-  },
-  {
-   "name": "影视 • 率率[直连]",
-   "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
-   "bad_cats": [
-    "伦理",
-    "港台三级",
-    "韩国伦理",
-    "西方伦理",
-    "日本伦理",
-    "写真热舞"
-   ]
-  },
-  {
    "name": "牛牛 | 采集",
    "api": "https://api.niuniuzy.me/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理",
-    "港台三级",
-    "韩国伦理",
-    "西方伦理",
-    "日本伦理",
-    "写真热舞"
-   ]
-  },
-  {
-   "name": "百度 | 采集",
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理",
-    "港台三级",
-    "韩国伦理",
-    "西方伦理",
-    "日本伦理",
-    "写真热舞"
-   ]
-  },
-  {
-   "name": "影视 • 无尽",
-   "api": "https://api.wujinapi.com/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理片",
-    "港台三级",
-    "韩国伦理",
-    "西方伦理",
-    "日本伦理",
-    "写真热舞"
-   ]
-  },
-  {
-   "name": "ikun | 采集",
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理片",
-    "里番动漫"
-   ]
-  },
-  {
-   "name": "最大 | 采集",
-   "api": "https://api.zuidapi.com/api.php/provide/vod/",
    "bad_cats": [
     "伦理",
     "港台三级",
@@ -394,6 +358,57 @@
    ]
   },
   {
+   "name": "影视 • 无尽",
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "bad_cats": [
+    "伦理片",
+    "港台三级",
+    "韩国伦理",
+    "西方伦理",
+    "日本伦理",
+    "写真热舞"
+   ]
+  },
+  {
+   "name": "影视 • 尤酷[直连]",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "bad_cats": [
+    "伦理片"
+   ]
+  },
+  {
+   "name": "最大 | 采集",
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "bad_cats": [
+    "伦理",
+    "港台三级",
+    "韩国伦理",
+    "西方伦理",
+    "日本伦理",
+    "写真热舞"
+   ]
+  },
+  {
+   "name": "ikun | 采集",
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "bad_cats": [
+    "伦理片",
+    "里番动漫"
+   ]
+  },
+  {
+   "name": "影视 • 率率[直连]",
+   "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
+   "bad_cats": [
+    "伦理",
+    "港台三级",
+    "韩国伦理",
+    "西方伦理",
+    "日本伦理",
+    "写真热舞"
+   ]
+  },
+  {
    "name": "影视 • 索尼[直连]",
    "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
    "bad_cats": [
@@ -403,6 +418,20 @@
     "西方伦理",
     "日本伦理",
     "写真热舞"
+   ]
+  },
+  {
+   "name": "樱花 | 采集",
+   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+   "bad_cats": [
+    "伦理片"
+   ]
+  },
+  {
+   "name": "豪华 | 采集",
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "bad_cats": [
+    "伦理片"
    ]
   },
   {
@@ -420,31 +449,10 @@
    ]
   },
   {
-   "name": "豪华 | 采集",
-   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "name": "优质 | 采集",
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
    "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
-   "name": "樱花 | 采集",
-   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
-   "name": "影视 • 尤酷[直连]",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
-   "name": "影视 • 非凡[直连]",
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "bad_cats": [
-    "伦理片"
+    "福利"
    ]
   },
   {
@@ -465,24 +473,10 @@
    ]
   },
   {
-   "name": "非凡┃采集",
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
-   "bad_cats": [
-    "伦理片"
-   ]
-  },
-  {
    "name": "非凡 | 采集",
    "api": "https://api.ffzyapi.com/api.php/provide/vod/",
    "bad_cats": [
     "伦理片"
-   ]
-  },
-  {
-   "name": "优质 | 采集",
-   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-   "bad_cats": [
-    "福利"
    ]
   },
   {
@@ -496,6 +490,13 @@
     "重口激情",
     "三级伦理",
     "福利姬"
+   ]
+  },
+  {
+   "name": "非凡┃采集",
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod/at/xml/",
+   "bad_cats": [
+    "伦理片"
    ]
   },
   {
