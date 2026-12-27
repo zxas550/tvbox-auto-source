@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="CCTV-1" group-title="央视",CCTV-1
-https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 #EXTINF:-1 tvg-name="CCTV-2 线路3" group-title="央视",CCTV-2 线路3
 http://61.136.172.236:9901/tsfile/live/0002_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-10" group-title="央视",CCTV-10
@@ -29,8 +27,6 @@ http://8.138.7.223/tv/hxws.m3u8
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 #EXTINF:-1 tvg-name="福建海峡卫视" group-title="卫视",福建海峡卫视
 https://m.italkbbtv.com/live/6a30f74820a80832dc74e2c7
-#EXTINF:-1 tvg-name="奎屯汉语" group-title="纪录",奎屯汉语
-http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd
 #EXTINF:-1 tvg-name="福建福州少儿 线路2" group-title="少儿",福建福州少儿 线路2
 http://api2.52tb.xyz/info?id=423&token=20230218htjgzi
 #EXTINF:-1 tvg-name="上虞1新闻综合" group-title="新闻",上虞1新闻综合
