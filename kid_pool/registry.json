@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 02:49",
+ "updated": "2026-12-28 12:47",
  "sources": [],
  "sites": [
   {
@@ -104,12 +104,12 @@
   "groups": []
  },
  "pool": {
-  "count": 173,
+  "count": 172,
   "categories": [
    {
     "key": "动画片",
     "name": "动画片",
-    "count": 39,
+    "count": 38,
     "ok": 7
    },
    {
