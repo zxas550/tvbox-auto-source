@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 12:47",
+ "updated": "2026-12-29 03:58",
  "count": 172,
  "categories": [
   {
@@ -36,7 +36,7 @@
    "key": "动物",
    "name": "动物",
    "count": 14,
-   "ok": 4
+   "ok": 5
   },
   {
    "key": "恐龙",
@@ -1082,6 +1082,72 @@
     "note": "全26集",
     "ep": 27,
     "epu": "https://play.modujx17.com/20261204/7IhaZJ8p/index.m3u8",
+    "via": "IP检索",
+    "ok": true,
+    "how": "直链m3u8"
+   },
+   "via": [
+    "IP检索"
+   ],
+   "sites_ok": 1,
+   "playable": true
+  },
+  {
+   "id": "超级飞侠21之动物守护任务",
+   "title": "超级飞侠21之动物守护任务（上）",
+   "subtitle": "全20集",
+   "cover": "https://ddmf.net/upload/vod/20261221-1/caf6d20b56f71d7c1a87ec7a0c28f1bc.jpg",
+   "tags": [
+    "动物"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 3,
+   "eps": 39,
+   "refs": [
+    {
+     "site": "魔都",
+     "id": "94634",
+     "name": "超级飞侠21之动物守护任务（上）",
+     "pic": "https://www.mdzypic.com/upload/vod/20261221-1/b40c34bbeb9a1fbdf1acd3e510c3db8b.webp",
+     "note": "全20集",
+     "ep": 21,
+     "epu": "https://play.modujx17.com/20261221/PyKmqMbn/index.m3u8",
+     "via": "IP检索",
+     "ok": true,
+     "how": "直链m3u8"
+    },
+    {
+     "site": "艾旦",
+     "id": "216976",
+     "name": "超级飞侠21之动物守护任务（上）",
+     "pic": "https://ddmf.net/upload/vod/20261221-1/caf6d20b56f71d7c1a87ec7a0c28f1bc.jpg",
+     "note": "全20集",
+     "ep": 39,
+     "epu": "https://svip.yzzy33-play.vip/20261221/24525_68be68a4/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP403"
+    },
+    {
+     "site": "魔都2",
+     "id": "94634",
+     "name": "超级飞侠21之动物守护任务（上）",
+     "pic": "https://www.mdzypic.com/upload/vod/20261221-1/b40c34bbeb9a1fbdf1acd3e510c3db8b.webp",
+     "note": "全20集",
+     "ep": 21,
+     "epu": "https://play.modujx17.com/20261221/PyKmqMbn/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "魔都",
+    "id": "94634",
+    "name": "超级飞侠21之动物守护任务（上）",
+    "pic": "https://www.mdzypic.com/upload/vod/20261221-1/b40c34bbeb9a1fbdf1acd3e510c3db8b.webp",
+    "note": "全20集",
+    "ep": 21,
+    "epu": "https://play.modujx17.com/20261221/PyKmqMbn/index.m3u8",
     "via": "IP检索",
     "ok": true,
     "how": "直链m3u8"
@@ -5803,16 +5869,6 @@
      "via": "芒果官方",
      "ok": false,
      "how": "HTTP404"
-    },
-    {
-     "site": "量子",
-     "id": "150634",
-     "name": "小猪佩奇第十二季国语",
-     "pic": "https://p.lzp261224.com/upload/vod/20260807-1/71f0ae9cabe81e7070d0ceb3aa6937cf.webp",
-     "note": "已完结",
-     "ep": 51,
-     "epu": "https://v.lzcdn31.com/share/5f0ad4db43d8723d18169b2e4817a160",
-     "via": "IP检索"
     }
    ],
    "best": {
@@ -5828,7 +5884,6 @@
     "how": "HTTP404"
    },
    "via": [
-    "IP检索",
     "芒果官方"
    ],
    "sites_ok": 0,
@@ -6653,82 +6708,6 @@
    "via": [
     "IP检索",
     "芒果官方"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "超级飞侠21之动物守护任务",
-   "title": "超级飞侠21之动物守护任务（上）",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261224.com/upload/vod/20261221-1/80d1af52fa526b55f7864b6e1e67a6d9.webp",
-   "tags": [
-    "动物"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 4,
-   "eps": 39,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "172089",
-     "name": "超级飞侠21之动物守护任务（上）",
-     "pic": "https://p.lzp261224.com/upload/vod/20261221-1/80d1af52fa526b55f7864b6e1e67a6d9.webp",
-     "note": "已完结",
-     "ep": 39,
-     "epu": "https://v.lzv40.com/20261221/8ZuZXQUR/index.html",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "艾旦",
-     "id": "216976",
-     "name": "超级飞侠21之动物守护任务（上）",
-     "pic": "https://ddmf.net/upload/vod/20261221-1/caf6d20b56f71d7c1a87ec7a0c28f1bc.jpg",
-     "note": "全20集",
-     "ep": 39,
-     "epu": "https://svip.yzzy33-play.vip/20261221/24525_68be68a4/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    },
-    {
-     "site": "魔都",
-     "id": "94634",
-     "name": "超级飞侠21之动物守护任务（上）",
-     "pic": "https://www.mdzypic.com/upload/vod/20261221-1/b40c34bbeb9a1fbdf1acd3e510c3db8b.webp",
-     "note": "全20集",
-     "ep": 21,
-     "epu": "https://play.modujx17.com/20261221/PyKmqMbn/index.m3u8",
-     "via": "IP检索"
-    },
-    {
-     "site": "魔都2",
-     "id": "94634",
-     "name": "超级飞侠21之动物守护任务（上）",
-     "pic": "https://www.mdzypic.com/upload/vod/20261221-1/b40c34bbeb9a1fbdf1acd3e510c3db8b.webp",
-     "note": "全20集",
-     "ep": 21,
-     "epu": "https://play.modujx17.com/20261221/PyKmqMbn/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "172089",
-    "name": "超级飞侠21之动物守护任务（上）",
-    "pic": "https://p.lzp261224.com/upload/vod/20261221-1/80d1af52fa526b55f7864b6e1e67a6d9.webp",
-    "note": "已完结",
-    "ep": 39,
-    "epu": "https://v.lzv40.com/20261221/8ZuZXQUR/index.html",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "IP检索"
    ],
    "sites_ok": 0,
    "playable": false
@@ -8233,62 +8212,6 @@
    "playable": false
   },
   {
-   "id": "汪汪队立大功国语",
-   "title": "汪汪队立大功第十二季国语",
-   "subtitle": "更新至第08集",
-   "cover": "https://p.lzp261224.com/upload/vod/20261228-1/e38ae2dc203780544d2ef6d2d9902f22.jpg",
-   "tags": [
-    "车车世界"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 2,
-   "eps": 15,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "173137",
-     "name": "汪汪队立大功第十二季国语",
-     "pic": "https://p.lzp261224.com/upload/vod/20261228-1/e38ae2dc203780544d2ef6d2d9902f22.jpg",
-     "note": "更新至第08集",
-     "ep": 15,
-     "epu": "https://v.lzv40.com/20261228/XvHND2Io/index.html",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "艾旦",
-     "id": "217909",
-     "name": "汪汪队立大功第十二季国语",
-     "pic": "https://ddmf.net/upload/vod/20261228-1/68b20f560a32324d37b6ad965709bf45.jpg",
-     "note": "更新至第08集",
-     "ep": 8,
-     "epu": "https://v.lzv40.com/20261228/XvHND2Io/index.m3u8",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "173137",
-    "name": "汪汪队立大功第十二季国语",
-    "pic": "https://p.lzp261224.com/upload/vod/20261228-1/e38ae2dc203780544d2ef6d2d9902f22.jpg",
-    "note": "更新至第08集",
-    "ep": 15,
-    "epu": "https://v.lzv40.com/20261228/XvHND2Io/index.html",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "cocomelonfingerfamilysongs家庭歌曲",
    "title": "CoCoMelon Finger Family Songs - 家庭歌曲",
    "subtitle": "",
@@ -8511,6 +8434,50 @@
    },
    "via": [
     "儿童儿歌分类"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "汪汪队立大功国语",
+   "title": "汪汪队立大功第十二季国语",
+   "subtitle": "更新至第08集",
+   "cover": "https://ddmf.net/upload/vod/20261228-1/68b20f560a32324d37b6ad965709bf45.jpg",
+   "tags": [
+    "车车世界"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 8,
+   "refs": [
+    {
+     "site": "艾旦",
+     "id": "217909",
+     "name": "汪汪队立大功第十二季国语",
+     "pic": "https://ddmf.net/upload/vod/20261228-1/68b20f560a32324d37b6ad965709bf45.jpg",
+     "note": "更新至第08集",
+     "ep": 8,
+     "epu": "https://v.lzv40.com/20261228/XvHND2Io/index.m3u8",
+     "via": "IP检索",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "艾旦",
+    "id": "217909",
+    "name": "汪汪队立大功第十二季国语",
+    "pic": "https://ddmf.net/upload/vod/20261228-1/68b20f560a32324d37b6ad965709bf45.jpg",
+    "note": "更新至第08集",
+    "ep": 8,
+    "epu": "https://v.lzv40.com/20261228/XvHND2Io/index.m3u8",
+    "via": "IP检索",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "IP检索"
    ],
    "sites_ok": 0,
    "playable": false
