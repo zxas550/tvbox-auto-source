@@ -1,5 +1,5 @@
 {
- "更新时间": "2026/12/28 20:40:54",
+ "更新时间": "2026/12/29 11:52:04",
  "镜像": false,
  "可用仓": 24,
  "剔除": 3,
@@ -108,7 +108,7 @@
    "name": "壹影聚合 219站",
    "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json",
    "type": "单仓",
-   "sites": 205,
+   "sites": 219,
    "urls": 0,
    "lives": 8,
    "source": "cloud-20261209",
