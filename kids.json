@@ -67,10 +67,10 @@
    ]
   },
   {
-   "key": "玉兔",
-   "name": "玉兔 | 采集·动画",
+   "key": "滴滴",
+   "name": "滴滴 | 采集·动画",
    "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "api": "https://api.ddapi.cc/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -91,10 +91,10 @@
    ]
   },
   {
-   "key": "滴滴",
-   "name": "滴滴 | 采集·动画",
+   "key": "玉兔",
+   "name": "玉兔 | 采集·动画",
    "type": 1,
-   "api": "https://api.ddapi.cc/api.php/provide/vod/",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -147,6 +147,18 @@
    ]
   },
   {
+   "key": "cctv",
+   "name": "CCTV·动画",
+   "type": 1,
+   "api": "https://zhangqun19.serv00.net/cctv.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动画大放映"
+   ]
+  },
+  {
    "key": "辣椒",
    "name": "辣椒 | 采集·动画",
    "type": 1,
@@ -171,34 +183,6 @@
    ]
   },
   {
-   "key": "cctv",
-   "name": "CCTV·动画",
-   "type": 1,
-   "api": "https://zhangqun19.serv00.net/cctv.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动画大放映"
-   ]
-  },
-  {
-   "key": "光速",
-   "name": "光速 | 采集·动画",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "动漫电影",
-    "中国动漫",
-    "日本动漫",
-    "欧美动漫"
-   ]
-  },
-  {
    "key": "新浪",
    "name": "新浪 | 采集·动画",
    "type": 1,
@@ -215,21 +199,19 @@
    ]
   },
   {
-   "key": "暴风",
-   "name": "暴风 | 采集·动画",
+   "key": "光速",
+   "name": "光速 | 采集·动画",
    "type": 1,
-   "api": "https://apibfzy.com/api.php/provide/vod/",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
    "categories": [
-    "动漫片",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫",
-    "动画片"
+    "动漫",
+    "动漫电影",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫"
    ]
   },
   {
@@ -251,15 +233,21 @@
    ]
   },
   {
-   "key": "xkyk_4k_pan",
-   "name": "影视 • 星光4K[直连]·动画",
+   "key": "暴风",
+   "name": "暴风 | 采集·动画",
    "type": 1,
-   "api": "https://xkykmovie.com/api/maccms",
+   "api": "https://apibfzy.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
    "categories": [
-    "动漫"
+    "动漫片",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "动画片"
    ]
   },
   {
@@ -279,27 +267,22 @@
    ]
   },
   {
-   "key": "艾旦",
-   "name": "艾旦 | 采集·动画",
+   "key": "xkyk_4k_pan",
+   "name": "影视 • 星光4K[直连]·动画",
    "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "api": "https://xkykmovie.com/api/maccms",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
    "categories": [
-    "动漫",
-    "动画电影",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "海外动漫"
+    "动漫"
    ]
   },
   {
    "key": "量子",
-   "name": "量子 | 采集·动画",
+   "name": "量子·动画",
    "type": 1,
-   "api": "https://lzzyapi.com/api.php/provide/vod/",
+   "api": "https://cj.lziapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -315,9 +298,9 @@
   },
   {
    "key": "量子",
-   "name": "量子·动画",
+   "name": "量子 | 采集·动画",
    "type": 1,
-   "api": "https://cj.lziapi.com/api.php/provide/vod",
+   "api": "https://lzzyapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -350,21 +333,15 @@
    ]
   },
   {
-   "key": "如意",
-   "name": "如意 | 采集·动画",
+   "key": "建安采集",
+   "name": "影视 • 建安·动画",
    "type": 1,
-   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
    "categories": [
-    "动漫片",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫",
-    "动画电影"
+    "动漫"
    ]
   },
   {
@@ -388,35 +365,44 @@
    ]
   },
   {
-   "key": "建安采集",
-   "name": "影视 • 建安·动画",
+   "key": "如意",
+   "name": "如意 | 采集·动画",
    "type": 1,
-   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "api": "https://cj.rycjapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
    "categories": [
-    "动漫"
+    "动漫片",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "动画电影"
    ]
   },
   {
-   "key": "U酷资源風",
-   "name": "影视 • 尤酷[直连]·动画",
+   "key": "极速资源",
+   "name": "影视 • 极速[直连]·动画",
    "type": 1,
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
    "categories": [
     "动漫",
-    "动漫电影"
+    "动画片",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫"
    ]
   },
   {
-   "key": "最大",
-   "name": "最大 | 采集·动画",
+   "key": "天涯采集",
+   "name": "影视 • 天涯·动画",
    "type": 1,
-   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "api": "http://tyyszy.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -427,8 +413,7 @@
     "欧美动漫",
     "动画片",
     "港台动漫",
-    "海外动漫",
-    "有声动漫"
+    "海外动漫"
    ]
   },
   {
@@ -445,26 +430,6 @@
     "中国动漫",
     "日本动漫",
     "欧美动漫"
-   ]
-  },
-  {
-   "key": "wujin",
-   "name": "影视 • 无尽·动画",
-   "type": 1,
-   "api": "https://api.wujinapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "动画片",
-    "港台动漫",
-    "海外动漫",
-    "有声动漫",
-    "儿童儿歌"
    ]
   },
   {
@@ -488,81 +453,10 @@
    ]
   },
   {
-   "key": "天涯采集",
-   "name": "影视 • 天涯·动画",
+   "key": "无尽",
+   "name": "无尽 | 采集·动画",
    "type": 1,
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "动画片",
-    "港台动漫",
-    "海外动漫"
-   ]
-  },
-  {
-   "key": "ikun",
-   "name": "ikun | 采集·动画",
-   "type": 1,
-   "api": "https://ikunzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "动画片",
-    "国产动漫",
-    "欧美动漫",
-    "日本动漫"
-   ]
-  },
-  {
-   "key": "百度",
-   "name": "百度 | 采集·动画",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "动画电影",
-    "港台动漫",
-    "海外动漫",
-    "有声动漫"
-   ]
-  },
-  {
-   "key": "电影天堂",
-   "name": "影视 • 电影天堂·动画",
-   "type": 1,
-   "api": "https://api.dyttcj.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫片",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫",
-    "动画片"
-   ]
-  },
-  {
-   "key": "牛牛",
-   "name": "牛牛 | 采集·动画",
-   "type": 1,
-   "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+   "api": "https://api.wujinapi.me/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -574,7 +468,21 @@
     "动画片",
     "港台动漫",
     "海外动漫",
-    "有声动漫"
+    "有声动漫",
+    "儿童儿歌"
+   ]
+  },
+  {
+   "key": "U酷资源風",
+   "name": "影视 • 尤酷[直连]·动画",
+   "type": 1,
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫",
+    "动漫电影"
    ]
   },
   {
@@ -596,10 +504,10 @@
    ]
   },
   {
-   "key": "豪华",
-   "name": "豪华 | 采集·动画",
+   "key": "极速",
+   "name": "极速 | 采集·动画",
    "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "api": "https://jszyapicj.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -609,6 +517,40 @@
     "中国动漫",
     "日本动漫",
     "欧美动漫"
+   ]
+  },
+  {
+   "key": "ikun",
+   "name": "ikun | 采集·动画",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫",
+    "动画片",
+    "国产动漫",
+    "欧美动漫",
+    "日本动漫"
+   ]
+  },
+  {
+   "key": "电影天堂",
+   "name": "影视 • 电影天堂·动画",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫片",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫",
+    "动画片"
    ]
   },
   {
@@ -631,42 +573,10 @@
    ]
   },
   {
-   "key": "极速",
-   "name": "极速 | 采集·动画",
+   "key": "牛牛",
+   "name": "牛牛 | 采集·动画",
    "type": 1,
-   "api": "https://jszyapicj.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "动画片",
-    "中国动漫",
-    "日本动漫",
-    "欧美动漫"
-   ]
-  },
-  {
-   "key": "极速资源",
-   "name": "影视 • 极速[直连]·动画",
-   "type": 1,
-   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "动画片",
-    "中国动漫",
-    "日本动漫",
-    "欧美动漫"
-   ]
-  },
-  {
-   "key": "无尽",
-   "name": "无尽 | 采集·动画",
-   "type": 1,
-   "api": "https://api.wujinapi.me/api.php/provide/vod/",
+   "api": "https://api.niuniuzy.me/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -678,15 +588,33 @@
     "动画片",
     "港台动漫",
     "海外动漫",
-    "有声动漫",
-    "儿童儿歌"
+    "有声动漫"
    ]
   },
   {
-   "key": "索尼",
-   "name": "影视 • 索尼[直连]·动画",
+   "key": "百度",
+   "name": "百度 | 采集·动画",
    "type": 1,
-   "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "动画电影",
+    "港台动漫",
+    "海外动漫",
+    "有声动漫"
+   ]
+  },
+  {
+   "key": "最大",
+   "name": "最大 | 采集·动画",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -698,8 +626,7 @@
     "动画片",
     "港台动漫",
     "海外动漫",
-    "有声动漫",
-    "儿童儿歌"
+    "有声动漫"
    ]
   },
   {
@@ -707,6 +634,62 @@
    "name": "影视 • 率率[直连]·动画",
    "type": 1,
    "api": "https://suonizy.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "动画片",
+    "港台动漫",
+    "海外动漫",
+    "有声动漫",
+    "儿童儿歌"
+   ]
+  },
+  {
+   "key": "wujin",
+   "name": "影视 • 无尽·动画",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "动画片",
+    "港台动漫",
+    "海外动漫",
+    "有声动漫",
+    "儿童儿歌"
+   ]
+  },
+  {
+   "key": "豪华",
+   "name": "豪华 | 采集·动画",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫",
+    "动画片",
+    "中国动漫",
+    "日本动漫",
+    "欧美动漫"
+   ]
+  },
+  {
+   "key": "索尼",
+   "name": "影视 • 索尼[直连]·动画",
+   "type": 1,
+   "api": "https://suonizy.com/api.php/provide/vod/at/xml/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -740,41 +723,6 @@
    ]
   },
   {
-   "key": "优质",
-   "name": "优质 | 采集·动画",
-   "type": 1,
-   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "动画片",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫"
-   ]
-  },
-  {
-   "key": "非凡",
-   "name": "影视 • 非凡[直连]·动画",
-   "type": 1,
-   "api": "http://ffzy.tv/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫片",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫"
-   ]
-  },
-  {
    "key": "非凡",
    "name": "非凡·动画",
    "type": 1,
@@ -793,9 +741,9 @@
   },
   {
    "key": "非凡",
-   "name": "非凡 | 采集·动画",
+   "name": "影视 • 非凡[直连]·动画",
    "type": 1,
-   "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+   "api": "http://ffzy.tv/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filter": 1,
@@ -826,6 +774,22 @@
    ]
   },
   {
+   "key": "360",
+   "name": "360 | 采集·动画",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫",
+    "动画片",
+    "国产动漫",
+    "欧美动漫",
+    "日韩动漫"
+   ]
+  },
+  {
    "key": "精品资源站",
    "name": "精品 | 采集·动画",
    "type": 1,
@@ -840,6 +804,41 @@
    ]
   },
   {
+   "key": "优质",
+   "name": "优质 | 采集·动画",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫",
+    "动画片",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫"
+   ]
+  },
+  {
+   "key": "非凡",
+   "name": "非凡 | 采集·动画",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filter": 1,
+   "categories": [
+    "动漫片",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫"
+   ]
+  },
+  {
    "key": "奶香香",
    "name": "奶香 | 采集·动画",
    "type": 1,
@@ -849,22 +848,6 @@
    "filter": 1,
    "categories": [
     "剧情动漫"
-   ]
-  },
-  {
-   "key": "360",
-   "name": "360 | 采集·动画",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filter": 1,
-   "categories": [
-    "动漫",
-    "动画片",
-    "国产动漫",
-    "欧美动漫",
-    "日韩动漫"
    ]
   }
  ],
