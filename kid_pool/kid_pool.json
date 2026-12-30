@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30 02:47",
- "count": 168,
+ "updated": "2026-12-30 12:42",
+ "count": 169,
  "categories": [
   {
    "key": "动画片",
    "name": "动画片",
-   "count": 37,
+   "count": 38,
    "ok": 10
   },
   {
@@ -18,7 +18,7 @@
    "key": "儿歌",
    "name": "儿歌",
    "count": 58,
-   "ok": 2
+   "ok": 3
   },
   {
    "key": "益智启蒙",
@@ -982,72 +982,6 @@
    "playable": true
   },
   {
-   "id": "瑞奇宝宝",
-   "title": "瑞奇宝宝第三季",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261224.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-   "tags": [
-    "益智启蒙"
-   ],
-   "lang": "zh",
-   "age": "3-6",
-   "sites": 3,
-   "eps": 103,
-   "refs": [
-    {
-     "site": "魔都",
-     "id": "7617",
-     "name": "瑞奇宝宝第四季",
-     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
-     "note": "52集全",
-     "ep": 52,
-     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
-     "via": "IP检索",
-     "ok": true,
-     "how": "直链m3u8"
-    },
-    {
-     "site": "量子",
-     "id": "30649",
-     "name": "瑞奇宝宝第三季",
-     "pic": "https://p.lzp261224.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
-     "note": "已完结",
-     "ep": 103,
-     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "魔都2",
-     "id": "7617",
-     "name": "瑞奇宝宝第四季",
-     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
-     "note": "52集全",
-     "ep": 52,
-     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "魔都",
-    "id": "7617",
-    "name": "瑞奇宝宝第四季",
-    "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
-    "note": "52集全",
-    "ep": 52,
-    "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
-    "via": "IP检索",
-    "ok": true,
-    "how": "直链m3u8"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 1,
-   "playable": true
-  },
-  {
    "id": "魔法少女莎莎之奇妙的旅行",
    "title": "魔法少女莎莎之奇妙的旅行",
    "subtitle": "全26集",
@@ -1087,6 +1021,73 @@
    },
    "via": [
     "芒果官方"
+   ],
+   "sites_ok": 1,
+   "playable": true
+  },
+  {
+   "id": "宝宝巴士英文儿歌",
+   "title": "宝宝巴士英文儿歌",
+   "subtitle": "第30集完结",
+   "cover": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+   "tags": [
+    "儿歌",
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "2-4",
+   "sites": 3,
+   "eps": 57,
+   "refs": [
+    {
+     "site": "金鹰",
+     "id": "52092",
+     "name": "宝宝巴士英文儿歌",
+     "pic": "https://image.jinyingimg.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+     "note": "第30集完结",
+     "ep": 57,
+     "epu": "https://hd.kuktxu.com/play/Pe9zXAYa",
+     "via": "IP检索",
+     "ok": true,
+     "how": "播放页解析"
+    },
+    {
+     "site": "火狐",
+     "id": "73105",
+     "name": "宝宝巴士英文儿歌",
+     "pic": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+     "note": "第30集完结",
+     "ep": 57,
+     "epu": "https://play.hhuus.com/play/Xe0n3o3b",
+     "via": "IP检索",
+     "ok": false,
+     "how": "ConnectionError"
+    },
+    {
+     "site": "虎牙",
+     "id": "49977",
+     "name": "宝宝巴士英文儿歌",
+     "pic": "https://image.huyajs.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+     "note": "第30集完结",
+     "ep": 29,
+     "epu": "https://1080p.huyall.com/play/Pe9zXAYa/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "金鹰",
+    "id": "52092",
+    "name": "宝宝巴士英文儿歌",
+    "pic": "https://image.jinyingimg.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
+    "note": "第30集完结",
+    "ep": 57,
+    "epu": "https://hd.kuktxu.com/play/Pe9zXAYa",
+    "via": "IP检索",
+    "ok": true,
+    "how": "播放页解析"
+   },
+   "via": [
+    "IP检索"
    ],
    "sites_ok": 1,
    "playable": true
@@ -2189,6 +2190,16 @@
      "note": "已完结",
      "ep": 311,
      "epu": "https://vip1.lz-cdn.com/share/1efe3f93c5946a59edbdb0444bc4a463",
+     "via": "关键词[幼儿]+class"
+    },
+    {
+     "site": "量子",
+     "id": "39269",
+     "name": "百变校巴全集",
+     "pic": "https://p.lzp261224.com/upload/vod/20221113-1/94affe936a211349a1c1e4799f6993af.jpg",
+     "note": "已完结",
+     "ep": 311,
+     "epu": "https://vip1.lz-cdn.com/share/1efe3f93c5946a59edbdb0444bc4a463",
      "via": "IP检索"
     }
    ],
@@ -2206,6 +2217,7 @@
    },
    "via": [
     "IP检索",
+    "关键词[幼儿]+class",
     "芒果官方"
    ],
    "sites_ok": 0,
@@ -3326,6 +3338,93 @@
    "via": [
     "IP检索",
     "芒果官方"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "瑞奇宝宝",
+   "title": "瑞奇宝宝第三季",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261224.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+   "tags": [
+    "益智启蒙"
+   ],
+   "lang": "zh",
+   "age": "3-6",
+   "sites": 3,
+   "eps": 103,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "30649",
+     "name": "瑞奇宝宝第三季",
+     "pic": "https://p.lzp261224.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
+     "via": "关键词[早教]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "30648",
+     "name": "瑞奇宝宝第二季",
+     "pic": "https://p.lzp261224.com/upload/vod/20220815-1/e3b2fe81d06eab9eed40720015f76bee.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://vip1.lz-cdn5.com/share/8ec5b0349f854db2ef01107469dc85e6",
+     "via": "关键词[早教]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "30649",
+     "name": "瑞奇宝宝第三季",
+     "pic": "https://p.lzp261224.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+     "note": "已完结",
+     "ep": 103,
+     "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
+     "via": "IP检索"
+    },
+    {
+     "site": "魔都",
+     "id": "7617",
+     "name": "瑞奇宝宝第四季",
+     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
+     "note": "52集全",
+     "ep": 52,
+     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
+     "via": "IP检索"
+    },
+    {
+     "site": "魔都2",
+     "id": "7617",
+     "name": "瑞奇宝宝第四季",
+     "pic": "https://www.mdzypic.com/upload/vod/20240307-1/e9fc7fa604358a89e37d395887218aef.jpg",
+     "note": "52集全",
+     "ep": 52,
+     "epu": "https://play.modujx10.com/20240301/fYwS6k4x/index.m3u8",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "30649",
+    "name": "瑞奇宝宝第三季",
+    "pic": "https://p.lzp261224.com/upload/vod/20220815-1/71d1281a8d9b50b5c7eeaa1c9d62aaa3.jpg",
+    "note": "已完结",
+    "ep": 103,
+    "epu": "https://vip1.lz-cdn5.com/share/8b33ab221257b074d1d967042ad1d9d0",
+    "via": "关键词[早教]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "IP检索",
+    "关键词[早教]+class"
    ],
    "sites_ok": 0,
    "playable": false
@@ -4736,6 +4835,93 @@
    "playable": false
   },
   {
+   "id": "米奇妙妙屋",
+   "title": "米奇妙妙屋第四季",
+   "subtitle": "已完结",
+   "cover": "https://p.lzp261224.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
+   "tags": [
+    "动物"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 2,
+   "eps": 77,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "42481",
+     "name": "米奇妙妙屋第二季",
+     "pic": "https://p.lzp261224.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
+     "note": "已完结",
+     "ep": 77,
+     "epu": "https://vip1.lz-cdn6.com/share/bfe50086ca73fad392f894e58eb2bf4b",
+     "via": "关键词[早教]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "42482",
+     "name": "米奇妙妙屋第三季",
+     "pic": "https://p.lzp261224.com/upload/vod/20221207-1/a1e77ee50bf96e3e4c79e61c64e18930.jpg",
+     "note": "已完结",
+     "ep": 69,
+     "epu": "https://vip1.lz-cdn6.com/share/63d37ad90673f036d66e310f2b5cc768",
+     "via": "关键词[早教]+class",
+     "ok": false,
+     "how": "HTTP404"
+    },
+    {
+     "site": "量子",
+     "id": "42483",
+     "name": "米奇妙妙屋第四季",
+     "pic": "https://p.lzp261224.com/upload/vod/20221207-1/6b2137502a947dd1743bd6930b4aeb57.jpg",
+     "note": "已完结",
+     "ep": 43,
+     "epu": "https://vip1.lz-cdn6.com/share/a050de22d78530d3428d02b553dceb7a",
+     "via": "关键词[早教]+class"
+    },
+    {
+     "site": "量子",
+     "id": "42484",
+     "name": "米奇妙妙屋第五季",
+     "pic": "https://p.lzp261224.com/upload/vod/20221207-1/ad26a25913688aca98a9112b0becebcf.jpg",
+     "note": "已完结",
+     "ep": 19,
+     "epu": "https://vip1.lz-cdn6.com/share/4308acc8c96ae3e22252c9700fb1e2ee",
+     "via": "IP检索"
+    },
+    {
+     "site": "非凡",
+     "id": "54006",
+     "name": "米奇妙妙屋第五季",
+     "pic": "https://web.feifeiacc.vip/upload/vod/20230522-1/9a683792851324a87ecc3a4800d0dab5.jpg",
+     "note": "已完结",
+     "ep": 19,
+     "epu": "https://vod.feifei-online.com/share/e04a9a2d51029f73f5c3b7a085de91ee",
+     "via": "IP检索"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "42481",
+    "name": "米奇妙妙屋第二季",
+    "pic": "https://p.lzp261224.com/upload/vod/20221207-1/56b614f16fccb2f5e8984a36cbba4ec4.jpg",
+    "note": "已完结",
+    "ep": 77,
+    "epu": "https://vip1.lz-cdn6.com/share/bfe50086ca73fad392f894e58eb2bf4b",
+    "via": "关键词[早教]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "IP检索",
+    "关键词[早教]+class"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
    "id": "宝宝巴士启蒙音乐剧之细菌来了",
    "title": "宝宝巴士启蒙音乐剧之细菌来了",
    "subtitle": "全36集",
@@ -5040,73 +5226,6 @@
     "via": "IP检索",
     "ok": false,
     "how": "HTTP403"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
-   "id": "宝宝巴士英文儿歌",
-   "title": "宝宝巴士英文儿歌",
-   "subtitle": "第30集完结",
-   "cover": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-   "tags": [
-    "儿歌",
-    "益智启蒙"
-   ],
-   "lang": "zh",
-   "age": "2-4",
-   "sites": 3,
-   "eps": 57,
-   "refs": [
-    {
-     "site": "火狐",
-     "id": "73105",
-     "name": "宝宝巴士英文儿歌",
-     "pic": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-     "note": "第30集完结",
-     "ep": 57,
-     "epu": "https://play.hhuus.com/play/Xe0n3o3b",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ConnectionError"
-    },
-    {
-     "site": "金鹰",
-     "id": "52092",
-     "name": "宝宝巴士英文儿歌",
-     "pic": "https://image.jinyingimg.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-     "note": "第30集完结",
-     "ep": 57,
-     "epu": "https://hd.kuktxu.com/play/Pe9zXAYa",
-     "via": "IP检索",
-     "ok": false,
-     "how": "ReadTimeout"
-    },
-    {
-     "site": "虎牙",
-     "id": "49977",
-     "name": "宝宝巴士英文儿歌",
-     "pic": "https://image.huyajs.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-     "note": "第30集完结",
-     "ep": 29,
-     "epu": "https://1080p.huyall.com/play/Pe9zXAYa/index.m3u8",
-     "via": "IP检索"
-    }
-   ],
-   "best": {
-    "site": "火狐",
-    "id": "73105",
-    "name": "宝宝巴士英文儿歌",
-    "pic": "https://hhmage.com/cover/670a6fc9a2846e80d08f8956c6c1841d.jpg",
-    "note": "第30集完结",
-    "ep": 57,
-    "epu": "https://play.hhuus.com/play/Xe0n3o3b",
-    "via": "IP检索",
-    "ok": false,
-    "how": "ConnectionError"
    },
    "via": [
     "IP检索"
@@ -7905,62 +8024,6 @@
    "playable": false
   },
   {
-   "id": "米奇妙妙屋",
-   "title": "米奇妙妙屋第五季",
-   "subtitle": "已完结",
-   "cover": "https://p.lzp261224.com/upload/vod/20221207-1/ad26a25913688aca98a9112b0becebcf.jpg",
-   "tags": [
-    "动物"
-   ],
-   "lang": "zh",
-   "age": "3-8",
-   "sites": 2,
-   "eps": 19,
-   "refs": [
-    {
-     "site": "量子",
-     "id": "42484",
-     "name": "米奇妙妙屋第五季",
-     "pic": "https://p.lzp261224.com/upload/vod/20221207-1/ad26a25913688aca98a9112b0becebcf.jpg",
-     "note": "已完结",
-     "ep": 19,
-     "epu": "https://vip1.lz-cdn6.com/share/4308acc8c96ae3e22252c9700fb1e2ee",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP404"
-    },
-    {
-     "site": "非凡",
-     "id": "54006",
-     "name": "米奇妙妙屋第五季",
-     "pic": "https://web.feifeiacc.vip/upload/vod/20230522-1/9a683792851324a87ecc3a4800d0dab5.jpg",
-     "note": "已完结",
-     "ep": 19,
-     "epu": "https://vod.feifei-online.com/share/e04a9a2d51029f73f5c3b7a085de91ee",
-     "via": "IP检索",
-     "ok": false,
-     "how": "HTTP403"
-    }
-   ],
-   "best": {
-    "site": "量子",
-    "id": "42484",
-    "name": "米奇妙妙屋第五季",
-    "pic": "https://p.lzp261224.com/upload/vod/20221207-1/ad26a25913688aca98a9112b0becebcf.jpg",
-    "note": "已完结",
-    "ep": 19,
-    "epu": "https://vip1.lz-cdn6.com/share/4308acc8c96ae3e22252c9700fb1e2ee",
-    "via": "IP检索",
-    "ok": false,
-    "how": "HTTP404"
-   },
-   "via": [
-    "IP检索"
-   ],
-   "sites_ok": 0,
-   "playable": false
-  },
-  {
    "id": "cocomelonfingerfamilysongs家庭歌曲",
    "title": "CoCoMelon Finger Family Songs - 家庭歌曲",
    "subtitle": "",
@@ -8524,6 +8587,50 @@
    },
    "via": [
     "儿童儿歌分类"
+   ],
+   "sites_ok": 0,
+   "playable": false
+  },
+  {
+   "id": "蜡笔小新呼唤传说跳吧朋友",
+   "title": "蜡笔小新：呼唤传说！跳吧！朋友！",
+   "subtitle": "HD",
+   "cover": "https://p.lzp261224.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
+   "tags": [
+    "动画片"
+   ],
+   "lang": "zh",
+   "age": "3-8",
+   "sites": 1,
+   "eps": 3,
+   "refs": [
+    {
+     "site": "量子",
+     "id": "37451",
+     "name": "蜡笔小新：呼唤传说！跳吧！朋友！",
+     "pic": "https://p.lzp261224.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
+     "note": "HD",
+     "ep": 3,
+     "epu": "https://vip1.lz-cdn7.com/share/8f87878fd33e07ea418c37fa7ac69b73",
+     "via": "关键词[幼儿]+class",
+     "ok": false,
+     "how": "HTTP404"
+    }
+   ],
+   "best": {
+    "site": "量子",
+    "id": "37451",
+    "name": "蜡笔小新：呼唤传说！跳吧！朋友！",
+    "pic": "https://p.lzp261224.com/upload/vod/20221019-1/7b8dbe42b7249b667fe5d9c0af36441a.jpg",
+    "note": "HD",
+    "ep": 3,
+    "epu": "https://vip1.lz-cdn7.com/share/8f87878fd33e07ea418c37fa7ac69b73",
+    "via": "关键词[幼儿]+class",
+    "ok": false,
+    "how": "HTTP404"
+   },
+   "via": [
+    "关键词[幼儿]+class"
    ],
    "sites_ok": 0,
    "playable": false
