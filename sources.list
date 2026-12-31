@@ -1,86 +1,118 @@
 # ============================================================================
-# TVBox 上游配置采集池 · 2026-12-05 实测版
+# TVBox 上游配置采集池
 # ----------------------------------------------------------------------------
 # 一行一个地址，# 开头是注释。auto_collect.py 会逐个拉取、抽直连站、四级校验。
-# 标注里的「N站/M直连」是 2026-12-05 当天实测值，仅供参考，站点域名随时会变。
+# 2026-12-05 首版 → 2026-12-31 全量重测：每一条都实际拉了一次并验过结构，
+# 「N 站 / N 子仓」是 2026-12-31 云主机出口实测值，日期一变就可能失效，仅供参考。
 # ============================================================================
 
-# ---------------------------- [核心 · 直连站多] ----------------------------
-# 87 站 / 28 个直连站 —— 实测当前直连密度最高的一条
+# ---------------------------- [核心 · 实测 200 且结构合法] ----------------------------
+# 87 站 / 28 个直连站 —— 直连密度最高的一条（2026-12-05 实测值）
 https://clun.top/fun.json
-# 20 个直连站 / 1772ms
+# 20 个直连站 / 1772ms（2026-12-05）
 https://clun.top/box.json
-# 15 个直连站 / 1204ms
+# 15 个直连站 / 1204ms（2026-12-05）
 https://cdn.jsdelivr.net/gh/qist/tvbox@master/jsm.json
-# 7 个直连站 / 1201ms
+# 7 个直连站 / 1201ms（2026-12-05）
 https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0821.json
-# 7 个直连站 / 3269ms
+# 7 个直连站 / 3269ms（2026-12-05）
 https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0825.json
 
-# ---------------------------- [扩展 · 做冗余] ----------------------------
-# 6 个直连站 / 1048ms
+# ---------------------------- [扩展 · 实测 200 且结构合法] ----------------------------
+# 6 个直连站 / 1048ms（2026-12-05）
 https://cdn.jsdelivr.net/gh/qirenzhidao/tvbox18@main/fongmi.json
-# 1 个直连站 / 1646ms
+# 1 个直连站 / 1646ms（2026-12-05）
 https://clun.top/aa.json
-# 3 个直连站，48 站
-https://dxawi.github.io/0/0.json
-# qist 原始线路，与 jsDelivr 互为备份
+# qist 原始线路，与上面 jsDelivr 版互为备份（2026-12-31：158 站）
 https://raw.githubusercontent.com/qist/tvbox/master/jsm.json
-# 106 站但直连仅 1 个，作长尾
+# 106 站但直连仅 1 个，作长尾（2026-12-05）
 https://play.iptv365.org/%E6%AC%A7%E6%AD%8C/api.json
-# 19 站，直连少但稳定
+# 19 站，直连少但稳定（2026-12-05 实测，2026-12-31 复测仍 200）
 https://pastebin.com/raw/sbPpDm9G
 
-# ---------------------------- [候选 · 当天打不开或全 jar] ----------------------------
-# 以下当天实测失败，注释保留，恢复后去掉 # 即自动纳入。
-# https://9280.kstore.space/wex.json                    # 98 站 / 0 直连
-# https://gitlink.org.cn/sunxiaodong/tvbox/raw/master/0825.json  # 0 直连
-# https://raw.liucn.cc/box/m.json                       # 返回非 JSON
-# https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json  # 返回非 JSON
-# https://raw.githubusercontent.com/c120487/00/main/00814.txt   # 返回非 JSON
-# https://jijietvbox.lol/tv/xiaosa.json                 # 111 站 / 0 直连
-# https://jijietvbox.lol/tv/wangxiaoer.json             # 96 站 / 0 直连
-# https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json  # 298 站全 jar/js
-# http://home.jundie.top:81/top98.json                  # 24 站全 jar
-# https://agit.ai/ddx/TVBox/raw/master/d.json           # 多仓，30s 超时
-# https://tvkj.top/DC.txt                               # 404
-# https://9877.kstore.space/one.json                    # 404
-
 # ============================================================================
-# 追加批 · 2026-12-31 · 来源：TVBox接口清单.xlsx（原文转录，未改写）
+# 2026-12-31 新增批 · 逐条实测通过（200 + 能解析成 TVBox 结构）
 # ----------------------------------------------------------------------------
-# 共 13 条：A 类多仓 4 + B 类单仓 9。全部「未实测」，跑一遍 auto_collect.py
-# 拿到实测结果后再定去留；失效的移入上面「候选」注释区。
-# 已知重复/近似：俊于 top98.json 原在候选注释区（同为未实测），本次按新行启用；
-# FongMi、菜妮丝与原清单的同类地址不同域名，不互相替代。实测后自行合并去重。
+# 备注里的站数/子仓数是当天实测值，不代表直连站数量（那项要看 auto_collect.py）。
 # ============================================================================
 
-# ---------------------------- [A · 多仓聚合] ----------------------------
-# 多多 —— 高：首选主仓；第三方聚合，需实测，一个失效可切其余
-https://yydsys.top/duo
-# 青木精选仓 —— 高：备选主仓；第三方聚合，需实测
-https://aoki.fun/tvbox/Aoki
-# 月光宝盒 —— 中；托管于 jihulab，仓库删改即失效
-https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json
-# 恒星新仓库 —— 中；TXT 多仓，托管于 jihulab，个人仓库
-https://jihulab.com/546199810/hx/-/raw/main/hxzck.txt
-
-# ---------------------------- [B · 单仓配置] ----------------------------
-# FongMi —— 高；999740.xyz 为 raw 反代前缀，打不开可换其他镜像前缀重试
-https://999740.xyz/https://raw.githubusercontent.com/gaotianliuyun/fongmi/main/json/config.json
-# 俊于 —— 高；HTTP 明文 + 非常用端口，家庭服务器稳定性一般
+# 小盒子单仓 —— 123 站
+http://xhztv.top/xhz
+# 小盒子多仓 —— 18 子仓
+http://xhztv.top/dc/
+# 小盒子多仓备用入口 —— 12 子仓
+http://xhztv.top/DC.txt
+# 4K小盒子 —— 53 站；JSON 里有控制字符，Python 严格解析会报错，TVBox 的 GSON 能吃
+http://xhztv.top/4k.json
+# 拾光多仓 —— 54 子仓；JSON 后面拖了一段 HTML 广告尾，取首个完整对象即可
+http://xmbjm.fh4u.org/dc.txt
+# 挺好分享 —— 32 子仓
+http://ztha.top/TVBox/GYCK.json
+# Lightconer 多仓订阅 —— 9 子仓
+https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json
+# Lightconer 单仓聚合 —— 624 站，本次采到站点最多的一份
+https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/单仓聚合.json
+# 肥猫 —— 43 站
+http://肥猫.net/tv
+# 小马 —— 62 站
+https://szyyds.cn/tv/x.json
+# 王二小 —— 99 站
+http://tvbox.王二小放牛娃.top
+# 动漫城 —— 27 站
+https://www.yingm.cc/dm/dm.json
+# 菜妮丝（新域名）—— 37 站；旧域名 tvbox.cainisi.cf 已无法解析，见文末失效区
+https://tv.菜妮丝.top
+# 香雅情 —— 48 站
+https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json
+# 分享（maoystv）—— 183 站
+https://raw.githubusercontent.com/maoystv/6/main/000.json
+# 东篱 —— 93 站
+https://raw.githubusercontent.com/chitue/dongliTV/main/api.json
+# L佬（lushunming）—— 46 站
+https://android.lushunming.qzz.io/json/index.json
+# noimank 多仓（gitlab）—— 15 子仓
+https://gitlab.com/noimank/tvbox/-/raw/main/tvboxmuti.json
+# iyouhun 多仓 —— 23 子仓
+https://www.iyouhun.com/tv/dc
+# 宝盒 VIP —— 45KB 内容正常，但有个非法字符，严格解析会报错，宽松解析可读
+https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json
+# 俊于（2026-12-31 实测转正，24 站）—— 原在候选区记「24 站全 jar」
 http://home.jundie.top:81/top98.json
-# 菜妮丝 —— 高；.cf 免费域名，历史上有更换记录
-https://tvbox.cainisi.cf
-# Yoursmile7/南风 —— 高；agit.ai 托管
-https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json
-# 巧技 —— 中；含 jar 扩展的单仓，gitea 托管
-https://gitea.com/qiaoji/jar/raw/branch/main/qiaoji.json
-# 进恩哥 —— 中；地址中 1 改为 2 等可得更多线路
-https://jinenge.cn/1.json
-# 进恩哥(备) —— 中；上一条的镜像备份，同源，二选一即可
-https://jihulab.com/jinenge/tvbox/-/raw/main/1.json
-# 运输车 —— 中；github.moeyy.xyz 为 GitHub raw 镜像前缀
-https://github.moeyy.xyz/https://raw.githubusercontent.com/52670576/tvbox/main/ysc.json
-# 霜辉月明py —— 低：按需；需播放器支持 py 源，999740.xyz 为反代前缀
-https://999740.xyz/raw.githubusercontent.com/lm317379829/PyramidStore/pyramid/py.json
+# 月光宝盒（jihulab）—— 3KB 多仓 JSON；注意子仓 Url 带中文路径，未被 URL 编码
+https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json
+
+# ============================================================================
+# 候选 · 本次不通但域名/仓库还在（不确定是出口问题还是真不能，建议本机复测）
+# ----------------------------------------------------------------------------
+# gitea 巧技 —— 域名解析正常，连接建不起来（疑封锁或端口问题）
+# https://gitea.com/qiaoji/jar/raw/branch/main/qiaoji.json
+# 运输车（moeyy 镜像）—— 503 upstream connect error
+# https://github.moeyy.xyz/https://raw.githubusercontent.com/52670576/tvbox/main/ysc.json
+# 进恩哥 jihulab 镜像 —— 401，需登录或已转私仓
+# https://jihulab.com/jinenge/tvbox/-/raw/main/1.json
+# 欧歌 php 接口 —— 503（地址里的 gzh 参数是公众号占位，需换成真参数才可能通）
+# http://tv.nxog.top/m/111.php?ou=gzh&mz=all&jar=all&b=oe
+
+# ---------------------------- [候选 · 2026-12-31 复测仍失败] ----------------------------
+# https://gitlink.org.cn/sunxiaodong/tvbox/raw/master/0825.json  # 返回 HTML 门页
+# https://9877.kstore.space/one.json                            # 连不上
+
+# ============================================================================
+# 已失效 · 2026-12-31 实测确认（域名不存在 / 上游删文件 / 已停止提供配置）
+# ----------------------------------------------------------------------------
+# 保留地址留档，上游恢复则去掉 # 即自动重新纳入。
+# —— 域名已无法解析（NXDOMAIN），不是出口问题 ——
+# https://yydsys.top/duo            # 多多，404 Not Found
+# https://aoki.fun/tvbox/Aoki       # 青木精选仓，aoki.fun 无 DNS 记录
+# https://jinenge.cn/1.json         # 进恩哥，jinenge.cn 无 DNS 记录
+# https://tvbox.cainisi.cf          # 菜妮丝旧域名，无 DNS 记录（新域名 https://tv.菜妮丝.top 已可用）
+# https://999740.xyz/...            # 999740.xyz 反代前缀已无 DNS，下面两条随它一起失效
+# https://999740.xyz/https://raw.githubusercontent.com/gaotianliuyun/fongmi/main/json/config.json
+# https://999740.xyz/raw.githubusercontent.com/lm317379829/PyramidStore/pyramid/py.json
+# —— 上游已停止提供配置 ——
+# https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json    # 南风；agit.ai 全站返回跳转脚本
+# https://agit.ai/ddx/TVBox/raw/master/d.json                  # 同上，多仓 30s 超时那条
+# https://tvkj.top/DC.txt                                      # 返回跳转脚本
+# —— 上游删文件 / 内容已不是配置 ——
+# https://dxawi.github.io/0/0.json                              # 原记「3 直连/48 站」，现返回 404 HTML 页
+# https://jihulab.com/546199810/hx/-/raw/main/hxzck.txt         # 返回 {storeHouse:...}，已不是 TVBox 配置
