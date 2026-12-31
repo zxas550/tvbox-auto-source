@@ -1,8 +1,8 @@
 {
- "更新时间": "2026/12/30 20:34:02",
+ "更新时间": "2026/12/31 10:40:28",
  "镜像": false,
- "可用仓": 23,
- "剔除": 4,
+ "可用仓": 24,
+ "剔除": 3,
  "明细": [
   {
    "name": "智库·高天298全量(路径已修复 294站)",
@@ -110,7 +110,7 @@
    "type": "单仓",
    "sites": 219,
    "urls": 0,
-   "lives": 8,
+   "lives": 12,
    "source": "cloud-20261209",
    "origin": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json"
   },
@@ -163,6 +163,16 @@
    "lives": 0,
    "source": "cloud-20261209",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
+  },
+  {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json",
+   "type": "单仓",
+   "sites": 62,
+   "urls": 0,
+   "lives": 10,
+   "source": "backup",
+   "origin": "https://szyyds.cn/tv/x.json"
   },
   {
    "name": "动漫专区",
