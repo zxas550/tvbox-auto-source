@@ -45,3 +45,42 @@ https://pastebin.com/raw/sbPpDm9G
 # https://agit.ai/ddx/TVBox/raw/master/d.json           # 多仓，30s 超时
 # https://tvkj.top/DC.txt                               # 404
 # https://9877.kstore.space/one.json                    # 404
+
+# ============================================================================
+# 追加批 · 2026-12-31 · 来源：TVBox接口清单.xlsx（原文转录，未改写）
+# ----------------------------------------------------------------------------
+# 共 13 条：A 类多仓 4 + B 类单仓 9。全部「未实测」，跑一遍 auto_collect.py
+# 拿到实测结果后再定去留；失效的移入上面「候选」注释区。
+# 已知重复/近似：俊于 top98.json 原在候选注释区（同为未实测），本次按新行启用；
+# FongMi、菜妮丝与原清单的同类地址不同域名，不互相替代。实测后自行合并去重。
+# ============================================================================
+
+# ---------------------------- [A · 多仓聚合] ----------------------------
+# 多多 —— 高：首选主仓；第三方聚合，需实测，一个失效可切其余
+https://yydsys.top/duo
+# 青木精选仓 —— 高：备选主仓；第三方聚合，需实测
+https://aoki.fun/tvbox/Aoki
+# 月光宝盒 —— 中；托管于 jihulab，仓库删改即失效
+https://jihulab.com/ygbh1/box/-/raw/main/dcang/dc2.json
+# 恒星新仓库 —— 中；TXT 多仓，托管于 jihulab，个人仓库
+https://jihulab.com/546199810/hx/-/raw/main/hxzck.txt
+
+# ---------------------------- [B · 单仓配置] ----------------------------
+# FongMi —— 高；999740.xyz 为 raw 反代前缀，打不开可换其他镜像前缀重试
+https://999740.xyz/https://raw.githubusercontent.com/gaotianliuyun/fongmi/main/json/config.json
+# 俊于 —— 高；HTTP 明文 + 非常用端口，家庭服务器稳定性一般
+http://home.jundie.top:81/top98.json
+# 菜妮丝 —— 高；.cf 免费域名，历史上有更换记录
+https://tvbox.cainisi.cf
+# Yoursmile7/南风 —— 高；agit.ai 托管
+https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json
+# 巧技 —— 中；含 jar 扩展的单仓，gitea 托管
+https://gitea.com/qiaoji/jar/raw/branch/main/qiaoji.json
+# 进恩哥 —— 中；地址中 1 改为 2 等可得更多线路
+https://jinenge.cn/1.json
+# 进恩哥(备) —— 中；上一条的镜像备份，同源，二选一即可
+https://jihulab.com/jinenge/tvbox/-/raw/main/1.json
+# 运输车 —— 中；github.moeyy.xyz 为 GitHub raw 镜像前缀
+https://github.moeyy.xyz/https://raw.githubusercontent.com/52670576/tvbox/main/ysc.json
+# 霜辉月明py —— 低：按需；需播放器支持 py 源，999740.xyz 为反代前缀
+https://999740.xyz/raw.githubusercontent.com/lm317379829/PyramidStore/pyramid/py.json
