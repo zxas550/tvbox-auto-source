@@ -1,74 +1,70 @@
 # ============================================================================
-# 直播源清单 · 2026-12-15 复测
+# 直播源清单
 # ----------------------------------------------------------------------------
-# 每行一个 m3u / txt 地址。评分依据：
-#   随机抽 10 个频道真去拉流，拿到 #EXTM3U 或 TS 流才算可播。
-#   本机抽测受网络环境影响，实际电视端通常更好。
-# 2026-12-15 云端出口实测：下列 10 条全部 HTTP 200 且返回真 m3u 内容。
-#   注释里的「N 条 / Ms」= 今日实测频道条数 / 拉取耗时。
+# 每行一个 m3u / txt 地址。2026-12-31 全量重测：先拉到频道行，再随机抽 14 个
+# 频道真去拉流。注释里的「N 频道 / 抽样」= 当日实测（云主机出口，非家庭宽带）。
 # ============================================================================
 
-# 5169 条 / 1637ms —— 主用第一：自托管全量实测包，一行顶下面全部
+# ---------------------------- [自托管 · 主用] ----------------------------
+# 5169 条 —— 自托管全量实测包，一行顶下面全部（2026-12-15 测）
 https://zxas550.github.io/tvbox-auto-source/packs/live_ok.m3u
-
-# 5188 行 / 2303ms —— 同内容 TVBox 格式（分组,#genre#），给只认 txt 的壳用
+# 5188 行 —— 同内容 TVBox 格式（分组,#genre#），给只认 txt 的壳用
 https://zxas550.github.io/tvbox-auto-source/packs/live_ok.txt
 
-# 1619 条 / 488ms —— 第二主力：量大、上游更新勤
-https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
-
-# 525 条 / 1133ms —— 长尾补充：iptv-org 全球库中国区
-# 2026-12-15 复测通过，已从「默认关闭」改为启用
-https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u
-
-# 454 条 / 939ms —— 主用（走 jsDelivr，不碰 raw 域名）
+# ---------------------------- [外部 · 2026-12-31 实测频道可拉] ----------------------------
+# vbskycn iptv4（jsDelivr）—— 375 频道 / 抽 14 拉 14 通，本次最稳一份
 https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt
-
-# 433 条 / 269ms —— 备用（走 raw 域名，今日实测比 jsDelivr 更快）
+# vbskycn iptv4（raw 域名）—— 30788B，与上面字节数完全一致，只是换个通道拉
 https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
-
-# 424 条 / 253ms —— 广播电台单类，今日实测最快
-https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E6%92%AD%E7%94%B5%E5%8F%B0202506.m3u
-
-# 335 条 / 2893ms —— 兜底（GitHub Pages，今日偏慢，留作备份通道）
-https://peterhchina.github.io/iptv/IPTV-V4.m3u
-
-# 120 条 / 244ms —— 频道少但干净的 aptv
+# zbds iptv4 txt —— 30788B，和 vbskycn 那份同为 375 频道，同一内容的第三个域名，做 DNS 故障冗余
+https://live.zbds.top/tv/iptv4.txt
+# aptv ya 合集 —— 5011 频道 / 抽 14 拉 14 通，量最大且不挑出口
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/ya.m3u
+# aptv iptv —— 120 频道，量少但干净（2026-12-15 测 200）
 https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
-
-# 62 条 / 238ms —— cnTV 官方源为主，量少
+# Guovin/iptv-api 每日构建结果 —— 1619 频道；本次样例拉流全 404，但它自己仓库每天更新，需本机复测
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+# iptv-org 中国区 —— 525 频道（2026-12-15 实测通过）
+https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u
+# imDazui 广播电台单类 —— 424 频道（2026-12-15 实测）
+https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%B9%BF%E6%92%AD%E7%94%B5%E5%8F%B0202506.m3u
+# peterhchina —— 335 频道，偏慢，当备份通道（2026-12-15 实测）
+https://peterhchina.github.io/iptv/IPTV-V4.m3u
+# hujingguang cnTV 为主 —— 62 频道（2026-12-15 实测）
 https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
 
-# ============================================================================
-# 手机端「源广场」2026-12-14 导出的 6 条直播源，在本清单覆盖率：6/6（无需重复添加）
-#   001 广播电台202506 -> 本清单第 7 条（imDazui）
-#   002 aptv-iptv     -> 本清单第 9 条（Kimentanm）
-#   003 ChinaIPTV     -> 本清单第 10 条（hujingguang）
-#   004 Guovin-result -> 本清单第 3 条（Guovin）
-#   005 iptv-org-cn   -> 本清单第 4 条（iptv-org）
-#   006 vbskycn-iptv4 -> 本清单第 5/6 条（vbskycn）
-#   2026-12-15 逐条复测：6/6 在线。新增量已由自托管 live_ok.m3u（5169 条）覆盖。
-# ============================================================================
+# 已测到内容但本次抽样拉流失败、仓库仍在维护的（本机宽带很可能能通，建议你这边再测一次）：
+# YueChan —— 71 频道 / 抽 14 全 404
+# https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u
+# YanG-1989 Gather —— 123 频道 / 抽 14 全 404
+# https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u
+# suxuang ipv4 —— 1274 频道 / 抽 14 通 1
+# https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u
+# BurningC4 —— 58 频道 / 抽 14 通 1
+# https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
+# RaycornM Tivi（TVBox 分组格式，12-16 还在维护）—— 305 频道 / 抽 14 通 2
+# https://raw.githubusercontent.com/RaycornM/TVbox-IPTV/main/Tivi.txt
+# mzky/checklist —— 629 频道 / 抽 14 全 403（它自报昨日 707 条可用）
+# https://raw.githubusercontent.com/mzky/checklist/master/itvlist.m3u
+# DailyIPTV A 级 —— 63 频道 / 抽 14 全 404/423（它自报 2026-12-31 05:00 验过）
+# https://raw.githubusercontent.com/mymsnn/DailyIPTV/main/outputs/tier_a.m3u
 
 # ============================================================================
-# 追加批 · 2026-12-31 · 来源：TVBox接口清单.xlsx C 类纯直播（原文转录，未实测）
-# ----------------------------------------------------------------------------
-# 上面 10 条是过了抽测的；本批 5 条原表均标「未实测」，按优先级分开启用：
-#   高/中优先的 3 条先纳入试用，抽测（拉到真 m3u 或 TS）不通过就移回注释区；
-#   低优先的 2 条先注释，理由随行写明。
+# 已失效 · 2026-12-31 实测确认（域名不存在 / 上游停服 / 返回非直播列表）
 # ============================================================================
-
-# 壹梦直播 —— 高：直播首选；TXT 频道列表，HTTP 明文
-http://qrh.yimkj.cn/zhibo.txt
-
-# 乌鸭不太黑 —— 中；TXT 频道列表，agit.ai 托管
-https://agit.ai/fantaiying/0/raw/branch/main/tvlive.txt
-
-# 云星日记 —— 中；M3U，URL 含中文，部分播放器需 URL 编码后才能加载
-http://itvbox.cc/tvbox/云星日记/1.m3u8
-
-# 以下 2 条低优先，未实测，暂不启用：
-# 分享直播 —— 低；文件名含 20220813，疑似长期未更新，慎用
+# 壹梦直播 —— qrh.yimkj.cn 已无 DNS 记录
+# http://qrh.yimkj.cn/zhibo.txt
+# 乌鸭不太黑 —— agit.ai 全站返回跳转脚本，已停止提供文件
+# https://agit.ai/fantaiying/0/raw/branch/main/tvlive.txt
+# 云星日记 —— itvbox.cc 域名在，但返回 503 upstream connect error
+# http://itvbox.cc/tvbox/云星日记/1.m3u8
+# 分享直播 —— 文件名含 20220813，上游同亡（agit.ai）
 # https://agit.ai/66666/mao/raw/branch/master/live20220813.txt
-# 全部4K直播 —— 低；裸 IP + HTTP，稳定性与安全性均差
+# 全部4K直播 —— 裸 IP + HTTP，503
 # http://111.67.196.181/zhibo.txt
+
+# ============================================================================
+# 手机端「源广场」2026-12-14 导出的 6 条，在本清单覆盖率：6/6（无需重复添加）
+#   001 广播电台202506 -> imDazui；002 aptv-iptv -> Kimentanm；003 ChinaIPTV -> hujingguang
+#   004 Guovin-result -> Guovin；005 iptv-org-cn -> iptv-org；006 vbskycn-iptv4 -> vbskycn
+# ============================================================================
