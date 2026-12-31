@@ -29,8 +29,6 @@ https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 https://m.italkbbtv.com/live/6a30f74820a80832dc74e2c7
 #EXTINF:-1 tvg-name="福建福州少儿 线路2" group-title="少儿",福建福州少儿 线路2
 http://api2.52tb.xyz/info?id=423&token=20230218htjgzi
-#EXTINF:-1 tvg-name="上虞1新闻综合" group-title="新闻",上虞1新闻综合
-https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 #EXTINF:-1 tvg-name="农安新闻综合" group-title="新闻",农安新闻综合
 http://stream2.jlntv.cn/naxw/sd/live.m3u8
 #EXTINF:-1 tvg-name="农安新闻综合 线路2" group-title="新闻",农安新闻综合 线路2
@@ -39,8 +37,6 @@ https://stream2.jlntv.cn/naxw/sd/live.m3u8
 https://jwcdnqx.hebyun.com.cn/live/slxw/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="太谷新闻综合" group-title="新闻",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
-#EXTINF:-1 tvg-name="安徽淮南新闻" group-title="新闻",安徽淮南新闻
-http://api2.52tb.xyz/info?id=587&token=20230218htjgzi
 #EXTINF:-1 tvg-name="广州新闻" group-title="新闻",广州新闻
 http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 #EXTINF:-1 tvg-name="广州电视台新闻频道" group-title="新闻",广州电视台新闻频道
@@ -63,8 +59,6 @@ http://222.179.155.21:1935/ch1.m3u8?zzhongqd
 http://222.179.155.21:1935/ch1.m3u8
 #EXTINF:-1 tvg-name="江苏南京新闻" group-title="新闻",江苏南京新闻
 http://api2.52tb.xyz/info?id=466&token=20230218htjgzi
-#EXTINF:-1 tvg-name="河南河南新闻" group-title="新闻",河南河南新闻
-http://api2.52tb.xyz/info?id=501&token=20230218htjgzi
 #EXTINF:-1 tvg-name="涉县新闻综合" group-title="新闻",涉县新闻综合
 https://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="清苑新闻频道" group-title="新闻",清苑新闻频道
