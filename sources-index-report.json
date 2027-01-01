@@ -1,8 +1,8 @@
 {
- "更新时间": "2027/1/1 10:42:46",
+ "更新时间": "2027/1/1 20:37:38",
  "镜像": false,
- "可用仓": 23,
- "剔除": 4,
+ "可用仓": 24,
+ "剔除": 3,
  "明细": [
   {
    "name": "智库·高天298全量(路径已修复 294站)",
@@ -18,7 +18,7 @@
    "name": "QIST 综合",
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
    "type": "单仓",
-   "sites": 158,
+   "sites": 153,
    "urls": 0,
    "lives": 5,
    "source": "public",
@@ -78,7 +78,7 @@
    "name": "宝盒接口",
    "url": "https://宝盒接口.top",
    "type": "单仓",
-   "sites": 66,
+   "sites": 67,
    "urls": 0,
    "lives": 2,
    "source": "iface20260818",
@@ -108,7 +108,7 @@
    "name": "壹影聚合 219站",
    "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json",
    "type": "单仓",
-   "sites": 219,
+   "sites": 299,
    "urls": 0,
    "lives": 12,
    "source": "cloud-20261209",
@@ -163,6 +163,16 @@
    "lives": 0,
    "source": "cloud-20261209",
    "origin": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
+  },
+  {
+   "name": "小马",
+   "url": "https://szyyds.cn/tv/x.json",
+   "type": "单仓",
+   "sites": 62,
+   "urls": 0,
+   "lives": 10,
+   "source": "backup",
+   "origin": "https://szyyds.cn/tv/x.json"
   },
   {
    "name": "动漫专区",
