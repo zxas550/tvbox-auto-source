@@ -27,8 +27,6 @@ http://8.138.7.223/tv/hxws.m3u8
 https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8
 #EXTINF:-1 tvg-name="福建海峡卫视" group-title="卫视",福建海峡卫视
 https://m.italkbbtv.com/live/6a30f74820a80832dc74e2c7
-#EXTINF:-1 tvg-name="福建福州少儿 线路2" group-title="少儿",福建福州少儿 线路2
-http://api2.52tb.xyz/info?id=423&token=20230218htjgzi
 #EXTINF:-1 tvg-name="农安新闻综合" group-title="新闻",农安新闻综合
 http://stream2.jlntv.cn/naxw/sd/live.m3u8
 #EXTINF:-1 tvg-name="农安新闻综合 线路2" group-title="新闻",农安新闻综合 线路2
@@ -183,8 +181,6 @@ https://live.zzyxxw.com:2443/live/xwzh.m3u8
 http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian,
 #EXTINF:-1 tvg-name="云霄综合 线路3" group-title="地方",云霄综合 线路3
 http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian
-#EXTINF:-1 tvg-name="井研综合" group-title="地方",井研综合
-http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
 #EXTINF:-1 tvg-name="任丘综合" group-title="地方",任丘综合
 https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="兴隆综合频道" group-title="地方",兴隆综合频道
