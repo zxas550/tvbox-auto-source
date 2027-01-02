@@ -62,7 +62,19 @@
   },
   {
    "name": "自托管·直采仓 15源",
-   "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/packs/direct.json"
+  },
+  {
+   "name": "全家影院·自建",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/all.json"
+  },
+  {
+   "name": "儿童专区·自建",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/kids.json"
+  },
+  {
+   "name": "XYQ",
+   "url": "https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
   },
   {
    "name": "小马",
@@ -90,7 +102,7 @@
   },
   {
    "name": "雷蒙(自托管修复版)",
-   "url": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/packs/lemj.json"
   },
   {
    "name": "高天 js 代理",
