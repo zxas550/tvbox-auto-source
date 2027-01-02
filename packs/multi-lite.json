@@ -1,0 +1,40 @@
+{
+ "urls": [
+  {
+   "name": "智库·高天298全量(路径已修复 294站)",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/gao298-merge.json"
+  },
+  {
+   "name": "QIST 综合",
+   "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+  },
+  {
+   "name": "高天 0821",
+   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
+  },
+  {
+   "name": "枫斗",
+   "url": "http://枫斗.top/tv"
+  },
+  {
+   "name": "壹影聚合 219站",
+   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json"
+  },
+  {
+   "name": "牛虎聚合 196站",
+   "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json"
+  },
+  {
+   "name": "全家影院·自建",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/all.json"
+  },
+  {
+   "name": "儿童专区·自建",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/kids.json"
+  },
+  {
+   "name": "雷蒙(自托管修复版)",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/packs/lemj.json"
+  }
+ ]
+}
