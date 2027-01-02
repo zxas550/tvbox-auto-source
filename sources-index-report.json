@@ -1,8 +1,8 @@
 {
- "更新时间": "2027/1/2 10:35:40",
+ "更新时间": "2027/1/2 18:39:02",
  "镜像": false,
- "可用仓": 24,
- "剔除": 3,
+ "可用仓": 27,
+ "剔除": 0,
  "明细": [
   {
    "name": "智库·高天298全量(路径已修复 294站)",
@@ -106,13 +106,13 @@
   },
   {
    "name": "壹影聚合 219站",
-   "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json",
    "type": "单仓",
    "sites": 299,
    "urls": 0,
    "lives": 12,
    "source": "cloud-20261209",
-   "origin": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json"
+   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/tvbox-all.json"
   },
   {
    "name": "牛虎聚合 196站",
@@ -156,13 +156,43 @@
   },
   {
    "name": "自托管·直采仓 15源",
-   "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/packs/direct.json",
    "type": "单仓",
    "sites": 19,
    "urls": 0,
    "lives": 0,
    "source": "cloud-20261209",
-   "origin": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json"
+   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/packs/direct.json"
+  },
+  {
+   "name": "全家影院·自建",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/all.json",
+   "type": "单仓",
+   "sites": 89,
+   "urls": 0,
+   "lives": 0,
+   "source": "self-20270102",
+   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/all.json"
+  },
+  {
+   "name": "儿童专区·自建",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/kids.json",
+   "type": "单仓",
+   "sites": 55,
+   "urls": 0,
+   "lives": 0,
+   "source": "self-20270102",
+   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/kids.json"
+  },
+  {
+   "name": "XYQ",
+   "url": "https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json",
+   "type": "单仓",
+   "sites": 124,
+   "urls": 0,
+   "lives": 15,
+   "source": "backup",
+   "origin": "https://raw.githubusercontent.com/debaters6/XYQ/master/0821.json"
   },
   {
    "name": "小马",
@@ -226,13 +256,13 @@
   },
   {
    "name": "雷蒙(自托管修复版)",
-   "url": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/packs/lemj.json",
    "type": "单仓",
    "sites": 1063,
    "urls": 0,
    "lives": 16,
    "source": "backup",
-   "origin": "https://zxas550.github.io/tvbox-auto-source/packs/lemj.json"
+   "origin": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/packs/lemj.json"
   },
   {
    "name": "高天 js 代理",
