@@ -20,18 +20,8 @@
   "source": "public"
  },
  {
-  "name": "DXAWI",
-  "url": "https://raw.githubusercontent.com/dxawi/0/main/0.json",
-  "source": "public"
- },
- {
   "name": "高天 0827",
   "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json",
-  "source": "public"
- },
- {
-  "name": "FongMi 官方",
-  "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
   "source": "public"
  },
  {
@@ -86,7 +76,17 @@
  },
  {
   "name": "自托管·直采仓 15源",
-  "url": "https://zxas550.github.io/tvbox-auto-source/packs/direct.json",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/packs/direct.json",
   "source": "cloud-20261209"
+ },
+ {
+  "name": "全家影院·自建",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/all.json",
+  "source": "self-20270102"
+ },
+ {
+  "name": "儿童专区·自建",
+  "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxas550/tvbox-auto-source/main/kids.json",
+  "source": "self-20270102"
  }
 ]
